@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-88b97a2bbe7ff58573a6a061",
+    "name": "每日科技投资简报"
+  },
+  "report_id": "5473fcd6-8035-47a2-b0c2-0902d48857bf",
+  "report_date": "2026-11-29",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日科技投资简报｜截至北京时间2026年11月29日08:17:50",
+  "collected_at": "2026-11-29T00:44:27.118Z",
+  "review_status": "approved",
+  "approved_at": "2026-11-29T00:44:27.130Z",
+  "reviewed_content_sha256": "db8b509112e9ca026eb3cc32373193271dd0970160e7a99b3caa09de318403de",
+  "items": [
+    {
+      "id": "0b5bd31d12a36c8ac0e7f89816111d474254f4df08c39a56797499077845b101",
+      "category": "semiconductor",
+      "importance": 4,
+      "fact_summary": "HP在北京时间11月25日06:00开始的业绩会上称，内存与存储成本占物料成本的比例由2026财年初约15%—18%升至第四财季接近40%。公司预计2027财年相关成本继续上涨，但增幅低于上一财年，并表示有信心取得满足需求的组件。新增为采购方成本与供应展望，纳入7天补充窗口；纪要未列上传时刻。",
+      "analysis": "推断：下游采购反馈支持存储价格仍有韧性，但涨价斜率可能放缓，不能将成本占比变化等同于芯片ASP涨幅。",
+      "evidence_quote": "we do expect memory and storage costs to continue to increase",
+      "details": {
+        "kind": "investment",
+        "background": "仅纳入存储采购信号。管理层未披露DRAM与NAND分别涨幅、采购数量或供应商份额。",
+        "metrics": [
+          {
+            "name": "内存与存储占物料成本",
+            "value": "接近40",
+            "unit": "%",
+            "period": "FY2026第四财季",
+            "comparison": "FY2026财年初约15%—18%；成本结构口径",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "存储芯片采购｜HP（HPQ，NYSE）",
+            "direction": "成本继续上升但增幅预计放缓",
+            "reason": "CFO直接披露采购成本及供应展望；未确认任何具体存储厂商供货份额。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：存储涨价经采购成本传导至HP毛利与库存资金占用；能否抵消取决于产品定价、配置和销量。对上游盈利的映射还须验证实际ASP及出货。",
+        "watchpoints": [
+          "FY2027采购成本、组件供应和库存周转。",
+          "DRAM/NAND实际合约价与下游采购量。"
+        ],
+        "risks": [
+          "物料成本占比受产品组合影响，不是纯价格指数。",
+          "价格涨幅放缓或终端采购减少，会削弱上游盈利外推。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "HP FY2026第四季度官方业绩会纪要",
+            "url": "https://s203.q4cdn.com/918857832/files/content_files/Q4-2026_HP-Inc_Earnings-Transcript.pdf",
+            "supports": "成本占比、FY2027成本涨势及供应保障表述。"
+          },
+          {
+            "id": "e2",
+            "name": "HP官方业绩会时间",
+            "url": "https://investor.hp.com/news-events/events/event-details/2026/Q4-2026-HP-Inc-Earnings-Conference-Call/",
+            "supports": "会议为11月24日14:00太平洋时间，即北京时间11月25日06:00。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "s203.q4cdn.com",
+        "original_url": "https://s203.q4cdn.com/918857832/files/content_files/Q4-2026_HP-Inc_Earnings-Transcript.pdf",
+        "canonical_url": "https://s203.q4cdn.com/918857832/files/content_files/Q4-2026_HP-Inc_Earnings-Transcript.pdf",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "35bda5c29932e50230ca6437c25ff4741dddc4a5430e32e7873c33275b93008f",
+      "category": "optical_communications",
+      "importance": 4,
+      "fact_summary": "光迅科技11月28日落款公告称，董事会于11月27日批准控股子公司ALMAE拟进行光芯片知识产权许可、设备租赁及人员支持交易，预计总对价不超过3亿美元，其中初始对价2.5亿美元、或有对价最高5,000万美元。协议尚待股东会批准及正式签署，不能计作已实现收入。原文未列发布时间，保守纳入72小时窗口。",
+      "analysis": "推断：潜在价值在于光芯片技术许可变现，兑现仍受审批、交割及产品里程碑约束。",
+      "evidence_quote": "关于境外子公司拟签署合作协议的公告",
+      "details": {
+        "kind": "investment",
+        "background": "ALMAE是光迅控股的InP光芯片企业；拟议许可保留知识产权所有权，不涉及出售子公司股权。",
+        "metrics": [
+          {
+            "name": "拟议总对价上限",
+            "value": "3",
+            "unit": "亿美元",
+            "period": "拟议交易，待生效",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "拟议初始对价",
+            "value": "2.5",
+            "unit": "亿美元",
+            "period": "拟议交易；其中0.2亿美元附交割满18个月等条件",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "拟议或有对价上限",
+            "value": "0.5",
+            "unit": "亿美元",
+            "period": "取决于认证、量产发货及首次商业交付",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "光芯片技术许可｜光迅科技（002281，SZSE）",
+            "direction": "潜在回款增加",
+            "reason": "ALMAE控股关系及董事会批准已披露；交易尚待生效，境外对手方匿名。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：完成审批和交割后，专利、设备及技术支持可转化为收益与回款；归母利润取决于确认期间、成本税费及权益归属，不能按总对价直接估算。",
+        "watchpoints": [
+          "正式签署、交割及初始款到账。",
+          "三项产品里程碑、或有款及损益确认。"
+        ],
+        "risks": [
+          "审批或交割失败，认证和商业交付未达标。",
+          "未披露具体产品，不能推定800G/1.6T或CPO已量产。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "光迅科技：境外子公司拟签署合作协议（2026-073）",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-28/12729142.PDF",
+            "supports": "董事会批准、待审批签署、对价及付款条件、许可和控股关系。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "file.finance.sina.com.cn",
+        "original_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-28/12729142.PDF",
+        "canonical_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-28/12729142.PDF",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "9cc7494ddc37aa1cc837993ac551de31c2745f55fd214ebe649bf8c83d769076",
+      "category": "semiconductor",
+      "importance": 4,
+      "fact_summary": "Brazos县政府11月23日宣布，台积电已就得州先进半导体园区提交JETI申请；县政府援引申请称，一座拟建晶圆厂预计投资226亿美元，采用2纳米或更先进工艺。申请正文允许园区包含一座或多座前道工厂，项目仍在评估且未作最终投资决定。来源仅列美国日期，纳入7天补充窗口。",
+      "analysis": "推断：申请将美国先进制程扩张落实到具体候选项目，但当前不足以支持上调近期产能或盈利预期。",
+      "evidence_quote": "Potential Semiconductor Project in Brazos County",
+      "details": {
+        "kind": "investment",
+        "background": "增量是项目申请公开，不是新增资本开支承诺；园区范围与县政府描述的单座工厂口径应区分。",
+        "metrics": [
+          {
+            "name": "拟建单座工厂投资估算",
+            "value": "226",
+            "unit": "亿美元",
+            "period": "拟议项目，未作最终投资决定",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "先进制程代工｜台积电（TSM，NYSE）",
+            "direction": "潜在美国制造产能增加",
+            "reason": "官方公告和申请明确台积电项目及AI/HPC用途；尚未披露客户或设备订单。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：若激励审批、土地配套与最终投资决定落地，先形成建设和设备现金支出，待量产及利用率提升后才贡献代工收入；短期自由现金流可能先承压。",
+        "watchpoints": [
+          "最终投资决定、激励审批及土地配套。",
+          "月产能、建设和量产时间，是否计入既有资本开支。"
+        ],
+        "risks": [
+          "项目可能迁址、延期或取消，估算投资额可能变化。",
+          "没有设备订单及客户承诺，不能绑定具体上市供应商。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Brazos县政府：潜在半导体项目",
+            "url": "https://brazoscountytx.gov/potential-semiconductor-project-in-brazos-county/",
+            "supports": "11月23日公告、单厂投资估算、工艺目标及审批与投资决定条件。"
+          },
+          {
+            "id": "e2",
+            "name": "得州审计署：台积电JETI申请J0055",
+            "url": "https://assets.comptroller.texas.gov/open-data/jeti/J0055/J0055-tsmcarizona-collegestation-app.pdf",
+            "supports": "园区仍在评估，可含一座或多座前道工厂，面向AI/HPC等用途。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "brazoscountytx.gov",
+        "original_url": "https://brazoscountytx.gov/potential-semiconductor-project-in-brazos-county/",
+        "canonical_url": "https://brazoscountytx.gov/potential-semiconductor-project-in-brazos-county/",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "4b542fdef1235c3bfc342a4fb0ec7bfe069d1e15fd930a41d4ad7150182e6c8a",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "得州TDLR登记显示，Galaxy Helios II LLC于美国当地11月23日登记Helios第三期的Helios 5建筑，申报估算成本13亿美元、面积349,594平方英尺，计划2028年6月21日完工。当前状态为项目已登记，租户栏未指定。本次为建筑申报，不是新增租约、建设许可或容量交付；纳入7天补充窗口。",
+      "analysis": "推断：申报使建设计划更具体，但回报仍取决于融资及租约交付，不能据此上调已计费容量。",
+      "evidence_quote": "One-story Data Center / Office building with the overall area of 349,594 square feet.",
+      "details": {
+        "kind": "investment",
+        "background": "本次增量仅为11月23日建筑登记，原文无时刻；Galaxy此前SEC文件已披露Helios与CoreWeave的租赁关系。",
+        "metrics": [
+          {
+            "name": "建筑申报估算成本",
+            "value": "13",
+            "unit": "亿美元",
+            "period": "Helios 5项目预算，非实际支出",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "申报预计完工日期",
+            "value": "2028-06-21",
+            "unit": "日期",
+            "period": "申报建设计划，非交付承诺",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "数据中心开发｜Galaxy（GLXY，NASDAQ）",
+            "direction": "建设资本开支先行",
+            "reason": "TDLR列明Galaxy项目主体；SEC确认其AI/HPC园区业务。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          },
+          {
+            "segment": "算力承租｜CoreWeave（CRWV，NASDAQ）",
+            "direction": "关联园区未来容量",
+            "reason": "SEC确认园区既有租赁；本建筑登记未指定租户，具体租约对应关系待核。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：若建筑与既有租约对应并完成融资、电力和验收，建设支出才能转化为计租资产与租赁现金流；登记本身不增加合同容量或收入。",
+        "watchpoints": [
+          "本建筑对应IT容量、租约和融资。",
+          "施工、电力、验收及实际起租日期。"
+        ],
+        "risks": [
+          "登记不等于获建设许可或通电，成本和工期可调整。",
+          "融资成本、施工延期及承租人履约可能压低现金回报。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "TDLR：Helios 5项目登记TABS2027006560",
+            "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027006560",
+            "supports": "登记日期、主体、估算成本、面积、计划完工和未指定租户。"
+          },
+          {
+            "id": "e2",
+            "name": "Galaxy 2026年第三季度SEC报告",
+            "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/glxy-20260930.htm",
+            "supports": "上市代码、AI/HPC业务、CoreWeave园区租赁及第三期融资需求；仅作背景。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.tdlr.texas.gov",
+        "original_url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027006560",
+        "canonical_url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027006560",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c49e5c2240b97af65d2f59aa3018e45010cac347a3b79831aa87d08c5634e666",
+      "category": "semiconductor",
+      "importance": 3,
+      "fact_summary": "深科技在北京时间11月26日15:40—17:00交流中称，深圳沛顿与合肥沛顿首轮扩产项目已经投产，原计划投资分别为2.6亿元和4.8亿元人民币，合计7.4亿元。新增为投产状态披露，实际投产日期及新增产能未说明；不是本次新增投资，也未确认HBM量产。记录落款11月26日，纳入72小时窗口。",
+      "analysis": "推断：投产使产能变现更接近，但盈利改善仍取决于订单、认证和爬坡速度，不能直接按投资额推算收入。",
+      "evidence_quote": "7.4亿（深圳沛顿投资2.6亿元和合肥沛顿投资4.8亿元）已经投产。",
+      "details": {
+        "kind": "investment",
+        "background": "公司交流记录确认首轮项目投产；其他扩产及先进封装研发属于不同阶段，不能合并认作已量产产能。",
+        "metrics": [
+          {
+            "name": "已投产项目原计划投资额",
+            "value": "7.4",
+            "unit": "亿元人民币",
+            "period": "原扩产计划；非本次新增或实际支出",
+            "comparison": "深圳沛顿2.6亿元＋合肥沛顿4.8亿元",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "存储封装测试｜深科技（000021，SZSE）",
+            "direction": "生产能力进入运营阶段",
+            "reason": "公司确认两家沛顿主体首轮项目投产；未披露客户、产品产能或HBM量产。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：设备运营后，认证、接单与利用率决定产出和收入，折旧及人工可能先于满产增加；新增毛利与回款覆盖成本后，投产才改善利润和经营现金流。",
+        "watchpoints": [
+          "具体投产日期、产能及产品类别。",
+          "利用率、封测收入、折旧和经营现金流。"
+        ],
+        "risks": [
+          "未披露产能，不能认定当月新增可售规模。",
+          "低利用率及认证延迟可能使折旧先行、利润承压。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "深科技：11月26日投资者交流记录",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-26/12726107.PDF",
+            "supports": "交流时段、首轮扩产投产状态、两主体投资规模及先进封装研发表述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "file.finance.sina.com.cn",
+        "original_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-26/12726107.PDF",
+        "canonical_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-26/12726107.PDF",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "efee356245a0282c8a9c5a40a36bde65172f1017ff8feb5c26f457768512f907",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "Belga11月28日报道，Google确认已按地方当局指示暂停比利时Aiseau-Presles数据中心施工，等待进一步指引；AFP另引述当地政府确认发出停工令。新增为公司确认暂停施工，并非取消项目。纳入24小时窗口；实际停工起点、受影响MW和延期长度未披露。",
+      "analysis": "推断：局部许可风险可能推迟新增算力供给，但尚不足以推断集团削减AI资本开支。",
+      "evidence_quote": "Google affirme avoir suspendu le chantier de son data center à Aiseau-Presles",
+      "details": {
+        "kind": "investment",
+        "background": "Belga页面14:45未标时区，按比利时冬令时估算为北京11月28日21:45。Google主张原始许可证仍有效，修改许可争议仍待解决。",
+        "supplyChain": [
+          {
+            "segment": "云数据中心建设｜Alphabet（GOOGL、GOOG，NASDAQ）",
+            "direction": "局部容量交付延期风险",
+            "reason": "Google向媒体确认本项目暂停施工；未披露AI专用容量，不能外推全球建设计划。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：停工若延长，将推迟项目验收及算力供给，增加闲置建设资金和改造成本；集团收入影响取决于延期长度及其他园区能否补足容量。",
+        "watchpoints": [
+          "停工令全文、工程范围及复工安排。",
+          "冷却方案、追加成本和容量替代。"
+        ],
+        "risks": [
+          "许可争议未有最终司法结论，不能把指控当作判决。",
+          "若迅速复工或调配其他园区，集团经营影响可能有限。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Belga：Google确认暂停比利时项目施工",
+            "url": "https://www.telesambre.be/info/google-affirme-avoir-suspendu-le-chantier-de-son-data-center-aiseau-presles/84326",
+            "supports": "11月28日公司声明、暂停施工及原始许可证仍有效的公司立场。"
+          },
+          {
+            "id": "e2",
+            "name": "AFP：Google及地方政府确认停工",
+            "url": "https://www.boursorama.com/immobilier/actualites/belgique-google-affirme-avoir-suspendu-la-construction-d-un-data-center-faute-de-permis-a344947cd7c373807f261faf8c2dcfd4",
+            "supports": "分别采访公司与地方政府发言人，确认暂停施工和发出停工令。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.telesambre.be",
+        "original_url": "https://www.telesambre.be/info/google-affirme-avoir-suspendu-le-chantier-de-son-data-center-aiseau-presles/84326",
+        "canonical_url": "https://www.telesambre.be/info/google-affirme-avoir-suspendu-le-chantier-de-son-data-center-aiseau-presles/84326",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "f38f371bbf4e811ad4535d0e765983aaa71cd72c93212e889c868a661d56103e",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "蜂助手11月23日公告称，与匿名E公司签署16.64亿元人民币含税算力服务器销售合同。合同约定50%预付款足额到账后预计14—20周交付，另设最长2周免责期；公司明确采用净额法确认收入。新增为设备销售签约，未披露到账或交付，合同额不能直接计作营收。原文无发布时间，纳入7天补充窗口。",
+      "analysis": "推断：投资意义取决于贸易利润和资金周转，而非合同名义规模；回款与设备交付是兑现关键。",
+      "evidence_quote": "关于签署算力业务日常经营重大合同的公告",
+      "details": {
+        "kind": "investment",
+        "background": "此次为公司向E公司销售服务器的偶发性贸易，与此前采购服务器和长期算力服务合同应分别核算。",
+        "metrics": [
+          {
+            "name": "已签合同含税总额",
+            "value": "16.64",
+            "unit": "亿元人民币",
+            "period": "2026-11-23披露的设备销售合同",
+            "comparison": "净额法核算，非收入金额",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "约定预付款",
+            "value": "8.32",
+            "unit": "亿元人民币",
+            "period": "生效后3个工作日内应付，未确认到账",
+            "comparison": "含税合同额的50%",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "预计交付周期",
+            "value": "14—20",
+            "unit": "周",
+            "period": "50%预付款足额到账次日起",
+            "comparison": "另有最长2周免责期",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "算力服务器销售｜蜂助手（301382，SZSE）",
+            "direction": "潜在贸易收益及营运资金变动",
+            "reason": "公司公告确认销售合同；客户匿名，上游厂商和GPU配置未披露。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：预付款到账并完成采购、分批验收后，合同才转化为净额收入和回款；现金流取决于上下游账期，不能按合同总额外推销售收入或芯片采购。",
+        "watchpoints": [
+          "预付款、货源锁定、设备配置和分批验收。",
+          "实际净额收入、贸易利润及现金流。"
+        ],
+        "risks": [
+          "买方付款或上游供货延迟可能导致延期、退款或解约。",
+          "净额确认金额和利润率未披露，不能套用服务器制造商估值。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "蜂助手：算力设备销售合同（2026-068）",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-23/12719755.PDF",
+            "supports": "合同金额、销售方角色、付款交付条件及净额法核算。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "file.finance.sina.com.cn",
+        "original_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-23/12719755.PDF",
+        "canonical_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-23/12719755.PDF",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
