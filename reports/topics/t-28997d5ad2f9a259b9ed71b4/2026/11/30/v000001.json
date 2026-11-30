@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "4c06afd8-3634-467a-94c7-2b085625087e",
+  "report_date": "2026-11-30",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年11月30日",
+  "collected_at": "2026-11-30T00:29:40.362Z",
+  "review_status": "approved",
+  "approved_at": "2026-11-30T00:29:40.373Z",
+  "reviewed_content_sha256": "5fe32507cb51b09b2966349455cdfe4c93184c238cafd4131c7dc6143a9045f7",
+  "items": [
+    {
+      "id": "13a8c5d5e0accead68147d22444e256ca076f29c17b74d792235d8fe0f2e4ae8",
+      "category": "social_event",
+      "importance": 4,
+      "fact_summary": "央视财经11月30日凌晨报道，针对29日晚曝光的农村供水工程闲置、未正常供水等问题，湖南新化县和河南洛宁县分别成立调查组，组织开展调查整改。洛宁县人民政府调查组29日晚通报称，纪检监察、住建、水利、农业农村等部门已参与调查，将依据调查结果依规依纪依法处理。",
+      "analysis": null,
+      "evidence_quote": "央视曝光农村供水工程 “建而不用”，湖南、河南两地连夜整改",
+      "details": {
+        "kind": "news",
+        "background": "央视《财经调查》29日晚报道部分村庄财政资金建设的供水工程长期闲置。洛宁相关项目还包含排水管网等设施，项目总投资不能等同于单一供水站的建设费用。",
+        "keyFacts": [
+          {
+            "name": "洛宁供排水一体化项目投资",
+            "value": "2800多",
+            "unit": "万元",
+            "period": "2024年",
+            "nature": "reported",
+            "evidenceRefs": [
+              "water3"
+            ]
+          },
+          {
+            "name": "洛宁项目覆盖范围",
+            "value": "3个乡镇5个村",
+            "period": "2024年",
+            "nature": "reported",
+            "evidenceRefs": [
+              "water3"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-11-29",
+            "precision": "date",
+            "event": "央视曝光农村供水工程问题，洛宁县通报成立调查组并开展整改。",
+            "evidenceRefs": [
+              "water1",
+              "water2"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "洛宁县人民政府调查组",
+            "statement": "由纪检监察、住建、水利、农业农村等部门组成调查组，赴现场开展调查整改，并将依据调查结果处理。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "water2"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "通报尚未公布工程闲置原因、责任认定及恢复供水的具体期限。"
+        ],
+        "watchpoints": [
+          "调查结论、责任处理及实际恢复供水情况。"
+        ],
+        "evidence": [
+          {
+            "id": "water1",
+            "name": "央视财经：湖南、河南两地启动供水工程调查整改",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34589821",
+            "supports": "支持新化、洛宁分别成立调查组及开展调查整改的最新进展。"
+          },
+          {
+            "id": "water2",
+            "name": "洛宁县人民政府调查组供水情况通报，北京日报刊载",
+            "url": "https://xinwen.bjd.com.cn/content/s6b0c4354e4b0e42f8f038040.html",
+            "supports": "支持洛宁调查组组成、现场调查整改及后续处理承诺。"
+          },
+          {
+            "id": "water3",
+            "name": "央视财经：洛宁供排水项目及村民用水情况调查",
+            "url": "https://news.ifeng.com/c/8ySFMdQ8ygD",
+            "supports": "支持项目投资、覆盖范围、建设内容及部分村庄未正常供水的背景。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.thepaper.cn",
+        "original_url": "https://www.thepaper.cn/newsDetail_forward_34589821",
+        "canonical_url": "https://www.thepaper.cn/newsDetail_forward_34589821",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "0a003289d0b46961c94aee7b8e433f46232bda49e1a70d60df0957e8ba811f68",
+      "category": "social_event",
+      "importance": 3,
+      "fact_summary": "新华社11月29日从国家公务员局获悉，2027年度国考公共科目笔试当日在全国举行，270.4万人参加，参考率约88.6%，实际参加考试人数与录用计划数之比约76∶1。考试覆盖31个省区市的248个城市。",
+      "analysis": null,
+      "evidence_quote": "2027年度“国考”开考 270.4万人参加考试",
+      "details": {
+        "kind": "news",
+        "background": "此次举行的是中央机关及其直属机构2027年度考试录用公务员公共科目笔试，考试日期为2026年11月29日。",
+        "keyFacts": [
+          {
+            "name": "实际参考人数",
+            "value": "270.4",
+            "unit": "万人",
+            "period": "2026-11-29",
+            "nature": "reported",
+            "evidenceRefs": [
+              "exam1"
+            ]
+          },
+          {
+            "name": "参考率",
+            "value": "约88.6",
+            "unit": "%",
+            "period": "2026-11-29",
+            "nature": "reported",
+            "evidenceRefs": [
+              "exam1"
+            ]
+          },
+          {
+            "name": "实际参考人数与录用计划数之比",
+            "value": "约76∶1",
+            "period": "2026-11-29",
+            "nature": "reported",
+            "evidenceRefs": [
+              "exam1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "exam1",
+            "name": "新华社：2027年度国考开考，270.4万人参加考试",
+            "url": "https://www1.xinhuanet.com/politics/20261129/bd649c11b5b24a39ad9230b0af4cc29c/c.html",
+            "supports": "记者从国家公务员局获悉的考试日期、参考人数、参考率和考录比例。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www1.xinhuanet.com",
+        "original_url": "https://www1.xinhuanet.com/politics/20261129/bd649c11b5b24a39ad9230b0af4cc29c/c.html",
+        "canonical_url": "https://www1.xinhuanet.com/politics/20261129/bd649c11b5b24a39ad9230b0af4cc29c/c.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "29030ca3dc425bb084d083a28b741781340944b9a5f50808549f1f0bf658e314",
+      "category": "entertainment",
+      "importance": 3,
+      "fact_summary": "韩国经济日报11月29日报道，AI辅助音乐项目MEOMURU的《The Adult I Dreamed Of》以4997分获得当日SBS《人气歌谣》第一名。制作团队GLORYWAVE称，人类负责主题、歌词和后期制作，旋律、编曲及人声由AI参与生成。",
+      "analysis": null,
+      "evidence_quote": "음반·투표 0점에도 투바투·아일릿 제쳤다…AI 음원 1위 파란",
+      "details": {
+        "kind": "news",
+        "background": "MEOMURU由制作团队GLORYWAVE策划，获奖歌曲于2026年6月23日发行。此次新增进展是获得电视音乐节目奖项。",
+        "keyFacts": [
+          {
+            "name": "获奖节目",
+            "value": "SBS《人气歌谣》",
+            "period": "2026-11-29",
+            "nature": "reported",
+            "evidenceRefs": [
+              "music1",
+              "music2"
+            ]
+          },
+          {
+            "name": "节目评选总分",
+            "value": "4997",
+            "unit": "分",
+            "period": "2026-11-29",
+            "nature": "reported",
+            "evidenceRefs": [
+              "music1",
+              "music2"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "制作团队GLORYWAVE",
+            "statement": "团队表示，人类确定主题并创作歌词，使用AI生成旋律、编曲和人声，再进行人工后期处理。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "music1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "music1",
+            "name": "韩国经济日报：MEOMURU获得《人气歌谣》第一名",
+            "url": "https://www.hankyung.com/article/2026112973317",
+            "supports": "支持获奖日期、节目结果、总分及制作团队对创作流程的说明。"
+          },
+          {
+            "id": "music2",
+            "name": "Newsis：AI辅助歌曲获得电视音乐节目奖项",
+            "url": "https://www.newsis.com/view/NISX20261130_0003887891",
+            "supports": "支持获奖结果、歌曲发行时间和制作团队背景。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.hankyung.com",
+        "original_url": "https://www.hankyung.com/article/2026112973317",
+        "canonical_url": "https://www.hankyung.com/article/2026112973317",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "ae9135071defd0f9fd38861bdaabc0240c215eb50819da482bba317f7b6a8a03",
+      "category": "social_event",
+      "importance": 3,
+      "fact_summary": "据每日经济新闻11月29日刊载的武汉东西湖警方通报，50余人采摘橘子仅一人支付10元一事，系采摘团误入橘园、接待者误认预约客户引发的民事纠纷。警方称，组织者朱某愿意支付相关费用，园主石某某不接受和解，目前仍在组织协商。",
+      "analysis": null,
+      "evidence_quote": "武汉警方通报“一橘园50余人逃单仅1人留下10元”",
+      "details": {
+        "kind": "news",
+        "background": "事件源于11月14日的一次橘园采摘活动。园主报警称橘子被盗，争议涉及入园接待、结账约定和采摘费用。",
+        "timeline": [
+          {
+            "time": "2026-11-14",
+            "precision": "date",
+            "event": "采摘团进入石某某橘园采摘，园主当日发现并非预约客户后报警。",
+            "evidenceRefs": [
+              "orange1"
+            ]
+          },
+          {
+            "time": "2026-11-29",
+            "precision": "date",
+            "event": "警方发布通报，说明误入和误认经过，认定系民事纠纷并继续组织协商。",
+            "evidenceRefs": [
+              "orange1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "武汉市公安局东西湖区分局",
+            "statement": "警方称李某与接待者所理解的“小李”并非同一人，采摘团误入橘园采摘系民事纠纷；朱某愿付费，石某某不接受和解。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "orange1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "通报未列明最终费用金额及支付结果。"
+        ],
+        "watchpoints": [
+          "费用协商结果及双方后续解决纠纷的安排。"
+        ],
+        "evidence": [
+          {
+            "id": "orange1",
+            "name": "每日经济新闻刊载武汉东西湖警方情况通报",
+            "url": "https://www.mrjjxw.com/articles/2026-11-29/4662211.html",
+            "supports": "支持采摘活动经过、警方定性及费用协商的最新状态。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.mrjjxw.com",
+        "original_url": "https://www.mrjjxw.com/articles/2026-11-29/4662211.html",
+        "canonical_url": "https://www.mrjjxw.com/articles/2026-11-29/4662211.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c9916d077c2b71a963edb08528d275ae55039e8f9c4bdd3d67ee0d8f079d5323",
+      "category": "social_event",
+      "importance": 3,
+      "fact_summary": "据钱江晚报11月29日援引现代快报的报道，当日下午G1666次列车2号静音车厢内，多名乘客转动座椅、用行李箱搭牌桌打掼蛋，噪音持续约一小时。其他旅客反映后，乘务长到场制止，随后乘务员加强巡查，车厢恢复安静。",
+      "analysis": null,
+      "evidence_quote": "多名乘客在高铁静音车厢内转座椅、占空位，把行李箱当牌桌打“掼蛋”，一小时后才被制止，12306回应",
+      "details": {
+        "kind": "news",
+        "background": "事发列车为南昌西开往徐州东的G1666次列车，涉及2号静音车厢。",
+        "keyFacts": [
+          {
+            "name": "打牌噪音持续时间",
+            "value": "约1",
+            "unit": "小时",
+            "period": "2026-11-29下午",
+            "nature": "reported",
+            "evidenceRefs": [
+              "train1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "12306客服（媒体采访）",
+            "statement": "记者就乘客转动座椅打牌三次咨询，分别得到没有明确规定禁止、绝对不允许，以及基于安全考虑通常禁止自行旋转座椅的答复。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "train2"
+            ]
+          }
+        ],
+        "impacts": [
+          {
+            "description": "报道记述，乘务长制止打牌并加强巡查后，静音车厢恢复安静。",
+            "status": "observed",
+            "evidenceRefs": [
+              "train1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "上述报道未披露铁路运营方对此事的正式处理结论。"
+        ],
+        "evidence": [
+          {
+            "id": "train1",
+            "name": "钱江晚报援引现代快报：静音车厢打牌事件",
+            "url": "https://m.sohu.com/a/1108040094_121627717",
+            "supports": "支持事发日期、车次车厢、持续时间和乘务人员制止经过。"
+          },
+          {
+            "id": "train2",
+            "name": "澎湃号媒体：现场经过及12306客服答复",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34589620",
+            "supports": "支持记者三次咨询12306所获不同答复的记述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m.sohu.com",
+        "original_url": "https://m.sohu.com/a/1108040094_121627717",
+        "canonical_url": "https://m.sohu.com/a/1108040094_121627717",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
