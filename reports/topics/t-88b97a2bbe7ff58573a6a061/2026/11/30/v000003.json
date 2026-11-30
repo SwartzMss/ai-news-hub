@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-88b97a2bbe7ff58573a6a061",
+    "name": "每日科技投资简报"
+  },
+  "report_id": "7543803a-2757-4afc-b761-97d733bb0596",
+  "report_date": "2026-11-30",
+  "channel": "opensource",
+  "version": 3,
+  "title": "每日科技投资简报｜2026年11月30日｜截至北京时间08:18:27",
+  "collected_at": "2026-11-30T00:43:20.040Z",
+  "review_status": "approved",
+  "approved_at": "2026-11-30T00:43:20.049Z",
+  "reviewed_content_sha256": "e1b4c931ad1d27d1615f7d8023fb0b39fc58437a51f36a4cb2923d4e67927ea7",
+  "items": [
+    {
+      "id": "6aa2f5c3a41bbd5dcfa3018c55199fcdf5b80a8b7a4d791f34c771feb4df192c",
+      "category": "optical_communications",
+      "importance": 4,
+      "fact_summary": "景旺电子11月28日公告称，董事会于11月27日批准投资人民币26.80亿元建设高阶mSAP精密线路板项目，面向800G、1.6T/3.2T光模块PCB，预计建设期24个月。公司称已有5条mSAP产线且稼动率较高。新增为扩产批准，投资额和建设期均为计划，尚非产能投放。公告未列时刻，纳入72小时窗口。",
+      "analysis": "推断：扩产可能缓解高速光模块PCB交付约束，但盈利兑现取决于产能利用率和产品价格，建设期资金支出先于收益。",
+      "evidence_quote": "关于投资建设高阶 mSAP 精密线路板项目的公告",
+      "details": {
+        "kind": "investment",
+        "background": "项目由三级全资子公司珠海景泓电子实施，拟复制已通过批量生产验证的工艺；资金来自自有及自筹资金，无需股东会审议。",
+        "metrics": [
+          {
+            "name": "项目拟总投资",
+            "value": "26.80",
+            "unit": "亿元人民币",
+            "period": "项目建设期",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "计划建设期",
+            "value": "24",
+            "unit": "个月",
+            "period": "本次项目",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "既有mSAP产线",
+            "value": "5",
+            "unit": "条",
+            "period": "截至2026-11-28公告",
+            "comparison": "公司称现有产线稼动率较高",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "景旺电子（603228，SSE）｜光模块PCB",
+            "direction": "拟增加高阶mSAP供给",
+            "reason": "公司为项目投资方，产品明确面向高速光模块；具体客户未披露。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "若设备进场、调试及客户订单按计划落实，新增有效产能可支持交付和高端产品收入；售价、良率与新增折旧共同决定毛利。分期资本开支先消耗现金，经营现金回收取决于产能爬坡及账期。",
+        "watchpoints": [
+          "新增年产能、设备到位及试产节点。",
+          "量产良率、客户锁量、ASP与资本开支支付进度。"
+        ],
+        "risks": [
+          "需求或售价下降、建设延误可能导致利用率和投资回报不及预期。",
+          "自筹资金增加融资压力；公告未给出项目盈利承诺。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "景旺电子：高阶mSAP项目投资公告",
+            "url": "https://www.kinwong.com/home/supplier/noticePdf?code=AN202611271832116090",
+            "supports": "支持董事会批准、投资预算、建设期、既有产线及光模块应用方向。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.kinwong.com",
+        "original_url": "https://www.kinwong.com/home/supplier/noticePdf?code=AN202611271832116090",
+        "canonical_url": "https://www.kinwong.com/home/supplier/noticePdf?code=AN202611271832116090",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "4cccdff7d905b30504dcd3a37146c23ac224d724ee14090fdd22c464717e5f92",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "行云科技与豆神教育11月23日公告称，行云科技向豆神智算提供32套GPU算力服务，合同含税金额人民币29,856万元、期限60个月，相关服务器已于公告所称“上周”验收交付。新增为签约及验收状态披露，具体签约和验收日期未列。纳入7天补充窗口；合同金额尚非当期收入。",
+      "analysis": "推断：验收有助于合同转入服务履行阶段，但长期运维和下游回款决定最终现金收益。",
+      "evidence_quote": "关于全资孙公司签订采购算力服务合同的公告",
+      "details": {
+        "kind": "investment",
+        "background": "双方分别披露同一交易，合并收录。服务实行季度预付，豆神智算可合规分销、转售；GPU型号、部署地点及最终客户未披露。",
+        "metrics": [
+          {
+            "name": "GPU算力服务合同含税金额",
+            "value": "29,856",
+            "unit": "万元人民币",
+            "period": "60个月服务期",
+            "comparison": "已签合同额，非已确认收入",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          },
+          {
+            "name": "已交付算力服务单元",
+            "value": "32",
+            "unit": "套",
+            "period": "截至2026-11-23披露",
+            "comparison": "公告称相关服务器于上周验收",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e2"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "行云科技（300209，SZSE）｜算力服务提供方",
+            "direction": "进入长期服务履行",
+            "reason": "向豆神智算提供GPU算力，双方公告确认交易。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          },
+          {
+            "segment": "ST豆神（300010，SZSE）｜算力采购及转售方",
+            "direction": "新增采购义务",
+            "reason": "全资孙公司豆神智算为合同买方。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "服务履行形成行云科技收入及豆神智算采购成本。合同约定首笔付款2,488万元，含995.20万元履约保证金，保证金不计服务费；实际到账未披露。季度预付能否覆盖采购、运维支出，取决于下游续付及转售毛利。",
+        "watchpoints": [
+          "首笔及后续季度款到账、计费起点、收入确认和服务毛利。",
+          "豆神智算下游回款、服务可用率及保证金退还。"
+        ],
+        "risks": [
+          "长期技术迭代、运行中断或违约可导致退费及解约。",
+          "下游付款失败或融资成本上升可能侵蚀现金收益。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "豆神教育：采购算力服务合同公告",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225684065.PDF",
+            "supports": "支持买方身份、金额、期限、验收及预付条款。"
+          },
+          {
+            "id": "e2",
+            "name": "行云科技：算力服务合同公告",
+            "url": "https://static.xingyuntech.com.cn/portal-cms/files/89df15acaed2e13aa9ffb7d56a205e6432280cedd7e3ca25408debcefbae6a92.pdf",
+            "supports": "支持卖方身份、32套服务单元及已交付状态。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "static.cninfo.com.cn",
+        "original_url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225684065.PDF",
+        "canonical_url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225684065.PDF",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "4d43692557b330ab53fbf3a8ed4beaced20c36b10131db5aa4922f906ab701c4",
+      "category": "semiconductor",
+      "importance": 3,
+      "fact_summary": "SemiAnalysis于11月27日发布Trainium3推理测试及成本模型：在p90交互速度135 tok/s/用户、三年租赁价格、60%利用率及Z.ai词元标价假设下，Trainium3＋vLLM的建模利润率为73.5%，GB300＋SGLang为53%。这是机构估算，非两家公司实际利润率；部分首词延迟指标仍落后。原文未列时区及时刻，保守纳入7天补充窗口。",
+      "analysis": "推断：测试增强了定制ASIC在推理端的经济性竞争证据，但优势能否跨模型、跨软件栈延续尚未证实。",
+      "evidence_quote": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+      "details": {
+        "kind": "investment",
+        "background": "新增证据来自机构自建AgentX、InferenceX及UBenchX测试。作者披露AWS架构团队协助理解架构及验证实验，尚不能视为独立采购验收。",
+        "metrics": [
+          {
+            "name": "Trainium3/vLLM建模推理利润率",
+            "value": "73.5",
+            "unit": "%",
+            "period": "2026-11-27报告；三年租赁价格情景",
+            "comparison": "GB300/SGLang为53%；p90速度135 tok/s/用户、利用率60%",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Amazon（AMZN，NASDAQ）｜自研AI ASIC及云服务",
+            "direction": "获得新增测试证据",
+            "reason": "报告测试AWS Trainium3；未披露由此产生的订单或收入变化。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "NVIDIA（NVDA，NASDAQ）｜AI GPU",
+            "direction": "潜在推理竞争压力",
+            "reason": "GB300为测试对照产品；订单迁移及定价影响尚未证实。",
+            "relationship": "potential",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "若真实客户负载能复现成本优势，且迁移成本与可用容量允许，云客户可能调整加速器使用组合，影响AWS推理服务成本及商用GPU需求；采购价格、软件效率和利用率决定收益，不能将模型利润率代入公司财报。",
+        "watchpoints": [
+          "其他模型和精度下的独立复测、软件配置及首词延迟。",
+          "真实租赁价格、利用率和客户迁移后的单位词元成本。"
+        ],
+        "risks": [
+          "比较采用不同软件栈，价格和利用率假设变化可能改变排序。",
+          "部分首词延迟落后；测试结果不能证明普遍性能领先或新增订单。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "SemiAnalysis：Trainium3推理与微架构测试",
+            "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+            "supports": "支持测试方法、利润率模型条件、GB300对照及首词延迟限制。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "newsletter.semianalysis.com",
+        "original_url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+        "canonical_url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c17e78d25fd7e2f93556bb0653d54033805efd862a2548ae77e0adeda1c7e738",
+      "category": "ai_industry_chain",
+      "importance": 2,
+      "fact_summary": "Gartner于11月24日发布预测，预计2027年欧洲AI优化服务器支出为797亿美元，数据中心系统支出为1,676.52亿美元、同比增长29.7%。新增为区域支出预测，均属机构估算，并非已签采购或市场一致预期。来源未列精确时刻，纳入7天补充窗口。",
+      "analysis": "推断：欧洲预算增长为AI服务器提供潜在需求支撑，但价格上涨可能放大支出增速，不能直接换算为新增设备量。",
+      "evidence_quote": "AI-Optimized Server Spending in Europe to Total $79.7 Billion in 2027",
+      "details": {
+        "kind": "investment",
+        "background": "Gartner将计算需求与服务器涨价共同列为驱动因素；数据中心系统口径大于AI服务器，未披露厂商份额或订单分配。",
+        "metrics": [
+          {
+            "name": "欧洲AI优化服务器支出",
+            "value": "797",
+            "unit": "亿美元",
+            "period": "2027年",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "欧洲数据中心系统支出",
+            "value": "1,676.52",
+            "unit": "亿美元",
+            "period": "2027年",
+            "comparison": "同比增长29.7%；2026年亦为预测口径",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Supermicro（SMCI，NASDAQ）｜AI服务器及整机系统",
+            "direction": "潜在区域需求机会",
+            "reason": "仅为行业映射；Gartner未确认公司获得对应订单。",
+            "relationship": "potential",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "若欧洲预算转成实际设备采购，具备当地交付能力的服务器厂商可能增加收入；Supermicro能否兑现取决于份额和交付。零部件涨价可能同步推高销售额与成本，毛利及现金流还需结合报价、库存和回款判断。",
+        "watchpoints": [
+          "欧洲AI服务器实际订单与出货量、ASP拆分。",
+          "厂商区域收入、毛利率及库存周转。"
+        ],
+        "risks": [
+          "预测可能修订，预算可能因融资、供电或交付约束延期。",
+          "支出增速包含价格因素，且不能证明任何厂商获得份额。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Gartner：2027年欧洲IT支出预测",
+            "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-24-gartner-forecasts-information-technology-spending-in-europe-to-grow-9-9-percent-in-2027",
+            "supports": "支持AI服务器支出、数据中心系统预测及价格驱动因素。"
+          },
+          {
+            "id": "e2",
+            "name": "Supermicro官网：业务范围背景材料（2026-10-22）",
+            "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Introduces-the-NVIDIA-Vera-CPU-Rack-a-256-CPU-100-Liquid-Cooled-Rack-Scale-Solution-Complementing-the-NVIDIA-Vera-Rubin-Platform-for-Agentic-AI-at-Scale/default.aspx",
+            "supports": "仅支持SMCI的NASDAQ代码及AI服务器业务身份，不支持欧洲新增订单。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.gartner.com",
+        "original_url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-24-gartner-forecasts-information-technology-spending-in-europe-to-grow-9-9-percent-in-2027",
+        "canonical_url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-24-gartner-forecasts-information-technology-spending-in-europe-to-grow-9-9-percent-in-2027",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "e531207f26e90212bdacfc86ed94d47294d1cfe83a1578398138705ba0bab5f9",
+      "category": "semiconductor",
+      "importance": 2,
+      "fact_summary": "AP引述台积电及白宫称，亚利桑那第五期扩建拟于美国当地12月4日举行动土活动。报道发表于北京时间11月26日06:56，纳入7天补充窗口。新增为建设日程确认，活动尚未发生；本期投资额、制程及月产能未在报道中披露。",
+      "analysis": "推断：日程确认有助跟踪美国制造扩张，尚不足以上调近期收入或产能预期。",
+      "evidence_quote": "Trump heads to Arizona next week for a high-stakes expansion of TSMC’s computer chip factories",
+      "details": {
+        "kind": "investment",
+        "background": "原始报道有公司归属表述，尚缺本期工程参数。",
+        "supplyChain": [
+          {
+            "segment": "台积电（TSM，NYSE）｜晶圆代工及项目投资方",
+            "direction": "扩建日程推进",
+            "reason": "AP引述公司确认活动安排。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "若施工、设备安装和客户排程随后落实，项目才可能形成有效晶圆供给；建设支出先影响现金流，收入和毛利仍取决于投产、良率及利用率。",
+        "watchpoints": [
+          "实际动土及工程范围。",
+          "工艺、月产能、设备进场及量产指引。"
+        ],
+        "risks": [
+          "日程可能变更，缺乏近期盈利量化依据。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "AP：台积电亚利桑那扩建动土安排",
+            "url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85",
+            "supports": "支持计划日期及公司确认归属。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "apnews.com",
+        "original_url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85",
+        "canonical_url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
