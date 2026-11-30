@@ -1,0 +1,884 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "00c473ea-143a-48c9-9607-2be845909c2c",
+  "report_date": "2026-11-30",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-11-30｜统计：2026-11-29 08:12:17—2026-11-30 08:12:17；更新回溯至11-27 08:12:17（北京时间）",
+  "collected_at": "2026-11-30T00:36:45.222Z",
+  "review_status": "approved",
+  "approved_at": "2026-11-30T00:36:45.239Z",
+  "reviewed_content_sha256": "fde0a1322c46386242c19c1c439f3ed87da90c95fa523a3ee591e75aee5b6983",
+  "items": [
+    {
+      "id": "f9d5d58ce748f83c8161da2b0be589e322cafa3312fec75075f76656ee179e06",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "Pydantic AI 官方宣布，2.77.0增加SQLite、Postgres和MongoDB会话存储后端，并提供历史压缩接口与压缩事件。发布页标注11月27日，属于本轮72小时回溯，可用于长会话持久化与上下文管理。[项目仓库](https://github.com/pydantic/pydantic-ai)",
+      "analysis": "这次更新值得构建长会话助手的团队关注：存储与压缩接口更便于组合。升级时需处理会话存储类更名和事件类型变化；使用MCP采样与共享并发限制器的应用还应检查发布说明中的已知问题。",
+      "evidence_quote": "v2.77.0 (2026-11-27)",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "为Python Agent提供工具调用、会话管理和可组合的执行能力，本次重点涉及持久化与历史压缩。",
+        "change": {
+          "summary": "正式发布2.77.0，增加ConversationStore数据库后端、历史压缩接口及压缩事件。",
+          "version": "2.77.0",
+          "type": "release",
+          "publishedAt": "2026-11-27",
+          "evidenceRefs": [
+            "pa1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "ConversationStore增加SQLite、Postgres和MongoDB后端。",
+            "evidenceRefs": [
+              "pa1"
+            ]
+          },
+          {
+            "description": "提供Agent.compact_history()、压缩能力钩子及CompactionStartEvent、CompactionEndEvent。",
+            "evidenceRefs": [
+              "pa1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为长会话助手保存对话，并在继续执行前压缩历史。",
+            "evidenceRefs": [
+              "pa1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库软件代码及随附文档。",
+          "evidenceRefs": [
+            "pa2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "旧会话存储类名仍可导入，但会产生弃用警告；部分MCP并发限制器组合仍有已知挂起问题。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "pa1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "pa1",
+            "name": "2.77.0官方发布说明",
+            "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
+            "supports": "发布日期、数据库后端、压缩接口及升级限制。"
+          },
+          {
+            "id": "pa2",
+            "name": "MIT授权文件",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/main/LICENSE",
+            "supports": "软件与文档的MIT授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
+        "canonical_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "2e3603760d4bc5c04cce1040eefa71759bf22a1da09ddca2b98fc39e6fec8e00",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "Octop Memory 官方仓库称，它为Agent保存偏好、事实与项目上下文，支持全文召回、证据引用、导入导出和MCP接入。本次作为持续维护项目发现收录；Changelog的11月26日条目提供维护证据，可用于跨会话记忆。[项目仓库](https://github.com/TencentCloud/octop-memory)",
+      "analysis": "适合希望让记忆独立于单一助手宿主的开发者，可先从本地存储和词法检索开始。README与Changelog标注的版本不一致，接入前应确认安装包所含功能；自动提炼仍需另行配置模型。",
+      "evidence_quote": "Help your agent remember what matters.",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "把助手偏好、事实和项目决定保存为可召回、可迁移的长期记忆。",
+        "technical": [
+          {
+            "description": "核心使用Python标准库及SQLite/FTS5，手动保存和词法召回不需要模型。",
+            "evidenceRefs": [
+              "om1"
+            ]
+          },
+          {
+            "description": "支持PostgreSQL、证据引用和带排序、去重、token预算的召回。",
+            "evidenceRefs": [
+              "om1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "保存个人助手偏好，并在支持的宿主之间迁移项目记忆。",
+            "evidenceRefs": [
+              "om1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库软件代码。",
+          "evidenceRefs": [
+            "om3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "自动提取、晋升检查和页面再生成需要注入LLMClient，安装包本身不会配置模型。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "om1"
+            ]
+          },
+          {
+            "description": "Changelog标有2026-11-26的1.0.7条目；本次按项目发现收录，不据此判定安装包发布状态。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "om1",
+              "om2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "om1",
+            "name": "官方仓库README",
+            "url": "https://github.com/TencentCloud/octop-memory",
+            "supports": "记忆能力、存储机制、迁移接口及模型配置要求。"
+          },
+          {
+            "id": "om2",
+            "name": "官方Changelog",
+            "url": "https://github.com/TencentCloud/octop-memory/blob/main/CHANGELOG.md",
+            "supports": "11月26日维护条目及独立HTTP MCP能力。"
+          },
+          {
+            "id": "om3",
+            "name": "MIT授权文件",
+            "url": "https://github.com/TencentCloud/octop-memory/blob/main/LICENSE",
+            "supports": "代码MIT授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/TencentCloud/octop-memory",
+        "canonical_url": "https://github.com/TencentCloud/octop-memory",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c7d21c81942f9a6adeb332bf80858e2c31a2b97df4b5863a66bdcf70e987cd5a",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Yazi 官方仓库称，它以异步I/O提供终端文件管理，整合多标签、跨目录选择、预览、批量重命名和Lua插件。本次作为项目发现收录；9月1日的26.9.1提供近90天维护证据，官方仍标注为公开测试阶段。[项目仓库](https://github.com/sxyazi/yazi)",
+      "analysis": "适合频繁在终端浏览素材、筛选目录和批量处理文件的用户。预览、任务管理与插件组合具有工程价值，但项目仍处于快速开发阶段，采用时需要固定版本并关注配置及插件兼容性。",
+      "evidence_quote": "Yazi - ⚡️ Blazing Fast Terminal File Manager",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "在终端中统一文件浏览、预览和批量操作，减少大型目录处理中的工具切换。",
+        "technical": [
+          {
+            "description": "使用非阻塞异步I/O，并将CPU任务分配到多个线程。",
+            "evidenceRefs": [
+              "yz1"
+            ]
+          },
+          {
+            "description": "提供Lua插件和虚拟文件系统，可扩展预览、搜索及远程文件管理。",
+            "evidenceRefs": [
+              "yz1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "跨目录选择文件、查看预览并执行批量重命名或归档操作。",
+            "evidenceRefs": [
+              "yz1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "代码；图标另设LICENSE-ICONS文件。",
+          "evidenceRefs": [
+            "yz1",
+            "yz3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方将项目列为公开测试，明确提示快速开发期间可能出现破坏性变化。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "yz1"
+            ]
+          },
+          {
+            "description": "26.9.1发布于9月1日，发布页显示此后仍有主分支提交；作为维护中的项目发现收录。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "yz2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "yz1",
+            "name": "官方仓库README",
+            "url": "https://github.com/sxyazi/yazi",
+            "supports": "文件管理能力、异步机制、插件和公开测试状态。"
+          },
+          {
+            "id": "yz2",
+            "name": "26.9.1官方发布页",
+            "url": "https://github.com/sxyazi/yazi/releases/tag/v26.9.1",
+            "supports": "近期维护证据。"
+          },
+          {
+            "id": "yz3",
+            "name": "MIT授权文件",
+            "url": "https://github.com/sxyazi/yazi/blob/main/LICENSE",
+            "supports": "代码MIT授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/sxyazi/yazi",
+        "canonical_url": "https://github.com/sxyazi/yazi",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "e3f1a62751b513f81ff84eaf2d94c0a86d44f01a16b83f5e52cad36ec7b25912",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Dufs 官方仓库称，它为目录提供HTTP/WebDAV文件服务，支持上传、搜索、目录打包、断点传输和访问控制。本次作为Rust工程工具发现收录；10月17日的0.47.0提供维护证据，可用于局域网文件交付与脚本传输。[项目仓库](https://github.com/sigoden/dufs)",
+      "analysis": "将文件共享、WebDAV和断点传输集中到一个工具，适合临时交付素材或连接已有传输脚本。默认只读与逐项开启写操作便于限定行为，部署时仍需理解路径授权和符号链接选项的范围。",
+      "evidence_quote": "Dufs is a distinctive utility file server that supports static serving, uploading, searching, accessing control, webdav...",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "把文件目录直接变成可浏览、传输和管理的HTTP服务。",
+        "technical": [
+          {
+            "description": "同时支持WebDAV、断点上传下载和目录ZIP打包。",
+            "evidenceRefs": [
+              "df1"
+            ]
+          },
+          {
+            "description": "通过路径授权规则及独立选项控制上传、删除、搜索和目录外符号链接访问。",
+            "evidenceRefs": [
+              "df1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在局域网交付文件，并通过curl或WebDAV客户端继续传输。",
+            "evidenceRefs": [
+              "df1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT OR Apache-2.0",
+          "scope": "仓库代码，可任选其中一种许可。",
+          "evidenceRefs": [
+            "df1",
+            "df3",
+            "df4"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "默认以只读模式提供目录；0.47.0包含路径别名ACL绕过等修复，提供近期维护证据。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "df1",
+              "df2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "df1",
+            "name": "官方仓库README",
+            "url": "https://github.com/sigoden/dufs",
+            "supports": "文件服务能力、授权选项及双许可选择。"
+          },
+          {
+            "id": "df2",
+            "name": "0.47.0官方发布说明",
+            "url": "https://github.com/sigoden/dufs/releases/tag/v0.47.0",
+            "supports": "10月17日维护版本及路径权限修复。"
+          },
+          {
+            "id": "df3",
+            "name": "MIT授权文件",
+            "url": "https://github.com/sigoden/dufs/blob/main/LICENSE-MIT",
+            "supports": "MIT授权条款。"
+          },
+          {
+            "id": "df4",
+            "name": "Apache授权文件",
+            "url": "https://github.com/sigoden/dufs/blob/main/LICENSE-APACHE",
+            "supports": "Apache-2.0授权条款。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/sigoden/dufs",
+        "canonical_url": "https://github.com/sigoden/dufs",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "4bcb5d6c3815fc4f075c83a074b7a221c9597e672b03f2aee35221fda19dda61",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "HyperFrames 官方宣布，0.9.107修复并发渲染缓存清理、预览片段定位与编辑历史，并调整视频帧提取的CPU分配。这个将HTML等内容渲染为MP4的工具，发布页标注11月29日，属于24小时内更新。[项目仓库](https://github.com/heygen-com/hyperframes)",
+      "analysis": "适合已有HTML视频合成流水线、需要并发渲染或继续编辑项目的团队。此次价值集中在缓存与编辑状态可靠性；资源消耗改善仍需按目标素材和并发配置评估，不能视为独立性能测试结论。",
+      "evidence_quote": "HyperFrames v0.9.107",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "将HTML、CSS、JavaScript与媒体素材组合成可编辑的视频项目及MP4输出。",
+        "change": {
+          "summary": "正式发布0.9.107，修复渲染缓存、预览片段ID与编辑历史，并调整帧提取资源分配。",
+          "version": "0.9.107",
+          "type": "release",
+          "publishedAt": "2026-11-29",
+          "evidenceRefs": [
+            "hf1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "以HTML和可寻址动画驱动视频渲染，支持本地CLI及Agent接入。",
+            "evidenceRefs": [
+              "hf2"
+            ]
+          },
+          {
+            "description": "正在运行的渲染保留自己的视频帧缓存，避免被其他渲染的清理过程移除。",
+            "evidenceRefs": [
+              "hf1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "将脚本化视频项目批量渲染，并继续修改字幕、标题或剪辑。",
+            "evidenceRefs": [
+              "hf2"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "开源框架代码，不据此推定外部模型或媒体素材授权。",
+          "evidenceRefs": [
+            "hf2",
+            "hf3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "维护者称新版减少多核机器读取视频帧时的内存消耗；这是发布方说明。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "hf1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "hf1",
+            "name": "0.9.107官方发布说明",
+            "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.9.107",
+            "supports": "发布日期、缓存和编辑修复及资源分配变化。"
+          },
+          {
+            "id": "hf2",
+            "name": "官方仓库README",
+            "url": "https://github.com/heygen-com/hyperframes",
+            "supports": "HTML视频渲染、CLI与Agent工作流。"
+          },
+          {
+            "id": "hf3",
+            "name": "Apache授权文件",
+            "url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+            "supports": "Apache-2.0授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.9.107",
+        "canonical_url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.9.107",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "517b39ac094e8c62ad2036e7321ddcefe765159a32bfb9debe4231eaa16f12c9",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "Piper 官方仓库称，它提供本地神经语音合成，包含CLI、HTTP服务、Python和C/C++接口。本次作为语音工具发现收录；9月4日的1.8.0提供近90天维护证据，适合离线朗读与应用集成，音色授权需单独确认。[项目仓库](https://github.com/OHF-Voice/piper1-gpl)",
+      "analysis": "适合需要本地播报、无障碍朗读或嵌入语音输出的应用。集成前应分别评估引擎与所选音色：代码许可不替代权重和训练数据授权，官方仍在招募维护者，持续维护安排也值得跟进。",
+      "evidence_quote": "Fast and local neural text-to-speech engine",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "为应用提供本地文本转语音能力，支持命令行及多种编程接口。",
+        "technical": [
+          {
+            "description": "内嵌espeak-ng进行音素处理，提供Python、C/C++和HTTP接口。",
+            "evidenceRefs": [
+              "pp1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为离线应用加入文本朗读与语音播报。",
+            "evidenceRefs": [
+              "pp1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "GPL-3.0-or-later",
+          "scope": "引擎代码；不统一覆盖音色权重与训练数据。",
+          "evidenceRefs": [
+            "pp3",
+            "pp4"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "1.8.0于9月4日发布；仓库正招募维护者。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "pp1",
+              "pp2"
+            ]
+          },
+          {
+            "description": "官方说明模型卡的License行只描述对应数据集，评估音色授权还需追溯微调来源。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "pp4"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "pp1",
+            "name": "官方仓库README",
+            "url": "https://github.com/OHF-Voice/piper1-gpl",
+            "supports": "本地语音合成、集成接口及维护者招募。"
+          },
+          {
+            "id": "pp2",
+            "name": "1.8.0官方发布页",
+            "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.8.0",
+            "supports": "9月4日维护版本。"
+          },
+          {
+            "id": "pp3",
+            "name": "GPL授权文件",
+            "url": "https://github.com/OHF-Voice/piper1-gpl/blob/main/COPYING",
+            "supports": "GNU GPL第三版条款。"
+          },
+          {
+            "id": "pp4",
+            "name": "官方引擎与音色授权说明",
+            "url": "https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md",
+            "supports": "GPL-3.0-or-later代码授权与音色、数据授权边界。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/OHF-Voice/piper1-gpl",
+        "canonical_url": "https://github.com/OHF-Voice/piper1-gpl",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "2691334bdbb62800483215901225a4778cac2ac204c0820b184f88d9b39eafd9",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "Memray 官方仓库称，它追踪Python代码、原生扩展和解释器的内存分配，提供调用栈、火焰图与统计报告。本次作为性能工具发现收录；补查确认11月26日已发布1.21.0，可用于定位高内存占用、泄漏和分配热点。[项目仓库](https://github.com/bloomberg/memray)",
+      "analysis": "适合同时包含Python和C/C++扩展的应用，可将内存增长关联到分配调用栈。原生追踪会增加开销，排障时应评估对目标负载的影响；官方支持范围为Linux和macOS。",
+      "evidence_quote": "Memray is a memory profiler for Python.",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "记录应用内存分配及调用栈，帮助解释内存占用、泄漏与分配热点。",
+        "technical": [
+          {
+            "description": "覆盖Python代码、原生扩展与解释器自身的分配，并保留原生调用栈。",
+            "evidenceRefs": [
+              "mr1"
+            ]
+          },
+          {
+            "description": "通过CLI或库采集数据，生成火焰图、表格等报告。",
+            "evidenceRefs": [
+              "mr1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "排查Python服务及C/C++扩展造成的高内存占用和分配热点。",
+            "evidenceRefs": [
+              "mr1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库软件代码。",
+          "evidenceRefs": [
+            "mr3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方仅支持Linux和macOS，原生代码追踪可按需开启或关闭。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "mr1"
+            ]
+          },
+          {
+            "description": "1.21.0发布页标注11月26日，作为维护证据使用，不计入72小时更新。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "mr2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "mr1",
+            "name": "官方仓库README",
+            "url": "https://github.com/bloomberg/memray",
+            "supports": "分配追踪、原生栈、报告和平台限制。"
+          },
+          {
+            "id": "mr2",
+            "name": "1.21.0官方发布说明",
+            "url": "https://github.com/bloomberg/memray/releases/tag/v1.21.0",
+            "supports": "11月26日正式版本及近期维护情况。"
+          },
+          {
+            "id": "mr3",
+            "name": "Apache授权文件",
+            "url": "https://github.com/bloomberg/memray/blob/main/LICENSE",
+            "supports": "Apache-2.0授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/bloomberg/memray",
+        "canonical_url": "https://github.com/bloomberg/memray",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "5b6a7058f229b8b6c6319819b3762bf64a0e43d2a535e3dafbf91348bc29aa95",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "Opengrep 官方仓库称，它通过语义匹配、数据流和跨函数、跨文件污点追踪检查代码安全问题，兼容Semgrep规则并支持SARIF输出。本次作为项目发现收录；11月25日的2.1.0提供维护证据，可接入CI安全检查。[项目仓库](https://github.com/opengrep/opengrep)",
+      "analysis": "适合已有规则资产、希望在CI中开展跨文件安全检查的团队。兼容规则和标准输出降低了接入成本，但不同语言的分析深度仍应按实际代码验证，更新忽略规则时也需重新确认扫描范围。",
+      "evidence_quote": "Static code analysis engine to find security issues in code.",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "以静态分析发现代码中的安全问题，并支持复用Semgrep规则。",
+        "technical": [
+          {
+            "description": "提供语义与类型感知匹配、跨函数及跨文件污点追踪。",
+            "evidenceRefs": [
+              "og1"
+            ]
+          },
+          {
+            "description": "支持SARIF、JSON输出，以及内存和执行时间限制。",
+            "evidenceRefs": [
+              "og1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在CI中运行既有安全规则，并将结果送入支持SARIF的平台。",
+            "evidenceRefs": [
+              "og1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "LGPL-2.1",
+          "scope": "仓库代码；使用的外部规则另按其授权处理。",
+          "evidenceRefs": [
+            "og3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "2.1.0发布页标注11月25日，包含污点传播、超时和文件筛选修正，超出本轮72小时更新窗口。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "og2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "og1",
+            "name": "官方仓库README",
+            "url": "https://github.com/opengrep/opengrep",
+            "supports": "静态分析、规则兼容、输出格式和资源限制。"
+          },
+          {
+            "id": "og2",
+            "name": "2.1.0官方发布说明",
+            "url": "https://github.com/opengrep/opengrep/releases/tag/v2.1.0",
+            "supports": "近期维护版本与扫描行为变化。"
+          },
+          {
+            "id": "og3",
+            "name": "LGPL授权文件",
+            "url": "https://github.com/opengrep/opengrep/blob/main/LICENSE",
+            "supports": "LGPL第二点一版授权条款。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/opengrep/opengrep",
+        "canonical_url": "https://github.com/opengrep/opengrep",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "1525bd7655ff67e9ced0375749364ae6b8bbb3d1755dc588f0e39ec109036207",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "Hyperledger Fabric 官方已于11月29日合并PR #5681，增加连接并发流上限，并补充Broadcast并发预算与空闲超时。这项节点改动将部分限制前移到请求解码前；对应发行版尚未确认，按已合并代码进展收录。[项目仓库](https://github.com/hyperledger/fabric)",
+      "analysis": "值得运行peer和orderer的团队关注，因为认证前的请求处理也需要资源边界。共享监听器的流限制可能覆盖共识流，参数需结合业务并发设置；采用发行包部署时仍须确认是否包含该提交。",
+      "evidence_quote": "comm: cap concurrent streams per connection",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "Fabric提供许可式分布式账本；本次改动针对节点认证前请求处理的并发资源边界。",
+        "change": {
+          "summary": "PR #5681于11月29日合并到main，尚未确认包含该提交的正式发行版。",
+          "type": "technical",
+          "publishedAt": "2026-11-29",
+          "evidenceRefs": [
+            "fb1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "在通信层设置可配置连接流上限，并在Broadcast首次Recv前获取服务级并发预算。",
+            "evidenceRefs": [
+              "fb1"
+            ]
+          },
+          {
+            "description": "空闲Broadcast流先占用较小的认证前配额，收到消息后转入主要预算并重置空闲超时。",
+            "evidenceRefs": [
+              "fb1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为Fabric节点配置认证前请求的并发和空闲连接处理边界。",
+            "evidenceRefs": [
+              "fb1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "源代码；仓库说明文档另采用CC-BY-4.0。",
+          "evidenceRefs": [
+            "fb2",
+            "fb3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "共享监听器的流上限也可能覆盖共识流，配置时需兼顾两类流量。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "fb1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "fb1",
+            "name": "已合并PR #5681",
+            "url": "https://github.com/hyperledger/fabric/pull/5681",
+            "supports": "合并日期、最终修订机制及共享监听器限制。"
+          },
+          {
+            "id": "fb2",
+            "name": "官方仓库README",
+            "url": "https://github.com/hyperledger/fabric",
+            "supports": "许可式账本定位及代码、文档授权区分。"
+          },
+          {
+            "id": "fb3",
+            "name": "Apache授权文件",
+            "url": "https://github.com/hyperledger/fabric/blob/main/LICENSE",
+            "supports": "代码Apache-2.0授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/hyperledger/fabric/pull/5681",
+        "canonical_url": "https://github.com/hyperledger/fabric/pull/5681",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "f0455c1be132d470d6ffe784ee4cb87c7970e058c2f63bf6691943db24b94a06",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Boost 官方仓库称，它帮助Filecoin存储提供者管理数据存储与检索，并与Lotus节点配合。本次作为持续维护项目发现收录；10月17日的2.5.3支持NV29，发布说明要求先升级Lotus至1.38.1，可供存储服务运维参考。[项目仓库](https://github.com/filecoin-project/boost)",
+      "analysis": "适合已经运行Filecoin节点、需要管理数据存储与检索流程的团队。其工程价值在节点业务管理和网络升级衔接；部署依赖Lotus版本，采用前应核对当前兼容矩阵及升级顺序。",
+      "evidence_quote": "Boost is a tool for Filecoin storage providers to manage data storage and retrievals on Filecoin.",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "为Filecoin存储提供者集中管理数据存储与检索流程。",
+        "technical": [
+          {
+            "description": "与Lotus节点配套运行，2.5.3支持NV29/Solstice网络升级。",
+            "evidenceRefs": [
+              "bs1",
+              "bs2"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为已有Filecoin存储服务搭建与Lotus配合的数据管理和检索流程。",
+            "evidenceRefs": [
+              "bs1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT OR Apache-2.0",
+          "scope": "仓库代码，README声明双许可。",
+          "evidenceRefs": [
+            "bs1",
+            "bs3",
+            "bs4"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "2.5.3发布页标注10月17日，并要求先将Lotus升级到1.38.1；本次作为近90天维护项目发现收录。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "bs2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "bs1",
+            "name": "官方仓库README",
+            "url": "https://github.com/filecoin-project/boost",
+            "supports": "存储与检索管理定位、Lotus配合及双许可声明。"
+          },
+          {
+            "id": "bs2",
+            "name": "2.5.3官方发布说明",
+            "url": "https://github.com/filecoin-project/boost/releases/tag/v2.5.3",
+            "supports": "维护日期、NV29支持及Lotus升级要求。"
+          },
+          {
+            "id": "bs3",
+            "name": "MIT授权文件",
+            "url": "https://github.com/filecoin-project/boost/blob/main/LICENSE-MIT",
+            "supports": "MIT授权条款。"
+          },
+          {
+            "id": "bs4",
+            "name": "Apache授权文件",
+            "url": "https://github.com/filecoin-project/boost/blob/main/LICENSE-APACHE",
+            "supports": "Apache-2.0授权声明。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/filecoin-project/boost",
+        "canonical_url": "https://github.com/filecoin-project/boost",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
