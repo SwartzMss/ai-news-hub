@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "96511353-b441-46cc-9d3f-adf966ea1563",
+  "report_date": "2026-12-01",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月1日",
+  "collected_at": "2026-12-01T00:32:59.309Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-01T00:32:59.320Z",
+  "reviewed_content_sha256": "a68776493afc2a24e63bc3f122e2b2d052bd06b478acdcf9b0277c4dd1e1f3c5",
+  "items": [
+    {
+      "id": "010f96593453f9acda52fb28224064cbcf7d7ba56282421a2c3e37196b006166",
+      "category": "social_event",
+      "importance": 3,
+      "fact_summary": "据扬子晚报11月30日报道，上海迪士尼戒指酬金纠纷的拾得者当日表示，双方下午经警方调解达成和解，失主向其道歉，并结清剩余5000元酬金。此前，双方约定酬金8000元，失主支付3000元后，对剩余款项产生争议。",
+      "analysis": null,
+      "evidence_quote": "失主向其诚恳道歉，并付清剩余5000元酬金",
+      "details": {
+        "kind": "news",
+        "background": "一名游客11月2日在上海迪士尼遗失戒指，其他游客次日归还。双方随后因酬金支付、拾得地点及归还时间产生纠纷。",
+        "keyFacts": [
+          {
+            "name": "双方约定的酬金",
+            "value": "8000",
+            "unit": "元",
+            "nature": "statement",
+            "evidenceRefs": [
+              "disney1",
+              "disney2"
+            ]
+          },
+          {
+            "name": "此前已支付款项",
+            "value": "3000",
+            "unit": "元",
+            "nature": "reported",
+            "evidenceRefs": [
+              "disney1",
+              "disney2"
+            ]
+          },
+          {
+            "name": "拾得者称和解后结清的款项",
+            "value": "5000",
+            "unit": "元",
+            "period": "2026-11-30",
+            "nature": "statement",
+            "evidenceRefs": [
+              "disney1",
+              "disney2"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-11-30下午",
+            "precision": "approximate",
+            "event": "拾得者称，双方经调解达成和解，失主道歉并转账结清剩余酬金。",
+            "evidenceRefs": [
+              "disney1",
+              "disney2"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "拾得者",
+            "statement": "双方已经和解，剩余酬金已收到。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "disney1",
+              "disney2"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "和解协议的具体条款未公开。"
+        ],
+        "evidence": [
+          {
+            "id": "disney1",
+            "name": "扬子晚报／紫牛新闻：戒指酬金纠纷和解进展",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34595633",
+            "supports": "报道双方此前的酬金约定，以及拾得者关于11月30日下午和解、收到剩余款项的陈述。"
+          },
+          {
+            "id": "disney2",
+            "name": "红星新闻：失主道歉并补款",
+            "url": "https://news.ifeng.com/c/8yTwYzhUOYC",
+            "supports": "报道戒指遗失、归还及酬金争议，并转述拾得者当日公布的和解结果。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.thepaper.cn",
+        "original_url": "https://www.thepaper.cn/newsDetail_forward_34595633",
+        "canonical_url": "https://www.thepaper.cn/newsDetail_forward_34595633",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "01deae3941d2dd7f0d02fa63eeadeac5183114640d98b99c7b468676f5876f07",
+      "category": "sports",
+      "importance": 3,
+      "fact_summary": "据四川在线11月30日报道，在当日进行的成都国际乒联混合团体世界杯比赛中，中国队以8比1战胜中国香港队，取得小组赛三连胜。林诗栋／蒯曼混双以2比1取胜，王楚钦、孙颖莎两场单打均以3比0获胜；孙颖莎对阵苏籽童的第二局比分为11比0。",
+      "analysis": null,
+      "evidence_quote": "国乒8比1击败中国香港队斩获三连胜 孙颖莎一局打出11比0",
+      "details": {
+        "kind": "news",
+        "background": "2026年国际乒联混合团体世界杯在成都举行，本场为中国队小组赛第三轮比赛。",
+        "keyFacts": [
+          {
+            "name": "团体总比分",
+            "value": "中国队8比1中国香港队",
+            "period": "2026-11-30",
+            "nature": "reported",
+            "evidenceRefs": [
+              "sport1",
+              "sport2"
+            ]
+          },
+          {
+            "name": "混双比分",
+            "value": "林诗栋／蒯曼2比1陈颢桦／杜凯琹",
+            "period": "2026-11-30",
+            "nature": "reported",
+            "evidenceRefs": [
+              "sport1",
+              "sport2"
+            ]
+          },
+          {
+            "name": "两场单打结果",
+            "value": "王楚钦3比0关文皓；孙颖莎3比0苏籽童",
+            "period": "2026-11-30",
+            "nature": "reported",
+            "evidenceRefs": [
+              "sport1",
+              "sport2"
+            ]
+          }
+        ],
+        "impacts": [
+          {
+            "description": "中国队取得本届赛事小组赛三连胜。",
+            "status": "observed",
+            "evidenceRefs": [
+              "sport1",
+              "sport2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "sport1",
+            "name": "四川在线：国乒战胜中国香港队取得三连胜",
+            "url": "https://sichuan.scol.com.cn/ggxw/202611/83366190.html",
+            "supports": "现场报道团体总比分、各盘结果、孙颖莎单局11比0及中国队小组赛战绩。"
+          },
+          {
+            "id": "sport2",
+            "name": "北京日报京报体育：混团世界杯中国队第三轮赛况",
+            "url": "https://xinwen.bjd.com.cn/content/s6b0d709fe4b039a8e2f43a31.html",
+            "supports": "独立报道比赛比分、出场组合及各局表现。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "sichuan.scol.com.cn",
+        "original_url": "https://sichuan.scol.com.cn/ggxw/202611/83366190.html",
+        "canonical_url": "https://sichuan.scol.com.cn/ggxw/202611/83366190.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "6197574df7f21a5443c66ed1e71cb5e9f1b6b5eb683895b95ddedf8b9b4e6b9e",
+      "category": "social_event",
+      "importance": 3,
+      "fact_summary": "据澎湃新闻11月30日报道，乌兰浩特教育局人员回应11岁学生在校园内被家长驾车撞伤一事，表示数名责任人已受处分。受伤学生家长称，肇事家长经班主任允许驾车入校，运送十箱矿泉水，并希望一次性解决赔偿问题。报道未披露处分的具体时间。",
+      "analysis": null,
+      "evidence_quote": "乌兰浩特一家长驾车入校11岁学生被撞伤，事发小学多人被处分",
+      "details": {
+        "kind": "news",
+        "background": "据受伤学生家长反映，孩子在学校被入校送水的家长驾驶车辆撞伤，后续涉及赔偿及校园车辆管理责任。",
+        "positions": [
+          {
+            "actor": "乌兰浩特教育局受访人员",
+            "statement": "数名相关责任人已受到处分。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "school1"
+            ]
+          },
+          {
+            "actor": "受伤学生家长李先生",
+            "statement": "肇事车辆获班主任允许入校，载十箱矿泉水给一年级；希望一次性解决赔偿问题。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "school1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "报道未披露各责任人的具体处分时间及处分种类。",
+          "赔偿方案和最终处理结果尚未披露。"
+        ],
+        "evidence": [
+          {
+            "id": "school1",
+            "name": "澎湃新闻：乌兰浩特学生校内被车辆撞伤及处分回应",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34591808",
+            "supports": "记者采访记录了学生家长对事故经过的陈述，以及教育局人员关于多人受处分的回应。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.thepaper.cn",
+        "original_url": "https://www.thepaper.cn/newsDetail_forward_34591808",
+        "canonical_url": "https://www.thepaper.cn/newsDetail_forward_34591808",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "75689f6b100aa9fa5d1de2a0ad1ae47ec254d32e0b4f0bb644867de502a55fe5",
+      "category": "social_event",
+      "importance": 3,
+      "fact_summary": "据香港中通社11月30日报道，王力宏与李靓蕾当日上午赴台北地方法院，就离婚后强制执行事项进行闭门协商。王力宏随后在工作人员协助下经员工管制通道离院。法院当日下午承认，工作人员未审慎考虑门禁管理及公平对待当事人的要求，处置不当，并向社会致歉。",
+      "analysis": null,
+      "evidence_quote": "台北地院就王力宏使用员工通道离院致歉 承认处置不当",
+      "details": {
+        "kind": "news",
+        "background": "王力宏与李靓蕾离婚后仍有执行事项需要协商，此次由台北地院安排闭门协商。",
+        "timeline": [
+          {
+            "time": "2026-11-30上午",
+            "precision": "approximate",
+            "event": "双方赴台北地院协商，结束后王力宏经工作人员协助，由员工管制通道离院。",
+            "evidenceRefs": [
+              "court1"
+            ]
+          },
+          {
+            "time": "2026-11-30下午",
+            "precision": "approximate",
+            "event": "台北地院发布新闻稿，承认处置不当并致歉。",
+            "evidenceRefs": [
+              "court1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "台北地方法院",
+            "statement": "该通道属于员工日常使用的管制通道。工作人员未审慎考量门禁管理及公平对待当事人的要求，处置确有不当。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "court1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "双方闭门协商的具体内容及结果未公开。"
+        ],
+        "evidence": [
+          {
+            "id": "court1",
+            "name": "香港中通社：台北地院就离院通道安排致歉",
+            "url": "https://www.hkcna.hk/h5/cn/content/s6b0d75cfe4b0fa9c01ec8e31.html",
+            "supports": "报道当天协商及离院经过，并转述法院关于通道性质、工作人员处置和致歉的声明。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.hkcna.hk",
+        "original_url": "https://www.hkcna.hk/h5/cn/content/s6b0d75cfe4b0fa9c01ec8e31.html",
+        "canonical_url": "https://www.hkcna.hk/h5/cn/content/s6b0d75cfe4b0fa9c01ec8e31.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "1ff8c560fdc17f181b1516ecedfc4c75d8635c2ca12311987d8fd3657989372e",
+      "category": "finance_consumption",
+      "importance": 2,
+      "fact_summary": "每日经济新闻11月30日晚报道，茅台酒销售公司已与张雪机车取得联系，对接员工福利购酒需求。张雪当日表示，计划年底向全体员工每人发一瓶茅台。茅台方面同时介绍，企业和个人均可在其全国自营店购买，每一客户单日每款产品可购10箱。",
+      "analysis": null,
+      "evidence_quote": "记者获悉，茅台酒销售公司已与张雪机车取得联系。",
+      "details": {
+        "kind": "news",
+        "background": "张雪称公司今年盈利，计划年底向全体员工发放茅台酒作为福利，并就批量采购向茅台询问服务渠道。",
+        "keyFacts": [
+          {
+            "name": "张雪提出的员工福利计划",
+            "value": "全体员工每人一瓶茅台酒",
+            "period": "2026年年底",
+            "nature": "statement",
+            "evidenceRefs": [
+              "maotai1"
+            ]
+          },
+          {
+            "name": "采购对接进展",
+            "value": "茅台酒销售公司已与张雪机车取得联系",
+            "period": "2026-11-30晚间",
+            "nature": "reported",
+            "evidenceRefs": [
+              "maotai1"
+            ]
+          },
+          {
+            "name": "茅台介绍的自营店购买数量",
+            "value": "每一客户单日每款产品可购买10箱",
+            "period": "2026-11-30",
+            "nature": "statement",
+            "evidenceRefs": [
+              "maotai1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "茅台酒销售公司负责人",
+            "statement": "对于张雪机车购酒为员工发放福利的需求，将全力满足并做好服务。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "maotai1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "最终采购数量、成交价格及福利实际发放安排尚未披露。"
+        ],
+        "evidence": [
+          {
+            "id": "maotai1",
+            "name": "每日经济新闻：茅台联系张雪对接购酒",
+            "url": "https://m.nbd.com.cn/articles/2026-11-30/4663491.html",
+            "supports": "记者跟进双方联系进展，并记录张雪的福利计划及茅台对自营店购买安排的说明。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m.nbd.com.cn",
+        "original_url": "https://m.nbd.com.cn/articles/2026-11-30/4663491.html",
+        "canonical_url": "https://m.nbd.com.cn/articles/2026-11-30/4663491.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "7cc26a888c9ca4dad68530367b3202df7e455dc8b29db286346d4b714e084ec1",
+      "category": "entertainment",
+      "importance": 2,
+      "fact_summary": "据厉娜11月30日22:49发布的本人声明，她否认曾遭所谓男领导职场性骚扰，也否认就此向任何人抱怨，并请求不要牵扯无辜之人。",
+      "analysis": null,
+      "evidence_quote": "没有任何所谓的男领导对我进行过职场性骚扰",
+      "details": {
+        "kind": "news",
+        "background": "厉娜与许飞近日共同参加综艺《后会友期》。此次声明针对有关厉娜个人经历的传闻。",
+        "timeline": [
+          {
+            "time": "2026-11-30T22:49:00+08:00",
+            "precision": "datetime",
+            "event": "厉娜发布声明，否认遭所谓男领导职场性骚扰及曾就此向他人抱怨。",
+            "evidenceRefs": [
+              "lina1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "厉娜",
+            "statement": "没有任何所谓的男领导对我进行过职场性骚扰",
+            "form": "quote",
+            "evidenceRefs": [
+              "lina1"
+            ]
+          },
+          {
+            "actor": "厉娜",
+            "statement": "自己从未就此向任何人抱怨，请不要牵扯无辜之人。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "lina1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "lina1",
+            "name": "厉娜本人声明",
+            "url": "https://www.sina.cn/news/detail/5371085996427208.html",
+            "supports": "展示厉娜本人声明原文及11月30日22:49的发布时间。"
+          },
+          {
+            "id": "lina2",
+            "name": "青岛新闻网：厉娜回应个人经历传闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34596389",
+            "supports": "刊载声明全文，并介绍厉娜与许飞共同参加综艺的背景。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.sina.cn",
+        "original_url": "https://www.sina.cn/news/detail/5371085996427208.html",
+        "canonical_url": "https://www.sina.cn/news/detail/5371085996427208.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
