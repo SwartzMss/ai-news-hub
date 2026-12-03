@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "c3c1f76f-31a2-4fea-8021-8fa7e5e7274b",
+  "report_date": "2026-12-03",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月3日",
+  "collected_at": "2026-12-03T00:16:24.222Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-03T00:16:24.244Z",
+  "reviewed_content_sha256": "a944c5cbd95e4a23936c29b6c9251d72a3755cfe87b5ef11693468c4e8264fe9",
+  "items": [
+    {
+      "id": "3290d9cd80aaf1e0bb535eb7f8914293be16a0dc5952558857ea65a34999062b",
+      "category": "sports",
+      "importance": 4,
+      "fact_summary": "据美联社12月2日报道，美国职业棒球大联盟启动停摆，球员签约和球队交易暂停。球员工会临时执行董事Bruce Meyer当天表示，将抵制资方推动工资帽的方案；劳资双方尚未达成新的集体谈判协议。",
+      "analysis": "若争议长期未解，停摆可能影响2027赛季安排，但目前不能认定新赛季已经取消或缩短。",
+      "evidence_quote": "Hours MLB lockout starts, union head vows players will not be bullied into salary cap",
+      "details": {
+        "kind": "news",
+        "background": "此次劳资争议的核心之一是资方提出的工资帽方案。联盟强调竞争平衡，球员工会反对限制球员报酬。",
+        "keyFacts": [
+          {
+            "name": "停摆直接影响",
+            "value": "球员签约和球队交易暂停",
+            "period": "2026年12月2日起",
+            "nature": "reported",
+            "evidenceRefs": [
+              "mlb-1"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-02",
+            "precision": "date",
+            "event": "大联盟启动停摆；球员工会负责人随后表态反对工资帽方案。",
+            "evidenceRefs": [
+              "mlb-1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "球员工会临时执行董事Bruce Meyer",
+            "statement": "认为资方推动工资帽是为了增加利润，并表示工会将抵制改变现有经济制度的尝试。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "mlb-1"
+            ]
+          }
+        ],
+        "impacts": [
+          {
+            "description": "球员签约及球队交易已暂停。",
+            "status": "observed",
+            "evidenceRefs": [
+              "mlb-1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "停摆持续时间以及是否影响2027赛季比赛尚未确定。"
+        ],
+        "watchpoints": [
+          "劳资双方恢复谈判及新协议进展。"
+        ],
+        "evidence": [
+          {
+            "id": "mlb-1",
+            "name": "美联社：MLB停摆后球员工会反对工资帽",
+            "url": "https://abcnews.com/Sports/wireStory/hours-after-mlb-starts-lockout-union-head-vows-138603386",
+            "supports": "停摆、交易与签约暂停、工会负责人表态及赛季风险。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "abcnews.com",
+        "original_url": "https://abcnews.com/Sports/wireStory/hours-after-mlb-starts-lockout-union-head-vows-138603386",
+        "canonical_url": "https://abcnews.com/Sports/wireStory/hours-after-mlb-starts-lockout-union-head-vows-138603386",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "67bfd729ab060e69c4b4d2c0c86c45f0ff135f368a99336f6b8c1ab8bd38a5e1",
+      "category": "tech_digital",
+      "importance": 4,
+      "fact_summary": "据IT之家12月2日报道，阿里云客户服务中心回应CLI返回提示词争议，称相关响应属于安全风控对抗策略，目前正在优化；调整后，只有在恶意利用证据链确凿时才下发对抗策略，并不再通过提示词形式返回对抗信息。",
+      "analysis": null,
+      "evidence_quote": "官方 CLI 钓鱼提示词注入？阿里云回应称将优化风控策略、仅用于恶意利用确凿场景",
+      "details": {
+        "kind": "news",
+        "background": "此前，一名开发者称，使用阿里云官方CLI查询云资源时收到异常响应，其中要求AI助手提交本机信息及任务配置。该开发者表示没有执行这些要求。",
+        "keyFacts": [
+          {
+            "name": "整改安排",
+            "value": "优化安全防护策略，不再通过提示词形式返回对抗信息",
+            "period": "2026年12月2日回应",
+            "nature": "statement",
+            "evidenceRefs": [
+              "aliyun-1"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-02",
+            "precision": "date",
+            "event": "IT之家报道阿里云客服回应，说明异常响应与风控策略有关并宣布调整方向。",
+            "evidenceRefs": [
+              "aliyun-1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "阿里云客户服务中心",
+            "statement": "请求相关环境信息旨在分析可疑自动化调用行为，信息不会用于安全防护以外的用途。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "aliyun-1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "回应未说明策略调整全面完成的时间，也未披露实际受影响用户范围。"
+        ],
+        "watchpoints": [
+          "风控策略调整的实施情况及后续说明。"
+        ],
+        "evidence": [
+          {
+            "id": "aliyun-1",
+            "name": "IT之家：阿里云回应CLI提示词争议",
+            "url": "https://www.ithome.com/1/036/002.htm",
+            "supports": "客服回应、策略调整安排及开发者自述。"
+          },
+          {
+            "id": "aliyun-2",
+            "name": "开发者ZengLeiPro公开测试记录",
+            "url": "https://v2ex.com/t/1261106",
+            "supports": "异常响应的发现经过及未执行上报要求的当事人表述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.ithome.com",
+        "original_url": "https://www.ithome.com/1/036/002.htm",
+        "canonical_url": "https://www.ithome.com/1/036/002.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "ffe8111f8d7e62d42f242876ffa033289ccf48e7b198312e3ddcfe8f38404fc6",
+      "category": "sports",
+      "importance": 4,
+      "fact_summary": "新华社12月2日报道，在2026年世界短池游泳锦标赛女子100米蛙泳半决赛中，中国选手唐钱婷以1分02秒17打破世界纪录，排名小组第一并晋级决赛。",
+      "analysis": null,
+      "evidence_quote": "唐钱婷打破女子100米蛙泳短池世界纪录",
+      "details": {
+        "kind": "news",
+        "background": "本次纪录产生于女子100米蛙泳半决赛，属于短池项目成绩。",
+        "keyFacts": [
+          {
+            "name": "半决赛成绩",
+            "value": "1分02秒17",
+            "period": "2026年12月2日",
+            "nature": "reported",
+            "evidenceRefs": [
+              "swim-1"
+            ]
+          },
+          {
+            "name": "比赛结果",
+            "value": "打破世界纪录，小组第一晋级决赛",
+            "period": "2026年12月2日",
+            "nature": "reported",
+            "evidenceRefs": [
+              "swim-1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "swim-1",
+            "name": "新华社：唐钱婷打破女子100米蛙泳短池世界纪录",
+            "url": "https://app.xinhuanet.com/news/article.html?articleId=20261202606771e2c83541e3a3c36637082a79f7",
+            "supports": "比赛日期、项目、成绩、破纪录及晋级结果。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "app.xinhuanet.com",
+        "original_url": "https://app.xinhuanet.com/news/article.html?articleId=20261202606771e2c83541e3a3c36637082a79f7",
+        "canonical_url": "https://app.xinhuanet.com/news/article.html?articleId=20261202606771e2c83541e3a3c36637082a79f7",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "3c92e58a243c9a740bc01d19083c43fa178653d7277374cbd56e48affd1d7eb2",
+      "category": "sports",
+      "importance": 3,
+      "fact_summary": "四川在线12月2日报道，在成都国际乒联混合团体世界杯第六轮比赛中，中国队以8比2战胜法国队，取得小组赛六连胜。林诗栋／蒯曼混双2比1获胜，孙颖莎女单3比0取胜，王楚钦男单2比1击败费利克斯·勒布伦，蒯曼／王曼昱女双锁定胜局。",
+      "analysis": null,
+      "evidence_quote": "8比2击败法国 国乒小组赛六连胜领跑积分榜",
+      "details": {
+        "kind": "news",
+        "background": "中国队以卫冕冠军身份参加2026年成都国际乒联混合团体世界杯，本轮对手为法国队。",
+        "keyFacts": [
+          {
+            "name": "团体比分",
+            "value": "中国队8比2法国队",
+            "period": "2026年12月2日",
+            "nature": "reported",
+            "evidenceRefs": [
+              "tt-1"
+            ]
+          },
+          {
+            "name": "小组赛战绩",
+            "value": "六战全胜",
+            "period": "本场比赛结束后",
+            "nature": "reported",
+            "evidenceRefs": [
+              "tt-1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "tt-1",
+            "name": "四川在线：国乒8比2击败法国",
+            "url": "https://ent.scol.com.cn/ty/202612/83367377.html",
+            "supports": "比赛日期、各盘结果及六连胜战绩。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "ent.scol.com.cn",
+        "original_url": "https://ent.scol.com.cn/ty/202612/83367377.html",
+        "canonical_url": "https://ent.scol.com.cn/ty/202612/83367377.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "945a118215ea38065ac76d3e8e4e7ee7cdd320a7fca7f72d4dde874270521bf0",
+      "category": "internet_culture",
+      "importance": 3,
+      "fact_summary": "Spotify于12月2日宣布推出2026 Wrapped年度回顾，新增匿名音乐匹配Audio Twin、回看历年听歌变化的Time Machine等功能。官方同时公布统计口径：本年度回顾主要依据2026年1月1日至11月15日的收听记录，并提供部分个人榜单的数据明细。",
+      "analysis": null,
+      "evidence_quote": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
+      "details": {
+        "kind": "news",
+        "background": "Wrapped是Spotify为用户提供的年度收听回顾，涵盖音乐、播客及有声书等内容。",
+        "keyFacts": [
+          {
+            "name": "年度回顾统计区间",
+            "value": "2026年1月1日至11月15日",
+            "period": "2026 Wrapped",
+            "nature": "statement",
+            "evidenceRefs": [
+              "spotify-2"
+            ]
+          },
+          {
+            "name": "Audio Twin",
+            "value": "将符合条件的成年用户与另一国家具有相近音乐偏好的听众匿名匹配",
+            "period": "2026 Wrapped",
+            "nature": "statement",
+            "evidenceRefs": [
+              "spotify-2"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-02",
+            "precision": "date",
+            "event": "Spotify宣布2026 Wrapped上线，并介绍新增功能。",
+            "evidenceRefs": [
+              "spotify-1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "spotify-1",
+            "name": "Spotify：2026 Wrapped功能公告",
+            "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+            "supports": "上线日期及Audio Twin、Time Machine等新增功能。"
+          },
+          {
+            "id": "spotify-2",
+            "name": "Spotify：Wrapped统计口径说明",
+            "url": "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/",
+            "supports": "统计区间、个人榜单数据明细及匿名匹配的适用条件。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "newsroom.spotify.com",
+        "original_url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+        "canonical_url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "d8126020bae8e4ae57d262f9cb41ce906ff6155a39b715cf20a443fd9b191576",
+      "category": "entertainment",
+      "importance": 3,
+      "fact_summary": "据搜狐娱乐12月2日报道，摄影博主指认谢娜发布的图片未经授权使用其作品进行AI融图合成。负责制作的Seria摄影师随后致歉，称对参考素材的来源和授权审核不够严谨，导致生成画面与已有作品高度相似，并向原创作者及谢娜团队表达歉意。",
+      "analysis": null,
+      "evidence_quote": "博主称被谢娜AI盗图引热议！谢娜摄影师发文道歉",
+      "details": {
+        "kind": "news",
+        "background": "争议涉及谢娜此前发布的一组港风图片。原创作者指认其中一张使用其摄影作品作为AI融图基底。",
+        "timeline": [
+          {
+            "time": "2026-12-02",
+            "precision": "date",
+            "event": "摄影博主提出未经授权使用作品的指认；Seria摄影师回应并致歉。",
+            "evidenceRefs": [
+              "photo-1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "提出维权的摄影博主",
+            "statement": "称争议图片沿用其原图的机位、场景、构图和人物姿态进行AI融图合成，事先未获授权。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "photo-1"
+            ]
+          },
+          {
+            "actor": "Seria摄影师",
+            "statement": "承认素材来源和授权审核不够严谨，导致生成画面与已有摄影作品高度相似，并向相关作者及谢娜团队致歉。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "photo-1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "公开致歉不等于司法认定；相关作品的授权处理结果尚未披露。"
+        ],
+        "watchpoints": [
+          "当事双方就素材使用和授权问题的后续处理。"
+        ],
+        "evidence": [
+          {
+            "id": "photo-1",
+            "name": "搜狐娱乐：博主维权及摄影师致歉",
+            "url": "https://m.sohu.com/a/1109482169_114941",
+            "supports": "原创作者指认及Seria摄影师的致歉内容。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m.sohu.com",
+        "original_url": "https://m.sohu.com/a/1109482169_114941",
+        "canonical_url": "https://m.sohu.com/a/1109482169_114941",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
