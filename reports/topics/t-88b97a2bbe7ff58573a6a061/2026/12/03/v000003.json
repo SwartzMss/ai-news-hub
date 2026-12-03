@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-88b97a2bbe7ff58573a6a061",
+    "name": "每日科技投资简报"
+  },
+  "report_id": "76627e97-20cc-44b3-b45b-47904738f85a",
+  "report_date": "2026-12-03",
+  "channel": "opensource",
+  "version": 3,
+  "title": "每日科技投资简报｜2026年12月3日｜截至北京时间08:11",
+  "collected_at": "2026-12-03T00:21:17.561Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-03T00:21:17.585Z",
+  "reviewed_content_sha256": "1757235ccc07b3353dac2448c076da05bc5b23e9e5c0398593b1ae1758bc2e31",
+  "items": [
+    {
+      "id": "14d37d970d5f6d8cf3a6943212f8a54942ef366eaea6aafce7db026f55d67d00",
+      "category": "semiconductor",
+      "importance": 5,
+      "fact_summary": "Credo于12月1日披露，截至10月31日的FY2027第二财季收入5.402亿美元，同比增长101.5%、环比增长12.8%，GAAP毛利率63.9%；第三财季收入指引6.45亿—6.55亿美元、GAAP毛利率指引62%—64%。新增为财报与指引，不能将集团增长全部归于光产品。原文无发布时刻，纳入72小时窗口。",
+      "analysis": "推断：高速连接需求继续支撑增长，但下一季度毛利率指引未显示明确扩张，收入增长向利润的传导仍需观察。",
+      "evidence_quote": "Credo Technology Group Holding Ltd Reports Second Quarter of Fiscal Year 2027 Financial Results",
+      "details": {
+        "kind": "investment",
+        "background": "公司业务同时覆盖铜连接、光连接及芯片；本次没有提供各产品收入拆分。",
+        "metrics": [
+          {
+            "name": "集团收入",
+            "value": "5.402",
+            "unit": "亿美元",
+            "period": "FY2027第二财季，截至2026年10月31日",
+            "comparison": "同比增长101.5%；环比增长12.8%",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "集团收入指引",
+            "value": "6.45—6.55",
+            "unit": "亿美元",
+            "period": "FY2027第三财季",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "GAAP毛利率指引",
+            "value": "62—64",
+            "unit": "%",
+            "period": "FY2027第三财季",
+            "comparison": "第二财季实际值63.9%",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Credo（CRDO，NASDAQ）：高速连接芯片及铜、光互连方案供应商",
+            "direction": "收入增长已披露",
+            "reason": "原文确认产品覆盖AEC、光收发器、硅光及DSP，未确认本季具体客户贡献。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：连接产品需求转为出货后可扩大收入；实际利润和现金流取决于产品毛利、费用投入、库存及回款，不能直接外推光模块盈利。",
+        "watchpoints": [
+          "指引兑现及铜、光产品收入拆分",
+          "客户集中度、库存与经营现金流"
+        ],
+        "risks": [
+          "集团收入未区分价格、数量及产品组合贡献。",
+          "客户采购节奏变化可能使高增长回落。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Credo FY2027第二财季业绩SEC附件",
+            "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+            "supports": "季度实际业绩、第三财季指引及产品范围。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.sec.gov",
+        "original_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+        "canonical_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "8c8f306813963e7f6c057ba12ea9cd77335c97d36c656cbec9763d81547c5352",
+      "category": "semiconductor",
+      "importance": 5,
+      "fact_summary": "Marvell于12月1日披露，FY2027第三财季收入31.55亿美元，同比增长52%，数据中心收入同比增长75%；第四财季收入指引为39亿美元±5%，预计数据中心收入同比超过翻倍，并上调FY2028收入展望。新增为实际业绩与后续指引更新。原文未列发布时刻，纳入72小时窗口。",
+      "analysis": "推断：业绩与指引共同支持AI基础设施芯片需求继续兑现，但产品组合及订单转化仍决定盈利改善幅度。",
+      "evidence_quote": "Q3 Net Revenue: $3.155 billion, a new record, grew by 52% year-on-year",
+      "details": {
+        "kind": "investment",
+        "background": "本次保留财报增量；集团数据不能全部归属于AI，公告未量化AI订单。",
+        "metrics": [
+          {
+            "name": "集团收入",
+            "value": "31.55",
+            "unit": "亿美元",
+            "period": "FY2027第三财季",
+            "comparison": "同比增长52%",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "集团GAAP毛利率",
+            "value": "52.8",
+            "unit": "%",
+            "period": "FY2027第三财季",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "集团收入指引",
+            "value": "39±5%",
+            "unit": "亿美元",
+            "period": "FY2027第四财季",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Marvell（MRVL，NASDAQ）：定制芯片及数据基础设施半导体供应商",
+            "direction": "经营增长已披露",
+            "reason": "公司确认数据中心业务增长，未逐一披露客户及订单金额。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：数据中心产品出货增加若按指引兑现，可扩大收入及毛利规模；盈利转化还需覆盖研发费用，并通过回款形成经营现金流。",
+        "watchpoints": [
+          "第四财季收入与GAAP毛利率兑现情况",
+          "定制芯片、光互连收入拆分及FY2028展望依据"
+        ],
+        "risks": [
+          "订单强劲表述缺少金额，不能等同已确认收入。",
+          "客户采购调整或产品组合变化可能削弱利润转化。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Marvell FY2027第三财季业绩8-K附件",
+            "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+            "supports": "实际收入、数据中心增速、毛利率及下一季度指引。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "investor.marvell.com",
+        "original_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+        "canonical_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "38c35aacca94d0ae047fbcb78b3ab2f23def2682cfb72d86f78f8f27f56d672a",
+      "category": "ai_industry_chain",
+      "importance": 4,
+      "fact_summary": "NVIDIA于12月1日宣布，基于Vera Rubin的Amazon EC2 P7 UltraServers及Rubin实例已正式可用。新增为云端商业可用状态，未披露部署数量、采购金额或收入；文中200万块新增GPU为此前公布的计划，不重复计入新增采购。原文未列发布时刻，纳入72小时窗口。",
+      "analysis": "推断：正式可用提供Rubin商业化推进信号，但无法据此判断大规模出货拐点或AWS新增收入规模。",
+      "evidence_quote": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "details": {
+        "kind": "investment",
+        "background": "事件聚焦云服务交付状态；厂商计算性能倍数不等同客户应用收益。",
+        "supplyChain": [
+          {
+            "segment": "Amazon（AMZN，NASDAQ）：AWS算力服务运营商",
+            "direction": "新实例商业化",
+            "reason": "NVIDIA公告与AWS产品页共同支持P7产品已推出。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          },
+          {
+            "segment": "NVIDIA（NVDA，NASDAQ）：Vera Rubin计算平台供应商",
+            "direction": "云平台部署已披露",
+            "reason": "公告明确P7采用Vera Rubin平台。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：可用容量若获得付费客户并提升利用率，可形成AWS计算收入；其回报取决于租价、折旧和运营成本。平台上线不能直接确定NVIDIA收入确认时点。",
+        "watchpoints": [
+          "开放区域、配额、实例定价与实际利用率",
+          "后续GPU出货及云资本开支披露"
+        ],
+        "risks": [
+          "正式可用可能仅覆盖有限容量。",
+          "性能提升若伴随更高采购及折旧成本，未必改善现金回报。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "NVIDIA：AWS Vera Rubin实例正式可用",
+            "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+            "supports": "12月1日商业可用状态及双方平台关系。"
+          },
+          {
+            "id": "e2",
+            "name": "AWS EC2 P7官方产品页",
+            "url": "https://aws.amazon.com/ec2/instance-types/p7/",
+            "supports": "P7-VeraRubin UltraServers及P7-Rubin产品信息；未标注发布日期。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "blogs.nvidia.com",
+        "original_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+        "canonical_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "43cd10905ad9ed44a17a9b518bd098db5668089b00eee8b682fb7beccba21c30",
+      "category": "semiconductor",
+      "importance": 4,
+      "fact_summary": "Amazon于12月1日宣布Trainium3SR进入有限预览，以配套SRAM芯片承担推理解码；同时将Trainium4计算性能目标更新为Trainium3的10倍，内存带宽5倍、容量2倍，计划2027年下半年可用。新增为预览状态和路线图更新，规格属厂商表述，尚非量产出货。原文无发布时刻，纳入72小时窗口。",
+      "analysis": "推断：自研异构推理方案可能增强AWS的成本竞争力，但有限预览和厂商规格尚不足以证明规模化经济优势。",
+      "evidence_quote": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+      "details": {
+        "kind": "investment",
+        "background": "Trainium3负责prefill，新增SRAM芯片负责decode；Trainium4此前已宣布，本次更新规格与可用时间。",
+        "metrics": [
+          {
+            "name": "Trainium4计算性能目标",
+            "value": "10",
+            "unit": "倍",
+            "period": "计划2027年下半年可用",
+            "comparison": "相对Trainium3；此前目标至少6倍",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "Trainium4内存带宽目标",
+            "value": "5",
+            "unit": "倍",
+            "period": "计划2027年下半年可用",
+            "comparison": "相对Trainium3；此前目标4倍",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Amazon（AMZN，NASDAQ）：自研AI ASIC设计方及云运营商",
+            "direction": "产品预览与路线图更新",
+            "reason": "公司直接宣布产品状态；未披露代工、封装及存储供应商。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：若软件适配、可供容量及单位词元成本达到目标，AWS可提高自研芯片使用率并改善服务毛利；新增建设和研发投入可能先压低自由现金流。",
+        "watchpoints": [
+          "预览扩容、商业价格及客户实际负载",
+          "Trainium4按期交付与实测性能"
+        ],
+        "risks": [
+          "缺少统一条件下的独立成本测试。",
+          "SRAM架构变化不能直接推出HBM总需求下降。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Amazon：Trainium3SR及Trainium4更新",
+            "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+            "supports": "有限预览、分工架构、规格目标及2027年下半年时间表。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.aboutamazon.com",
+        "original_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+        "canonical_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "817b955ed3472842d9965768a539baab8322ed2a25108f34b203cfac681e419d",
+      "category": "ai_industry_chain",
+      "importance": 4,
+      "fact_summary": "Diamondback等于北京时间12月2日20:00宣布，Vistra、Diamondback与Helix组建合资项目，未具名前沿AI实验室已签一期正式供电协议，PPA期限15年。一期规划486 MW，预计投资约23亿美元，目标2027年第四季度开始商业运营、2028年第二季度完成供电爬坡。新增为签约，尚未投运；纳入24小时窗口。",
+      "analysis": "推断：正式供电协议提高园区扩张的商业确定性，但供电容量能否转化为按期交付的AI算力，仍受建设和许可约束。",
+      "evidence_quote": "A leading frontier AI lab has executed definitive power agreements for phase one of the project.",
+      "details": {
+        "kind": "investment",
+        "background": "项目拟先以独立供电支持AI园区，之后争取电网连接；客户未公开。",
+        "metrics": [
+          {
+            "name": "一期规划发电容量",
+            "value": "486",
+            "unit": "MW",
+            "period": "目标2027年第四季度起运营",
+            "comparison": "预计2028年第二季度完成爬坡；不是IT负载",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "一期预计投资",
+            "value": "约23",
+            "unit": "亿美元",
+            "period": "一期建设",
+            "comparison": "三方合计计划，非已支出",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Vistra（VST，NYSE）：AI园区供电开发及运营商",
+            "direction": "长期售电合同已披露",
+            "reason": "公告确认其承担15年PPA下的供电开发、运营和能源服务。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "Diamondback Energy（FANG，NASDAQ）：项目土地及天然气供应方",
+            "direction": "项目参与已确认",
+            "reason": "公告确认提供土地并承诺燃料供应。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：合同支持先建设供电设施、再承接园区负荷；投运前主要体现资本支出，投运后才能逐步转为售电及燃料相关现金流。",
+        "watchpoints": [
+          "许可、融资及设备交付进度",
+          "客户负荷爬坡、合同价格与投资分摊"
+        ],
+        "risks": [
+          "供电计划不等于数据中心已建成或开始计费。",
+          "建设延期、成本超支或客户负荷不足可能压低回报。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Diamondback：Bryant Ranch AI园区供电协议",
+            "url": "https://www.globenewswire.com/news-release/2026/12/02/3413797/22886/en/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas.html",
+            "supports": "发布时间、正式协议、项目角色、规划容量及投资。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.globenewswire.com",
+        "original_url": "https://www.globenewswire.com/news-release/2026/12/02/3413797/22886/en/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas.html",
+        "canonical_url": "https://www.globenewswire.com/news-release/2026/12/02/3413797/22886/en/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "066aefa58f690d1645e5f7bf4a1ec1c0a7962b5455f6762d66e58ca60c2eb267",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "Cerebras与NVIDIA于12月1日宣布异构推理合作，初始方案将GB300 NVL72用于prefill、CS-3用于decode。公告称客户数据中心部署已开始，Cerebras Cloud服务预计2026年内可用；未披露客户、部署数量或合同金额。新增包括实际部署状态，超过一般合作意向。原文无发布时刻，纳入72小时窗口。",
+      "analysis": "推断：异构部署可能扩大两种计算架构的可服务市场，但缺少商业规模和单位成本证据，暂难量化利润贡献。",
+      "evidence_quote": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+      "details": {
+        "kind": "investment",
+        "background": "Dynamo协调两个推理阶段；NVLink Fusion及MGX目前仅为探索方向，不能计作已部署。",
+        "supplyChain": [
+          {
+            "segment": "Cerebras（CBRS，NASDAQ）：晶圆级计算系统及云服务供应商",
+            "direction": "异构系统部署已披露",
+            "reason": "联合公告确认CS-3参与方案，并称客户部署已开始。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "NVIDIA（NVDA，NASDAQ）：GPU平台与推理软件供应商",
+            "direction": "联合系统应用扩展",
+            "reason": "初始方案明确使用GB300 NVL72及Dynamo。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：已启动部署若转为客户验收和付费使用，可带动系统销售与云收入；盈利增量取决于GPU与CS-3配置、互连开销和整体利用率。",
+        "watchpoints": [
+          "付费客户、验收数量及合同金额",
+          "云服务年内上线、真实延迟与每词元成本"
+        ],
+        "risks": [
+          "已开始部署不等于完成验收或确认收入。",
+          "数据传输和调度开销可能抵消专用硬件优势。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Cerebras与NVIDIA异构推理合作公告",
+            "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+            "supports": "双方角色、初始系统、客户部署状态及云服务预期。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "nvidianews.nvidia.com",
+        "original_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "canonical_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "9620196298da103ed44d7373307a9e7bf93df837ffcce6e89b3a7ff93d4fcb70",
+      "category": "semiconductor",
+      "importance": 3,
+      "fact_summary": "NVIDIA于11月30日宣布，将要求非美国Neocloud供应商采用Fleet Intelligence，支持产品身份、位置验证及BIS审计，并继续现场交付后核查。公司称工具已覆盖超过10万块数据中心GPU，此为存量覆盖而非新增出货。新增为公司客户合规要求；未披露执行期限，保守纳入7天补充窗口。",
+      "analysis": "推断：要求可能增加海外客户部署摩擦，也可能降低渠道合规风险；尚无证据量化对订单或交付的净影响。",
+      "evidence_quote": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+      "details": {
+        "kind": "investment",
+        "background": "原文仅列11月30日日期，未列精确时刻。此处报告公司措施，不将其当作监管规则原文。",
+        "metrics": [
+          {
+            "name": "Fleet Intelligence已覆盖GPU",
+            "value": "超过100000",
+            "unit": "块",
+            "period": "截至2026年11月30日公告所述状态",
+            "comparison": "存量数据中心GPU；非新增销量",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "NVIDIA（NVDA，NASDAQ）：数据中心GPU供应商",
+            "direction": "海外客户合规要求收紧",
+            "reason": "公司明确对非美国Neocloud提出工具要求，未列具体客户。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：若验证成为销售或部署必要环节，客户实施成本和订单周期可能增加，影响交付及收入节奏；若提高交易可追溯性，也可能降低后续限制风险。",
+        "watchpoints": [
+          "适用存量或新增设备、执行期限及合同条件",
+          "海外订单、交付延期和合规费用披露"
+        ],
+        "risks": [
+          "公告没有披露拒单、停运或收入损失。",
+          "客户执行成本可能较低，实际经营影响有限。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "NVIDIA扩大国家安全与出口合规措施",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+            "supports": "非美国Neocloud工具要求、覆盖存量及交付后核查。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "nvidianews.nvidia.com",
+        "original_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "canonical_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
