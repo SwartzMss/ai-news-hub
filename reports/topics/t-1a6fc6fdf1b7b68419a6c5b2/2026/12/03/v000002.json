@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "f0c70e28-f74a-4548-89d7-ce22d146ad83",
+  "report_date": "2026-12-03",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-12-03｜统计：2026-12-02 08:08:50—12-03 08:08:50（北京时间）；更新回溯至11-30 08:08:50",
+  "collected_at": "2026-12-03T00:18:41.710Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-03T00:18:41.726Z",
+  "reviewed_content_sha256": "849d8f8cdc74964606f1ccc51e788d366d5d1c4141fe48dde9571a60283340b6",
+  "items": [
+    {
+      "id": "f860cfe853fe7bcecab8fae379aa78772fc1ad1087765144be4a359c7dde7d12",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "Everruns 官方仓库称，它以 Rust 提供 Agent 框架与持久运行时，将类型化工具、多轮会话和执行观察整合到统一 API。本次作为 discovery 收录；11月16日的0.53.1提供近期维护证据，适合嵌入应用或自托管运行。[项目仓库](https://github.com/everruns/everruns)",
+      "analysis": "值得关注的是应用内框架与共享运行时采用同一项目接口，便于探索从单应用到集中执行的路径。项目仍处于1.0之前，接入时应预留接口变动和实验能力调整的空间。",
+      "evidence_quote": "Everruns is an open-source framework and durable runtime for AI agents in Rust.",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "为应用提供定义 Agent、调用工具、管理多轮会话和观察执行的框架，也提供可自托管的运行时。",
+        "technical": [
+          {
+            "description": "从 Rust 函数生成工具 schema，并在会话中处理模型工具调用。",
+            "evidenceRefs": [
+              "ev1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在 Rust 应用中嵌入具备工具调用能力的多轮助手。",
+            "evidenceRefs": [
+              "ev1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库软件及随附文档；保留许可证要求的声明。",
+          "evidenceRefs": [
+            "ev3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "README 明确标注 pre-1.0、持续开发及实验性功能；11月16日0.53.1修复 Windows 沙箱客户端编译等问题。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "ev1",
+              "ev2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "ev1",
+            "name": "Everruns 官方仓库与 README",
+            "url": "https://github.com/everruns/everruns",
+            "supports": "框架、持久运行时、类型化工具、多轮会话、自托管与开发阶段。"
+          },
+          {
+            "id": "ev2",
+            "name": "Everruns 0.53.1 发布说明",
+            "url": "https://github.com/everruns/everruns/releases/tag/v0.53.1",
+            "supports": "11月16日发布及具体维护修复；不属于本轮72小时更新。"
+          },
+          {
+            "id": "ev3",
+            "name": "Everruns LICENSE",
+            "url": "https://github.com/everruns/everruns/blob/main/LICENSE",
+            "supports": "MIT 授权条款。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/everruns/everruns",
+        "canonical_url": "https://github.com/everruns/everruns",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "4ba20179c6333ede3390db904b30dd77b64d7d65c0830b6053a7ccd1b68c8b67",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Dust 官方仓库称，它以目录树和占用条展示大文件与大目录，支持大小过滤、文件类型分组和JSON输出，帮助定位磁盘空间消耗。本次作为成熟Rust工具 discovery 收录；11月25日的1.2.8提供近期维护证据。[项目仓库](https://github.com/bootandy/dust)",
+      "analysis": "适合快速排查构建产物、缓存和素材目录的空间占用，树形显示便于把大文件与父目录联系起来。1.2.8说明仅列版本递增，不能据此认定新增了具体功能。",
+      "evidence_quote": "A more intuitive version of du in rust",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "通过目录层级和空间占用展示，帮助用户寻找磁盘中的大文件与大目录。",
+        "technical": [
+          {
+            "description": "按终端高度选择较大的条目并递归展示，支持大小过滤、文件类型分组及 JSON 输出。",
+            "evidenceRefs": [
+              "du1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "排查工作站或服务器上缓存、构建目录和素材文件的空间消耗。",
+            "evidenceRefs": [
+              "du1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "du3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "11月25日发布1.2.8；发布说明仅为版本递增，本次只据此确认维护情况。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "du2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "du1",
+            "name": "Dust 官方仓库",
+            "url": "https://github.com/bootandy/dust",
+            "supports": "目录占用展示、过滤、分组和 JSON 输出能力。"
+          },
+          {
+            "id": "du2",
+            "name": "Dust 1.2.8 发布页",
+            "url": "https://github.com/bootandy/dust/releases/tag/v1.2.8",
+            "supports": "11月25日发布及维护证据。"
+          },
+          {
+            "id": "du3",
+            "name": "Dust LICENSE",
+            "url": "https://github.com/bootandy/dust/blob/master/LICENSE",
+            "supports": "Apache-2.0 授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/bootandy/dust",
+        "canonical_url": "https://github.com/bootandy/dust",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "8d397f7a7077f1abc0d4a3cf56d0427fd8ca111d3895398a65221596b37631ac",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "sherpa-onnx 官方仓库称，它提供离线语音识别、合成、说话人分离、增强和VAD，并提供多语言应用接口。本次作为语音工具 discovery 收录；11月22日的2.0.3提供维护证据，可用于端侧转写、字幕和会议音频处理。[项目仓库](https://github.com/k2-fsa/sherpa-onnx)",
+      "analysis": "同一项目覆盖识别、合成和说话人处理，适合希望减少多套语音组件集成工作的应用团队。实际效果与运行资源取决于所选模型；代码授权不能直接代表下载模型的授权。",
+      "evidence_quote": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection.",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "为离线语音应用提供识别、合成、说话人分离及音频处理能力。",
+        "technical": [
+          {
+            "description": "基于 ONNX Runtime 提供离线语音处理，并提供 C/C++、Python、Java、Rust 等语言接口。",
+            "evidenceRefs": [
+              "sh1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "构建本地音频转写、字幕生成及会议说话人分离流程。",
+            "evidenceRefs": [
+              "sh1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码；不据此认定外部模型权重、数据集或音色的授权。",
+          "evidenceRefs": [
+            "sh3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "11月22日的2.0.3包含说话人分离流接口与相关聚类改进，提供近期维护证据。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "sh2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "sh1",
+            "name": "sherpa-onnx 官方仓库",
+            "url": "https://github.com/k2-fsa/sherpa-onnx",
+            "supports": "离线语音能力及多语言接口。"
+          },
+          {
+            "id": "sh2",
+            "name": "sherpa-onnx 2.0.3 发布页",
+            "url": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3",
+            "supports": "11月22日发布及说话人分离相关维护进展。"
+          },
+          {
+            "id": "sh3",
+            "name": "sherpa-onnx LICENSE",
+            "url": "https://github.com/k2-fsa/sherpa-onnx/blob/master/LICENSE",
+            "supports": "仓库代码的 Apache-2.0 授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/k2-fsa/sherpa-onnx",
+        "canonical_url": "https://github.com/k2-fsa/sherpa-onnx",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "87772dff8a317763c4538f6a66ea327626ddb0f4af86d7a3fafbb42c33a3f752",
+      "category": "security",
+      "importance": 5,
+      "fact_summary": "Django 官方宣布发布6.1.4、6.0.11和5.2.20，修复RasterField服务器文件写入、特定查询条件下的SQL注入及其他安全问题。12月2日公告属于本轮72小时回溯；缓存投毒修复不会自动清除既有缓存。[项目仓库](https://github.com/django/django)",
+      "analysis": "对使用相关版本的现有服务，这项更新具有直接运维价值。升级评估应结合具体字段、查询与缓存配置；公告仅提供日期，不能精确断言发布发生在最近24小时内。",
+      "evidence_quote": "Django security releases issued: 6.1.4, 6.0.11, and 5.2.20",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "Django 为 Web 应用提供开发框架，本次安全版本修复输入处理、查询及缓存相关问题。",
+        "change": {
+          "summary": "正式发布三个维护分支的安全版本，修复服务器文件写入、SQL注入、XSS、缓存投毒等问题。",
+          "version": "6.1.4 / 6.0.11 / 5.2.20",
+          "type": "release",
+          "publishedAt": "2026-12-02",
+          "evidenceRefs": [
+            "dj1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "RasterField 默认 editable=False，并限制直接赋值定义中的非默认驱动；range 查询要求恰好两个右侧值。",
+            "evidenceRefs": [
+              "dj1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "维护使用受支持 Django 分支的服务，升级并检查相关输入处理与缓存配置。",
+            "evidenceRefs": [
+              "dj1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "BSD-3-Clause",
+          "scope": "Django 仓库代码，另有声明的部分除外。",
+          "evidenceRefs": [
+            "dj2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "升级不会自动使已有缓存失效；官方要求清理可能受影响的缓存。RasterField 对不可信输入的 SSRF 风险仍需验证处理。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "dj1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "dj1",
+            "name": "Django 12月2日官方安全公告",
+            "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+            "supports": "发布日期、修复版本、漏洞条件、修复机制及升级后的处理要求。"
+          },
+          {
+            "id": "dj2",
+            "name": "Django LICENSE",
+            "url": "https://github.com/django/django/blob/main/LICENSE",
+            "supports": "三条款 BSD 授权条件。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.djangoproject.com",
+        "original_url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+        "canonical_url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "6051fd1c9bf66d8e86ef911c323c6891f170888e8faf99010fde8b41c0358703",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "Trivy 官方宣布，0.77.0增加带来源信息的多重包摘要、Go与.NET的Echo修补包识别，并加入弱证书和弱密钥检查。12月1日发布属于72小时回溯，可用于供应链盘点；密码资产扫描仍属实验性功能。[项目仓库](https://github.com/aquasecurity/trivy)",
+      "analysis": "包摘要保留来源和覆盖对象，有助于判断不同扫描结果是否在比较同一内容。适合维护SBOM与扫描报告管道的团队关注，但需调整JSON消费逻辑，并单独评估实验性密码检查。",
+      "evidence_quote": "Multiple package digests with their sources",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "通过依赖、SBOM与密码资产扫描辅助识别供应链和配置风险。",
+        "change": {
+          "summary": "正式发布0.77.0，增加来源化包摘要、Echo修补包识别与密码资产内置检查。",
+          "version": "0.77.0",
+          "type": "release",
+          "publishedAt": "2026-12-01",
+          "evidenceRefs": [
+            "tr1",
+            "tr2"
+          ]
+        },
+        "technical": [
+          {
+            "description": "JSON新增 Digests，记录摘要来源与覆盖字节；旧 Digest 字段本版仍保留。",
+            "evidenceRefs": [
+              "tr1"
+            ]
+          },
+          {
+            "description": "识别带 +echo.N 后缀的 Go、NuGet 包并使用 Echo 公告；实验性检查覆盖弱密钥与过期证书等情况。",
+            "evidenceRefs": [
+              "tr1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "升级依赖盘点和 SBOM 报告管道，保留包摘要来源并检查密码资产。",
+            "evidenceRefs": [
+              "tr1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "tr3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "密码资产扫描仍为实验性功能，官方提示可能发生不向后兼容的变更。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "tr1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "tr1",
+            "name": "Trivy 0.77.0 官方版本公告",
+            "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+            "supports": "12月1日公告、具体新增能力、报告迁移要求和实验性限制。"
+          },
+          {
+            "id": "tr2",
+            "name": "Trivy 0.77.0 正式发布页",
+            "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.77.0",
+            "supports": "正式发布及12月1日发布时间。"
+          },
+          {
+            "id": "tr3",
+            "name": "Trivy LICENSE",
+            "url": "https://github.com/aquasecurity/trivy/blob/main/LICENSE",
+            "supports": "Apache-2.0 授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/aquasecurity/trivy/discussions/11808",
+        "canonical_url": "https://github.com/aquasecurity/trivy/discussions/11808",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "aae9c49de6284107e5ca7c2206031fb2c9aa04b1ec52e9a64eaa9d250b8d75bf",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "Kubo 官方仓库称，它运行IPFS节点，通过内容寻址、UnixFS、HTTP网关和可验证传输存储与分发数据。本次作为成熟项目 discovery 收录；11月24日的0.43.2修复入站连接配额泄漏，提供近期维护证据。[项目仓库](https://github.com/ipfs/kubo)",
+      "analysis": "适合需要内容寻址对象、IPFS网关和自托管分发节点的场景。节点长期运行的连接资源管理值得关注；存储和提供大量内容仍需根据实际规模规划内存及运维资源。",
+      "evidence_quote": "Kubo: IPFS Implementation in Go",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "提供 IPFS 节点、命令行、HTTP网关和 RPC API，用于内容寻址存储与检索。",
+        "technical": [
+          {
+            "description": "采用 CID 与 DAG 内容寻址，使用 UnixFS 表示文件目录，并通过 Bitswap 或 HTTP 进行可验证数据传输。",
+            "evidenceRefs": [
+              "ku1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "部署自托管 IPFS 内容节点，通过网关向浏览器提供内容。",
+            "evidenceRefs": [
+              "ku1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT；部分贡献可选 MIT OR Apache-2.0",
+          "scope": "按 LICENSE 的贡献日期与贡献者规则区分；部分历史代码仅为 MIT，不能把整个仓库一概视为双许可证。",
+          "evidenceRefs": [
+            "ku3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "11月24日0.43.2修复连接关闭后资源预留未释放、累积导致节点拒绝新入站连接的问题。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "ku2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "ku1",
+            "name": "Kubo 官方仓库",
+            "url": "https://github.com/ipfs/kubo",
+            "supports": "内容寻址、UnixFS、网关、传输协议和节点接口。"
+          },
+          {
+            "id": "ku2",
+            "name": "Kubo 0.43.2 发布说明",
+            "url": "https://github.com/ipfs/kubo/releases/tag/v0.43.2",
+            "supports": "11月24日维护记录与入站连接资源管理修复。"
+          },
+          {
+            "id": "ku3",
+            "name": "Kubo LICENSE",
+            "url": "https://github.com/ipfs/kubo/blob/master/LICENSE",
+            "supports": "MIT-only 历史贡献与 MIT/Apache-2.0 双授权贡献的范围区别。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/ipfs/kubo",
+        "canonical_url": "https://github.com/ipfs/kubo",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
