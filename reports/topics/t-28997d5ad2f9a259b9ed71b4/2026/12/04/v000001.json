@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "f6a230e2-56f9-456e-995b-d2eeec8c2f58",
+  "report_date": "2026-12-04",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月4日",
+  "collected_at": "2026-12-04T00:17:43.170Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-04T00:17:43.189Z",
+  "reviewed_content_sha256": "2e74b18d026e25a6873cf2580958065242f91e92f3056848be9b91a04a9e517c",
+  "items": [
+    {
+      "id": "bcf70223d1e37ab13fcbb4b63326f4801ed63718ccece848a2aedff3f83d458e",
+      "category": "sports",
+      "importance": 4,
+      "fact_summary": "据新京报12月3日报道，在2026年世界短池游泳锦标赛男子400米自由泳决赛中，中国选手张展硕游出3分31秒81，打破世界纪录并夺冠，为中国队取得本届赛事第二枚金牌。",
+      "analysis": null,
+      "evidence_quote": "张展硕男子400米自由泳破世界纪录夺冠，中国队收获第二金",
+      "details": {
+        "kind": "news",
+        "background": "本场比赛为2026年世界短池游泳锦标赛男子400米自由泳决赛。",
+        "keyFacts": [
+          {
+            "name": "夺冠成绩",
+            "value": "3分31秒81",
+            "period": "2026年12月3日决赛",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "比赛结果",
+            "value": "夺冠并打破世界纪录，中国队获得本届赛事第二枚金牌",
+            "period": "2026年12月3日",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "新京报：张展硕男子400米自由泳破世界纪录夺冠，中国队收获第二金",
+            "url": "https://www.bjnews.com.cn/detail/1796311229129521.html",
+            "supports": "比赛日期、项目、夺冠成绩、世界纪录及中国队金牌数量。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.bjnews.com.cn",
+        "original_url": "https://www.bjnews.com.cn/detail/1796311229129521.html",
+        "canonical_url": "https://www.bjnews.com.cn/detail/1796311229129521.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "5b1b5b43e6d00c7720b37c6aa3a1c02bda648a3c47949d4dcbb025253db4e412",
+      "category": "tech_digital",
+      "importance": 3,
+      "fact_summary": "IT之家12月3日报道，微信iOS版发布8.0.81更新。该媒体实测称，新版适配iPhone Duo，内外屏聊天列表、朋友圈等大部分场景不再有黑边；外屏四个功能标签改为右侧纵向排列，标签栏、返回按钮等控件加入液态玻璃效果。官方更新日志仅说明解决了一些已知问题。",
+      "analysis": null,
+      "evidence_quote": "告别“大黑边”！微信 iOS 版 8.0.81 全面适配 iPhone Duo，还有液态玻璃",
+      "details": {
+        "kind": "news",
+        "background": "此次更新涉及微信在折叠屏设备上的界面布局与控件显示。",
+        "keyFacts": [
+          {
+            "name": "更新版本",
+            "value": "微信iOS版8.0.81",
+            "period": "2026年12月3日",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "媒体实测变化",
+            "value": "iPhone Duo内外屏大部分场景消除黑边，外屏功能标签移至右侧纵向排列，部分控件采用液态玻璃设计",
+            "period": "8.0.81版本",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "具体适配变化依据媒体实测；报道所引官方更新日志未逐项说明这些功能。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "IT之家：微信iOS版8.0.81适配iPhone Duo实测",
+            "url": "https://www.ithome.com/1/036/555.htm",
+            "supports": "发布日期、版本号、官方日志及媒体实测的界面变化。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.ithome.com",
+        "original_url": "https://www.ithome.com/1/036/555.htm",
+        "canonical_url": "https://www.ithome.com/1/036/555.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "d18a02b91c0b5ec8ff15c46a7c4769751b0e436b7193968a8e600ae8fffa3ed3",
+      "category": "entertainment",
+      "importance": 3,
+      "fact_summary": "据澎湃新闻12月3日刊载的中国广电联合会演员委员会声明，主持人、演员那威当日因病在医院逝世，享年58岁。声明介绍，那威曾主持《那小嘴》《说吧》等节目，也是推动中国连珠（五子棋）运动发展的开拓者。",
+      "analysis": null,
+      "evidence_quote": "主持人、演员那威去世，中广联演员委员会致哀",
+      "details": {
+        "kind": "news",
+        "background": "那威长期从事主持与表演工作，生前任中国广播电视社会组织联合会演员委员会常务理事，并参与棋类文化推广与国际交流。",
+        "keyFacts": [
+          {
+            "name": "逝世信息",
+            "value": "2026年12月3日因病在医院逝世，享年58岁",
+            "period": "2026年12月3日",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "中国广播电视社会组织联合会演员委员会",
+            "statement": "委员会发布声明，对那威逝世表示哀悼，并回顾其在主持、表演及连珠运动推广方面的贡献。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "澎湃新闻刊载：中国广电联合会演员委员会致哀声明",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34619259",
+            "supports": "逝世日期、年龄、因病逝世的机构表述，以及职业经历。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.thepaper.cn",
+        "original_url": "https://www.thepaper.cn/newsDetail_forward_34619259",
+        "canonical_url": "https://www.thepaper.cn/newsDetail_forward_34619259",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "db00a84be48368b9d93199a0d1a1c3e80c41ef0e5460a43993c6eb31525e0367",
+      "category": "gaming",
+      "importance": 3,
+      "fact_summary": "据直播吧12月3日报道，BLG宣布英雄联盟选手Viper离队，并发布离队采访。Viper表示，金钱和成绩都很重要，但无法与家人的爱相比，因此选择回到韩国。",
+      "analysis": null,
+      "evidence_quote": "Viper谈回LCK原因：确实钱和成绩都重要，但比不了那种家人的爱",
+      "details": {
+        "kind": "news",
+        "background": "Viper是英雄联盟职业选手，此前效力于BLG。俱乐部在12月3日公布其离队消息。",
+        "keyFacts": [
+          {
+            "name": "人员变动",
+            "value": "BLG宣布Viper离队",
+            "period": "2026年12月3日",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "Viper",
+            "statement": "他将家人视为当前最重要的考虑，因此选择回到韩国，并感谢过去一年支持自己的粉丝。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "直播吧：Viper离队采访",
+            "url": "https://m2.zhibo8.com/news/web/game/2026-12-03/6b1180ad7a0fanative.htm",
+            "supports": "BLG宣布离队及Viper对回韩国原因的本人表述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m2.zhibo8.com",
+        "original_url": "https://m2.zhibo8.com/news/web/game/2026-12-03/6b1180ad7a0fanative.htm",
+        "canonical_url": "https://m2.zhibo8.com/news/web/game/2026-12-03/6b1180ad7a0fanative.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "e8a00ae9d32efa8f3e4fc1ded157aa42881e14731e6599aebd8b5e8373c50444",
+      "category": "social_event",
+      "importance": 3,
+      "fact_summary": "据九派新闻12月3日报道，云南曲靖一电梯此前搬运景观石时下沉约60厘米。参与救援的工程机械租赁公司负责人黄先生当天介绍，石头约重1.5吨，救援耗时两个多小时，随后经窗户运至三楼。报道援引物业回应称，此前已告知涉事公司不能用电梯拉石头，经检查电梯可正常运行。",
+      "analysis": null,
+      "evidence_quote": "电梯运约1.5吨景观石被压沉60厘米，工作人员：耗时2个多小时抬出，电梯经检测没有问题",
+      "details": {
+        "kind": "news",
+        "background": "涉事公司装修时计划将景观石运至三楼，采用电梯搬运过程中出现轿厢下沉。",
+        "keyFacts": [
+          {
+            "name": "救援方介绍",
+            "value": "景观石约重1.5吨，电梯下沉约60厘米，耗时两个多小时将石头移出",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "救援负责人黄先生",
+            "statement": "救援使用蜘蛛吊并配合电梯公司操作，将景观石吊起运出，之后经窗户送至三楼。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "actor": "涉事场馆物业人员",
+            "statement": "此前已告知涉事公司不能用电梯拉石头；经检查，电梯可正常运行。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "报道未披露正式检测报告及责任认定结果。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "九派新闻：景观石搬运事故救援负责人受访",
+            "url": "https://m.sohu.com/a/1109954557_121019331",
+            "supports": "12月3日救援方介绍的重量、下沉幅度、救援过程及后续搬运方式。"
+          },
+          {
+            "id": "e2",
+            "name": "春城晚报刊载百姓关注报道：景观石压沉电梯，物业回应",
+            "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavyum0199497.shtml",
+            "supports": "救援方对石头重量的说明，以及物业关于事前告知和检查情况的表述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m.sohu.com",
+        "original_url": "https://m.sohu.com/a/1109954557_121019331",
+        "canonical_url": "https://m.sohu.com/a/1109954557_121019331",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
