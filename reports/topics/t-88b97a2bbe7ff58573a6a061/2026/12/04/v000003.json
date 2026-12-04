@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-88b97a2bbe7ff58573a6a061",
+    "name": "每日科技投资简报"
+  },
+  "report_id": "0b50a5fd-0db4-4e52-b064-8fcaabd261bf",
+  "report_date": "2026-12-04",
+  "channel": "opensource",
+  "version": 3,
+  "title": "每日科技投资简报｜2026年12月4日｜截至北京时间08:12",
+  "collected_at": "2026-12-04T00:23:27.749Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-04T00:23:27.760Z",
+  "reviewed_content_sha256": "3a0b4f6cfb9063f01be940f2bb712bc860e856ac69c4c62d570eff0c6591191f",
+  "items": [
+    {
+      "id": "f0408604e3936dfab525dd85d4601de8ce6ff98ace1cd966660f897c05c72bd4",
+      "category": "semiconductor",
+      "importance": 4,
+      "fact_summary": "Entegris于12月1日宣布，拟将全球CMP抛光垫制造产能扩大至现有的两倍以上，Hillsboro扩建及高雄新增产线均已开工。公司称项目支持多个POR入选及长期客户承诺，覆盖先进逻辑、HBM4+及先进封装；计划2027年下半年初始生产、2028年上半年全面爬坡。新增为扩产及施工状态，尚非产能交付。原文未列时刻，纳入72小时窗口。",
+      "analysis": "推断：已有客户承诺支持的扩产提高了中期材料收入增长的可见度，但盈利兑现仍取决于客户投产及新线利用率。",
+      "evidence_quote": "Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan",
+      "details": {
+        "kind": "investment",
+        "background": "扩产对象为NexPlanar CMP抛光垫，涉及晶圆制造与先进封装耗材；客户名称、投资额及绝对产能未披露。",
+        "metrics": [
+          {
+            "name": "全球CMP抛光垫产能目标",
+            "value": ">2",
+            "unit": "倍现有产能",
+            "period": "扩产完成后",
+            "comparison": "相对现有产能，非已实现增量",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "生产时间表",
+            "value": "2027年下半年初始生产；2028年上半年全面爬坡",
+            "unit": "时间",
+            "period": "2027—2028年",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Entegris（ENTG，NASDAQ）｜CMP材料供应商",
+            "direction": "扩产主体，已证实",
+            "reason": "公司确认两处施工及客户POR、长期承诺；未具名客户不能映射为特定晶圆厂订单。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "若客户先进逻辑、HBM及封装产线按期爬坡，新增耗材需求可转为出货与收入；建设期先增加现金支出，投产后的利用率及折旧决定利润和现金回报。",
+        "watchpoints": [
+          "资本开支金额、客户承诺约束及绝对产能",
+          "新线认证、初始出货和利用率"
+        ],
+        "risks": [
+          "客户推迟投产或需求低于承诺预期",
+          "爬坡成本及新增折旧压制毛利率"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Entegris：美国及台湾CMP抛光垫扩产公告",
+            "url": "https://investor.entegris.com/news/news-details/2026/Entegris-Announces-Major-Expansion-of-CMP-Pad-Manufacturing-Capacity-in-the-U-S--and-Taiwan/default.aspx",
+            "supports": "产能目标、两地已开工、客户承诺、应用及投产时间表"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "investor.entegris.com",
+        "original_url": "https://investor.entegris.com/news/news-details/2026/Entegris-Announces-Major-Expansion-of-CMP-Pad-Manufacturing-Capacity-in-the-U-S--and-Taiwan/default.aspx",
+        "canonical_url": "https://investor.entegris.com/news/news-details/2026/Entegris-Announces-Major-Expansion-of-CMP-Pad-Manufacturing-Capacity-in-the-U-S--and-Taiwan/default.aspx",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "59ac4d3fd1d0e1d0041132c551f347c09806b21016877260afa41545c717fafd",
+      "category": "semiconductor",
+      "importance": 3,
+      "fact_summary": "Microchip宣布拟将数据中心解决方案业务独立为PMC Solutions，计划2027年4月1日开始独立运营，未来12—18个月寻求IPO并保留至少80%股权；同时将截至2026年12月31日季度集团销售额指引提高至原区间上半部，即环比下降1%至增长1%。拆分及IPO尚未完成，集团指引不能全部归因于AI。发布记录折合北京时间11月30日05:15，纳入7天补充窗口。",
+      "analysis": "推断：业务独立可能改善数据中心芯片业务的投入及财务透明度，但缺少分部盈利数据，尚不足以判断拆分能否带来估值提升。",
+      "evidence_quote": "Standalone operations for PMCS are expected to begin on April 1, 2027",
+      "details": {
+        "kind": "investment",
+        "background": "公司称DCS面向AI训练、推理及企业数据中心。公告日期为11月29日，但电话会段落将11月30日写为当日，存在文案日期不一致；不影响其计划性质。",
+        "metrics": [
+          {
+            "name": "集团净销售额环比指引",
+            "value": "-1%至+1%",
+            "unit": "%",
+            "period": "截至2026年12月31日的FY2027第三财季",
+            "comparison": "上调至11月5日原指引的上半部；非DCS单独指引",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "拟IPO后持股比例",
+            "value": "至少80",
+            "unit": "%",
+            "period": "拟议IPO完成后",
+            "comparison": "IPO计划在公告后12—18个月推进，取决于市场条件",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Microchip（MCHP，NASDAQ）｜数据中心半导体业务母公司",
+            "direction": "拟独立业务及融资安排，已证实",
+            "reason": "DCS为公司旗下业务，拟更名PMC Solutions并寻求上市；尚未完成分拆。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "独立运营及未来融资若落实，可增加DCS研发与商业投入能力；需要分部收入、利润及融资成本披露，才能评估对母公司现金流和业务价值的净贡献。",
+        "watchpoints": [
+          "独立运营落地及分部财务披露",
+          "IPO申报、融资用途及母公司支持成本"
+        ],
+        "risks": [
+          "客户保留、人员及系统分离成本",
+          "IPO延迟或定价不利；集团指引上调不代表DCS同比增长"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Microchip：DCS拟独立及季度销售指引更新",
+            "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+            "supports": "业务独立、IPO及持股计划、集团季度销售指引"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "ir.microchip.com",
+        "original_url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+        "canonical_url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "8e693ff71dc18615db8a51546401d9321f647def25bd79813dfea881c792da0a",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "HPE于12月2日宣布更新AMD Helios配套：采用QFX5252交换托盘的验证设计已可获取，配套管理软件、网络AIOps及存储增强计划2027年第一季度可用；CPU液冷机架Helion计划第二季度可用。新增为验证设计可用及产品时间表，未披露新增订单、整机出货数量或验收。原文无精确时刻，保守纳入72小时窗口。",
+      "analysis": "推断：配套网络与存储完善有助于降低Helios部署难度，但参考设计可用距离形成可确认收入仍有交付和客户验收环节。",
+      "evidence_quote": "HPE and AMD accelerate open, at-scale AI infrastructure solutions",
+      "details": {
+        "kind": "investment",
+        "background": "本次涉及机架系统集成，归入AI产业链；此前客户订单不重复计入。Helios与CPU机架Helion为不同产品。",
+        "metrics": [
+          {
+            "name": "配套功能可用时间",
+            "value": "2027年第一季度",
+            "unit": "季度",
+            "period": "Andiamo、网络AIOps及X10000存储增强",
+            "comparison": "公司未来产品安排，非已交付",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "Helion机架可用时间",
+            "value": "2027年第二季度",
+            "unit": "季度",
+            "period": "CPU液冷机架产品",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "HPE（HPE，NYSE）｜服务器、网络及存储集成商",
+            "direction": "验证设计及配套产品供应，已证实",
+            "reason": "公告列出交换机、存储及系统管理产品和可用时间。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "AMD（AMD，NASDAQ）｜计算及网络芯片合作方",
+            "direction": "Helios及Helion平台合作，已证实",
+            "reason": "公告确认联合架构及AMD处理器、网络接口卡应用。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "若验证设计转为客户部署，HPE可获得系统及网络存储配套收入，AMD可获得对应芯片需求；收入和现金回收取决于订单、整机交付及验收，不能由产品发布直接推算。",
+        "watchpoints": [
+          "Helios实际出货、验收及新增订单",
+          "配套产品按期可用和系统毛利率"
+        ],
+        "risks": [
+          "组件或软件延期导致部署推迟",
+          "没有新增采购承诺，产品完善未必立即增加销量"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "HPE：AMD机架级AI基础设施更新",
+            "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html",
+            "supports": "验证网络设计、合作关系、配套产品及可用时间表"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.hpe.com",
+        "original_url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html",
+        "canonical_url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "a2d22976ae51dbe3aa3a0d2a7133a29e560efce3aed59db4530715f3938c1030",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "迈信林12月2日落款公告称，因行云科技未实物交付服务器，公司于12月1日发出解除约8.90亿元含税采购合同及补充协议的通知，要求12月11日前返还已付款2.6688亿元并支付违约金。截至披露日未收到货物；提供16台设备序列号不构成交付。新增为合同解除及追偿，尚非实际退款或最终损失。原文未列发布时间，纳入72小时窗口。",
+      "analysis": "推断：该事件突出算力设备转售的交付和资金回收风险；单笔违约不足以证明全行业缺货，也不能直接映射为海外芯片厂商收入损失。",
+      "evidence_quote": "关于采购合同之补充协议的进展暨合同解除的公告",
+      "details": {
+        "kind": "investment",
+        "background": "原合同于6月26日签订，后顺延交付仍未履约。核心事实采用买方公告；未确认设备芯片品牌，不采用存在争议的指定上游供应商叙述。",
+        "metrics": [
+          {
+            "name": "原采购合同金额",
+            "value": "约8.90",
+            "unit": "亿元人民币，含税",
+            "period": "2026年6月签订的合同",
+            "comparison": "本次买方通知解除；不等于收入或损失",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "已付订金",
+            "value": "26688",
+            "unit": "万元人民币",
+            "period": "截至公告披露日",
+            "comparison": "买方要求12月11日前返还，尚未确认到账",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "迈信林（688685，SSE）｜算力服务器采购方",
+            "direction": "交付取消及资金追偿，已证实",
+            "reason": "公告确认采购、付款、未收货及解除通知。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "行云科技（300209，SZSE）｜合同设备卖方",
+            "direction": "面临退款及违约追索，已证实合同关系",
+            "reason": "买方公告明确列示交易对手；具体责任及赔偿仍可能存在争议。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "交付失败使采购资金转为追偿敞口；若不能及时收回，迈信林可能计提预付款减值并承受现金占用，卖方则可能承担退款及赔偿支出。合同额不能直接计作卖方营收减少。",
+        "watchpoints": [
+          "12月11日前退款到账及双方争议进展",
+          "预付款减值、诉讼及替代设备采购"
+        ],
+        "risks": [
+          "追偿周期延长或执行不足",
+          "公告称不影响买方主营业务正常开展；不能据此推断其主营收入下降"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "迈信林2026-049号：采购合同解除公告",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225702004.PDF",
+            "supports": "合同、付款、未交货、解除及追偿要求和减值风险"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "static.cninfo.com.cn",
+        "original_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225702004.PDF",
+        "canonical_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225702004.PDF",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "77996d893b6ddaac56e06e9977fa64f1c8a3cceea4af7ca09cfcd1228e23f725",
+      "category": "ai_industry_chain",
+      "importance": 2,
+      "fact_summary": "HPE于12月1日宣布，搭载NVIDIA Vera的DL394 Gen12客户出货计划于2026年第四季度开始，并提供CPU及Vera RTX PRO配置；另公布采用HGX B300的Private Cloud AI XL，相关平台更新计划2027年第二季度可用。新增为硬件配置和出货安排，未披露客户、数量或已完成交付。原文未列精确时刻，纳入72小时窗口。",
+      "analysis": "推断：产品扩展增加企业私有推理部署的选择，但缺少订单及出货证据，短期盈利影响尚难量化。",
+      "evidence_quote": "HPE advances agentic AI with NVIDIA to give enterprises control over AI agents, data, and token costs",
+      "details": {
+        "kind": "investment",
+        "background": "仅收录服务器及私有推理基础设施增量。DL394服务器本体与Private Cloud AI集成支持的时间表不同，不能混同为整套方案已交付。",
+        "metrics": [
+          {
+            "name": "DL394客户出货开始时间",
+            "value": "2026年第四季度",
+            "unit": "季度",
+            "period": "DL394 Gen12服务器",
+            "comparison": "公司出货安排，未确认实际数量",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "Private Cloud AI相关更新可用时间",
+            "value": "2027年第二季度",
+            "unit": "季度",
+            "period": "包含DL394支持及XL配置",
+            "comparison": "区别于服务器本体出货",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "HPE（HPE，NYSE）｜企业AI服务器及系统供应商",
+            "direction": "产品及出货安排，已证实",
+            "reason": "公告明确DL394及Private Cloud AI XL配置。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "NVIDIA（NVDA，NASDAQ）｜CPU与GPU平台供应商",
+            "direction": "Vera、RTX PRO及HGX B300产品关系，已证实",
+            "reason": "公告明确采用上述平台；没有新增采购数量或金额。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "若企业将私有推理需求转为采购，配置扩展可增加HPE系统收入及NVIDIA芯片需求；需经过发货、平台集成与验收后，才能体现为收入和回款。",
+        "watchpoints": [
+          "DL394首批实际发货及客户验收",
+          "XL方案可用、订单及配套存储销售"
+        ],
+        "risks": [
+          "产品时间表延后或客户采购不足",
+          "服务器出货不等于集成方案可用；测试成本优势不能代表客户实际回报"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "HPE：NVIDIA企业AI服务器及私有云更新",
+            "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html",
+            "supports": "DL394配置及出货安排、HGX B300 XL配置和平台可用时间"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.hpe.com",
+        "original_url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html",
+        "canonical_url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
