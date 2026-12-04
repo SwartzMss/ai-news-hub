@@ -1,0 +1,758 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "3d94cb90-22dc-4826-8a36-3cd90419fae5",
+  "report_date": "2026-12-04",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-12-04｜统计时间：北京时间2026-12-03 08:08:59—2026-12-04 08:08:59；更新回溯至12-01 08:08:59，项目发现参考近90天维护记录",
+  "collected_at": "2026-12-04T00:21:10.314Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-04T00:21:10.332Z",
+  "reviewed_content_sha256": "93e3ff88e957ac1932f0ddd517708811aa3c48e247037b7e471417e323052651",
+  "items": [
+    {
+      "id": "85be81f5289ab2a9f141529aae8f22f1ad500c2cca625b22b33bf2c3d071ecab",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "Agno 官方宣布，3.3.0加入用户角色、持久后台任务和团队会话压缩，并允许Coding Agent在未绑定仓库时启动。发布页显示12月2日，属于72小时回溯更新，可用于长任务执行与多人协作；升级涉及权限语义和数据库迁移。[项目仓库](https://github.com/agno-agi/agno)",
+      "analysis": "值得关注的是后台执行、权限隔离和上下文管理同时得到补充，适合多用户Agent服务。现有部署应先评估迁移要求，尤其是旧权限范围、REST字段及压缩存储的兼容变化。",
+      "evidence_quote": "Required v3.3 migration",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "为Agent、团队和工作流提供运行与任务管理能力。",
+        "change": {
+          "summary": "update：正式发布3.3.0，增加角色授权、持久后台工作和团队压缩。",
+          "version": "3.3.0",
+          "type": "release",
+          "evidenceRefs": [
+            "a1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "任务可显式附加上下文；压缩记录增加所有者隔离。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "后台运行长任务并向会话报告完成结果。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "a2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "既有Company和压缩存储需要执行迁移。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "a1",
+            "name": "Agno 3.3.0发布说明",
+            "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.0",
+            "supports": "功能、破坏性变更、迁移要求及页面所示12月2日发布时间。"
+          },
+          {
+            "id": "a2",
+            "name": "Agno LICENSE",
+            "url": "https://raw.githubusercontent.com/agno-agi/agno/main/LICENSE",
+            "supports": "Apache-2.0授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/agno-agi/agno/releases/tag/v3.3.0",
+        "canonical_url": "https://github.com/agno-agi/agno/releases/tag/v3.3.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "b4807b4586c1708f848cf5ae114ba4d1135f6ffd821e76ccc61ddf317639e538",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "Eve 官方宣布，12月3日发布的1.7.0开放自定义历史压缩策略，支持保留OpenAI Responses的加密压缩记录，并为Braintrust评测增加token与成本指标。本次24小时内更新可用于长会话管理和评测观察，自定义压缩接口仍属实验性能力。[项目仓库](https://github.com/vercel/eve)",
+      "analysis": "压缩策略成为可替换接口，有利于根据任务调整信息保留方式，适合长会话和多步骤工具调用。实验性API可能变化，接入时应验证溢出重试及压缩失败后的回退行为。",
+      "evidence_quote": "eve@1.7.0",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "为Agent应用提供会话执行、扩展和评测相关能力。",
+        "change": {
+          "summary": "update：1.7.0正式发布，扩展历史压缩及评测指标。",
+          "version": "1.7.0",
+          "type": "release",
+          "publishedAt": "2026-12-03",
+          "evidenceRefs": [
+            "e1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "压缩策略在模型调用前检查历史，可回退到默认实现。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "定制长会话历史保留方式并记录评测开销。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "e2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "自定义压缩API明确标注为实验性，可能随版本变化。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Eve 1.7.0发布说明",
+            "url": "https://github.com/vercel/eve/releases/tag/eve@1.7.0",
+            "supports": "发布日期、压缩机制、评测指标及实验性限制。"
+          },
+          {
+            "id": "e2",
+            "name": "Eve LICENSE",
+            "url": "https://raw.githubusercontent.com/vercel/eve/main/LICENSE",
+            "supports": "Apache-2.0授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/vercel/eve/releases/tag/eve@1.7.0",
+        "canonical_url": "https://github.com/vercel/eve/releases/tag/eve@1.7.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "e3350689ac619657e58e005c3aaa5344b6b07e32d4ab228ada3cc562b2a1fa7b",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Czkawka 官方仓库称，它通过文件名、大小或哈希定位重复文件，并检查相似图片、损坏文件和无效符号链接，提供CLI及可复用核心库。本次作为成熟Rust项目discovery收录；9月9日的12.0.2提供近90天维护证据，图形界面正转向Krokiet。[项目仓库](https://github.com/qarmin/czkawka)",
+      "analysis": "适合素材库去重、归档盘点和脚本化检查。选择前端时需要区分维护状态与授权：GTK界面停止提供新版本，Krokiet应用的许可条件也与核心库不同。",
+      "evidence_quote": "Multi functional app to find duplicates, empty folders, similar images etc.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "定位重复、相似及异常文件，辅助整理目录。",
+        "technical": [
+          {
+            "description": "重复检测支持名称、大小和哈希；核心能力可供其他应用复用。",
+            "evidenceRefs": [
+              "c1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "通过CLI批量检查归档和素材目录。",
+            "evidenceRefs": [
+              "c1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "核心库；Krokiet/Cedinia应用另按GPL-3.0-only，图片音频另按CC-BY-4.0。",
+          "evidenceRefs": [
+            "c1",
+            "c3",
+            "c4"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "12.0.2标注2026-09-09；GTK前端停止提供新版本。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "c2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "c1",
+            "name": "Czkawka官方仓库",
+            "url": "https://github.com/qarmin/czkawka",
+            "supports": "能力、Rust实现及各部分授权范围。"
+          },
+          {
+            "id": "c2",
+            "name": "12.0.2发布说明",
+            "url": "https://github.com/qarmin/czkawka/releases/tag/12.0.2",
+            "supports": "维护日期与GTK弃用。"
+          },
+          {
+            "id": "c3",
+            "name": "核心库清单",
+            "url": "https://raw.githubusercontent.com/qarmin/czkawka/master/czkawka_core/Cargo.toml",
+            "supports": "核心库MIT授权声明。"
+          },
+          {
+            "id": "c4",
+            "name": "仓库MIT授权文件",
+            "url": "https://raw.githubusercontent.com/qarmin/czkawka/master/LICENSE_MIT_EVERYTHING_OUTSIDE_ANY_CARGO_APP_LIBRARY",
+            "supports": "对应仓库文件的MIT条款。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/qarmin/czkawka",
+        "canonical_url": "https://github.com/qarmin/czkawka",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "eb2248dbd510160599e4e5ef1acefd06fa69b85dfb7c8cc8342ec5f1f5f92b12",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "uv 官方宣布，12月1日发布的0.13.12更新受管理的CPython 3.11至3.16构建，使其包含OpenSSL 3.5.10，并调整动态本地包的版本覆盖检查。这个Rust编写的Python包与项目管理器，本次72小时回溯更新涉及运行环境维护和依赖解析约束。[项目仓库](https://github.com/astral-sh/uv)",
+      "analysis": "适合通过uv统一管理Python运行环境的团队关注。发行说明确认的是受管理构建更新，不能据此推断现有环境已自动替换；动态本地包的严格检查也需要结合实际配置评估。",
+      "evidence_quote": "Released on 2026-12-01.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "以Rust实现Python包、项目和运行环境管理。",
+        "change": {
+          "summary": "update：正式发布0.13.12，更新受管理Python构建并调整预览检查。",
+          "version": "0.13.12",
+          "type": "release",
+          "publishedAt": "2026-12-01",
+          "evidenceRefs": [
+            "u1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "可警告针对动态本地包的版本覆盖，并在严格选项下拒绝。",
+            "evidenceRefs": [
+              "u1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "统一Python项目依赖及解释器管理。",
+            "evidenceRefs": [
+              "u2"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT OR Apache-2.0",
+          "scope": "uv代码；分发的Python及其他组件另有授权。",
+          "evidenceRefs": [
+            "u3",
+            "u4"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "适合纳入开发环境维护评估。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "u1",
+              "u2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "u1",
+            "name": "uv 0.13.12发布说明",
+            "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
+            "supports": "日期、Python构建更新与预览检查。"
+          },
+          {
+            "id": "u2",
+            "name": "uv官方仓库",
+            "url": "https://github.com/astral-sh/uv",
+            "supports": "Rust实现及项目能力。"
+          },
+          {
+            "id": "u3",
+            "name": "uv MIT授权",
+            "url": "https://raw.githubusercontent.com/astral-sh/uv/main/LICENSE-MIT",
+            "supports": "MIT授权。"
+          },
+          {
+            "id": "u4",
+            "name": "uv Apache授权",
+            "url": "https://raw.githubusercontent.com/astral-sh/uv/main/LICENSE-APACHE",
+            "supports": "Apache-2.0授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
+        "canonical_url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "2775f1a3524077b9111fc822eb48aa20a9333c1fbbc805122212b02c021fcdf8",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "h3-ncnn-vulkan 官方仓库称，它通过ncnn和Vulkan根据文字、关键帧或多模态参考生成视频与立体声音频，提供独立可执行文件、权重流式加载和分块VAE。本次作为项目discovery收录；12月1日发行提供维护证据，首次公开日期尚未确认。[项目仓库](https://github.com/nihui/h3-ncnn-vulkan)",
+      "analysis": "独立程序与Vulkan路径值得本地媒体生成开发者关注，有机会简化部署依赖。项目仍在开发优化，资源需求应按实际配置评估；代码授权不能替代模型权重授权。",
+      "evidence_quote": "MiniMax-H3 ncnn Vulkan",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "提供MiniMax-H3音视频生成的本地执行实现。",
+        "technical": [
+          {
+            "description": "使用Vulkan加速、自动权重流式加载及分块视频VAE。",
+            "evidenceRefs": [
+              "h1"
+            ]
+          },
+          {
+            "description": "推理无需CUDA、PyTorch、Python或FFmpeg依赖。",
+            "evidenceRefs": [
+              "h1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "根据文字或首尾帧制作带声音的视频片段。",
+            "evidenceRefs": [
+              "h1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "项目代码；第三方组件附有各自条款，模型权重授权未在此确认。",
+          "evidenceRefs": [
+            "h2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "20261201发行页未提供实质变更说明，按discovery收录。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "h3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "h1",
+            "name": "项目官方仓库",
+            "url": "https://github.com/nihui/h3-ncnn-vulkan",
+            "supports": "生成能力、技术机制及开发中状态。"
+          },
+          {
+            "id": "h2",
+            "name": "LICENSE及第三方条款",
+            "url": "https://raw.githubusercontent.com/nihui/h3-ncnn-vulkan/master/LICENSE",
+            "supports": "代码与第三方组件授权。"
+          },
+          {
+            "id": "h3",
+            "name": "官方发行记录",
+            "url": "https://github.com/nihui/h3-ncnn-vulkan/releases",
+            "supports": "12月1日发行及近期维护。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/nihui/h3-ncnn-vulkan",
+        "canonical_url": "https://github.com/nihui/h3-ncnn-vulkan",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "63fed48f5206f0c08f239d20fcd148ca69a01fc6ac3926d3d230868b74cbd09a",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "Editroom 官方仓库称，它将Mac时间线剪辑、画面与对白搜索、自动踩点和自然语言编辑整合到同一应用，并可连接Claude、ChatGPT或本机模型。本次作为项目discovery收录；官网标注11月24日更新，可用于素材查找、初剪与音频整理。[项目仓库](https://github.com/robbietilton/Editroom)",
+      "analysis": "值得观察的是素材检索与实际剪辑动作的连接，适合寻找可修改自动剪辑工作流的Mac用户。首次公开时间尚未确认，复杂时间线表现和自动编辑质量仍需使用者自行验证。",
+      "evidence_quote": "Fast and powerful video editing for Mac",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "在Mac上结合常规视频编辑、素材搜索与自动编辑。",
+        "technical": [
+          {
+            "description": "通过画面内容和转写对白搜索素材；自然语言编辑可撤销。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "从对白定位片段并制作踩点初剪。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "项目代码；第三方服务、模型及用户素材另计。",
+          "evidenceRefs": [
+            "d2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官网最后更新标为2026-11-24，首次公开日期未确认。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "d3"
+            ]
+          },
+          {
+            "description": "适合探索可定制的检索与剪辑流程。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "d1",
+            "name": "Editroom官方仓库",
+            "url": "https://github.com/robbietilton/Editroom",
+            "supports": "源码、剪辑、检索及自动编辑能力。"
+          },
+          {
+            "id": "d2",
+            "name": "Editroom LICENSE",
+            "url": "https://raw.githubusercontent.com/robbietilton/Editroom/main/LICENSE",
+            "supports": "MIT授权。"
+          },
+          {
+            "id": "d3",
+            "name": "作者产品页",
+            "url": "https://robbietilton.com/editroom",
+            "supports": "页面最后更新时间。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/robbietilton/Editroom",
+        "canonical_url": "https://github.com/robbietilton/Editroom",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "52dac899f245158259f149dea3e46ce3f7dd5cb4a9cae7c1d230340caa274b83",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "SkillSpector 官方宣布，2.13.8改进Python归档检查、命令解析和递归SARIF报告，并增加部分Ruby、Go客户端上传行为识别。发布页显示12月2日，属于72小时回溯更新；这个Agent skill安全扫描器可用于安装前检查及流水线风险排查。[项目仓库](https://github.com/NVIDIA/SkillSpector)",
+      "analysis": "更新针对归档、脚本和报告归属等具体扫描边界，适合引入外部skill的团队关注。扫描结果应作为审核线索，不能直接证明组件安全；本轮没有检出率或误报率测试。",
+      "evidence_quote": "SkillSpector v2.13.8",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "检查Agent skill中的恶意模式、数据外传和供应链风险。",
+        "change": {
+          "summary": "update：正式发布2.13.8，修复扫描识别与报告问题。",
+          "version": "2.13.8",
+          "type": "release",
+          "evidenceRefs": [
+            "s1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "识别Python zipapp、wheel及部分ZIP64结构。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          },
+          {
+            "description": "递归SARIF诊断指向产生问题的skill文件。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "安装外部skill前执行风险扫描。",
+            "evidenceRefs": [
+              "s2"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "s3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "升级时应复核与版本绑定的扫描基线。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "s1",
+            "name": "2.13.8发布说明",
+            "url": "https://github.com/NVIDIA/SkillSpector/releases/tag/v2.13.8",
+            "supports": "变化、基线提示及页面所示12月2日发布时间。"
+          },
+          {
+            "id": "s2",
+            "name": "SkillSpector官方仓库",
+            "url": "https://github.com/NVIDIA/SkillSpector",
+            "supports": "扫描目标及使用场景。"
+          },
+          {
+            "id": "s3",
+            "name": "SkillSpector LICENSE",
+            "url": "https://raw.githubusercontent.com/NVIDIA/SkillSpector/main/LICENSE",
+            "supports": "Apache-2.0授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/NVIDIA/SkillSpector/releases/tag/v2.13.8",
+        "canonical_url": "https://github.com/NVIDIA/SkillSpector/releases/tag/v2.13.8",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "29e7fd0e6e62da17c52d55e3c7b6e1ea1d70b74229db7eb7fe56bab89b0aac26",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Helia 官方仓库称，它为JavaScript和浏览器环境提供模块化TypeScript IPFS实现，支持字符串、JSON及带CID引用的DAG-JSON数据读写。本次作为成熟项目discovery收录；9月29日的组件发行提供近90天维护证据，可用于应用内内容寻址数据集成。[项目仓库](https://github.com/ipfs/helia)",
+      "analysis": "适合需要将内容寻址能力嵌入JS应用的开发者，模块拆分便于按数据类型选择接口。采用前仍应确认网络连接和存储配置；多包版本不能直接当作整个Helia的统一版本。",
+      "evidence_quote": "An implementation of IPFS in TypeScript",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "为JS和浏览器应用提供IPFS数据访问实现。",
+        "technical": [
+          {
+            "description": "模块化处理字符串、JSON及含CID引用的DAG-JSON。",
+            "evidenceRefs": [
+              "i1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在应用内保存和读取内容寻址对象。",
+            "evidenceRefs": [
+              "i1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT OR Apache-2.0",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "i1",
+            "i3",
+            "i4"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "2026-09-29组件发行提供维护证据，按discovery收录。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "i2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "i1",
+            "name": "Helia官方仓库",
+            "url": "https://github.com/ipfs/helia",
+            "supports": "能力、示例及双许可证选择。"
+          },
+          {
+            "id": "i2",
+            "name": "Helia组件发行记录",
+            "url": "https://github.com/ipfs/helia/releases",
+            "supports": "近90天维护记录。"
+          },
+          {
+            "id": "i3",
+            "name": "Helia MIT授权",
+            "url": "https://raw.githubusercontent.com/ipfs/helia/main/LICENSE-MIT",
+            "supports": "MIT条款。"
+          },
+          {
+            "id": "i4",
+            "name": "Helia Apache授权",
+            "url": "https://raw.githubusercontent.com/ipfs/helia/main/LICENSE-APACHE",
+            "supports": "Apache-2.0条款。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/ipfs/helia",
+        "canonical_url": "https://github.com/ipfs/helia",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "a73c4d1b19fd54f608920cba5c48c15235888242e3bfd6fa67707c59ecdfd99c",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Lotus 官方仓库称，它是Go编写的Filecoin分布式存储网络实现，供节点运营与存储服务使用。本次作为成熟项目discovery收录；11月12日的1.39.1提供维护证据，涉及FVM运行时升级、备份路径边界修复和更严格的JSON-RPC数值校验。[项目仓库](https://github.com/filecoin-project/lotus)",
+      "analysis": "适合研究去中心化存储节点和协议接入的工程团队。维护记录具有运维参考价值，但此次不是72小时内新发布；部署应选择稳定发行版，并检查RPC输入兼容变化。",
+      "evidence_quote": "Reference implementation of the Filecoin protocol, written in Go",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "实现Filecoin分布式存储网络的节点与相关协议能力。",
+        "technical": [
+          {
+            "description": "1.39.1将FVM迁至wasmtime 48 LTS，并限制备份路径。",
+            "evidenceRefs": [
+              "l2"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "运行Filecoin节点及存储服务基础设施。",
+            "evidenceRefs": [
+              "l1",
+              "l2"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT OR Apache-2.0",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "l1",
+            "l3",
+            "l4"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "默认master为开发分支；官方建议使用稳定发行版。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "l1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "l1",
+            "name": "Lotus官方仓库",
+            "url": "https://github.com/filecoin-project/lotus",
+            "supports": "项目定位、授权及开发分支提示。"
+          },
+          {
+            "id": "l2",
+            "name": "Lotus 1.39.1发布说明",
+            "url": "https://github.com/filecoin-project/lotus/releases/tag/v1.39.1",
+            "supports": "11月12日维护记录及节点变化。"
+          },
+          {
+            "id": "l3",
+            "name": "Lotus MIT授权",
+            "url": "https://raw.githubusercontent.com/filecoin-project/lotus/master/LICENSE-MIT",
+            "supports": "MIT条款。"
+          },
+          {
+            "id": "l4",
+            "name": "Lotus Apache授权",
+            "url": "https://raw.githubusercontent.com/filecoin-project/lotus/master/LICENSE-APACHE",
+            "supports": "Apache-2.0条款。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/filecoin-project/lotus",
+        "canonical_url": "https://github.com/filecoin-project/lotus",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
