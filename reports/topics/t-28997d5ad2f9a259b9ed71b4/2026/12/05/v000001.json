@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "359e044a-41ee-40bf-8eab-c70c1e11dead",
+  "report_date": "2026-12-05",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月5日",
+  "collected_at": "2026-12-05T00:22:52.587Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-05T00:22:52.598Z",
+  "reviewed_content_sha256": "f28f7cc14e1210c7857fa6da93c423dbb20362bb54dc7fd2fb6a3611fd81542f",
+  "items": [
+    {
+      "id": "991eab2b36852d58c89a7c3c2f0eb0139274a7cbf7625a0a388a36e0048a8550",
+      "category": "other",
+      "importance": 4,
+      "fact_summary": "据财新12月4日报道，颜宁回应其担任共同通讯作者的一篇《自然》论文所涉数据质疑，表示已致信学术委员会，请求组织外部专家评估。凤凰网科技同日报道，颜宁称美国合作者复核发现一列原始数据出现粘贴串行错误，并已联系期刊勘误。",
+      "analysis": null,
+      "evidence_quote": "颜宁团队顶刊论文数据引质疑 回应称已请求外部评估",
+      "details": {
+        "kind": "news",
+        "background": "争议涉及该论文部分图表所附的电生理数据，包括同批实验记录的数据差异及原始数据处理问题。",
+        "timeline": [
+          {
+            "time": "2026-12-04",
+            "precision": "date",
+            "event": "颜宁公开回应数据质疑，表示已请求组织外部专家评估。",
+            "evidenceRefs": [
+              "yan1",
+              "yan2"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "颜宁",
+            "statement": "已向学术委员会提交情况说明，请求组织外部专家进行第三方评估。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "yan1",
+              "yan2"
+            ]
+          },
+          {
+            "actor": "颜宁",
+            "statement": "美国合作者发现原始数据有一列粘贴串行错误，已准备说明并联系期刊勘误；国内合作者表示原始数据真实可查、实验可重复。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "yan2"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "作者对数据问题的解释不等同于独立评估结论；上述报道未提供已完成的外部评估结果。"
+        ],
+        "watchpoints": [
+          "期刊更正及外部专家评估的后续结果。"
+        ],
+        "evidence": [
+          {
+            "id": "yan1",
+            "name": "财新：颜宁团队顶刊论文数据引质疑",
+            "url": "https://science.caixin.com/2026-12-04/102511814.html",
+            "supports": "12月4日回应、争议内容及请求外部评估的表述。"
+          },
+          {
+            "id": "yan2",
+            "name": "凤凰网科技：颜宁回应论文数据质疑",
+            "url": "https://ifeng-www-downgrade.ifeng.com/tech.ifeng.com/c/8yZpjocQKbr",
+            "supports": "颜宁关于数据复核、联系期刊勘误及申请第三方评估的具体说明。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "science.caixin.com",
+        "original_url": "https://science.caixin.com/2026-12-04/102511814.html",
+        "canonical_url": "https://science.caixin.com/2026-12-04/102511814.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "f92bab6914df7d5f59865d5a92c6a7f3cdaa506f87f36d73ae4bbd46159904fe",
+      "category": "social_event",
+      "importance": 4,
+      "fact_summary": "据香港新闻网12月4日报道，香港高等法院陪审团裁定邝港杰、邝球及邝港智三名被告谋杀蔡天凤罪名成立，三人被判终身监禁。香港电台报道，三人另因阻止合法埋葬尸体罪被判不同刑期，与终身监禁同期执行。",
+      "analysis": null,
+      "evidence_quote": "蔡天凤案三名被告谋杀罪成 依例判终身监禁",
+      "details": {
+        "kind": "news",
+        "background": "蔡天凤于2023年遇害。案件经逾51天审讯，陪审团于2026年12月3日开始退庭商议，次日作出裁决。",
+        "keyFacts": [
+          {
+            "name": "谋杀罪裁决及刑罚",
+            "value": "邝港杰、邝球、邝港智谋杀罪成，均被判终身监禁",
+            "period": "2026-12-04",
+            "nature": "reported",
+            "evidenceRefs": [
+              "cai1",
+              "cai2"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-04",
+            "precision": "date",
+            "event": "陪审团宣布裁决，法官随后判刑。",
+            "evidenceRefs": [
+              "cai1",
+              "cai2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cai1",
+            "name": "香港新闻网：蔡天凤案三名被告谋杀罪成",
+            "url": "https://www.hkcna.hk/cn/content/s6b1259ece4b0fa9c01ec9837.html",
+            "supports": "裁决日期、被告姓名、谋杀罪成立及终身监禁刑罚。"
+          },
+          {
+            "id": "cai2",
+            "name": "香港电台：蔡天凤案3被告依例囚终身",
+            "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1880322-20261204.htm?spTabChangeable=0",
+            "supports": "陪审团裁决、判刑及阻止合法埋葬尸体罪刑期同期执行。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.hkcna.hk",
+        "original_url": "https://www.hkcna.hk/cn/content/s6b1259ece4b0fa9c01ec9837.html",
+        "canonical_url": "https://www.hkcna.hk/cn/content/s6b1259ece4b0fa9c01ec9837.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "45511b5b03cb5ca760a25b651426538d9b44e4b9b7f4610598983b2e0f1b8886",
+      "category": "gaming",
+      "importance": 3,
+      "fact_summary": "《旅行青蛙·中国之旅》运营团队12月4日宣布，已与版权方就新合作方案达成一致，取消原定12月8日18时停止运营的安排。公告称，账号数据完整保留，下载、新用户注册及充值功能恢复，部分渠道将陆续上架；此前申请退款的玩家可选择撤回或继续退款。",
+      "analysis": null,
+      "evidence_quote": "《旅行青蛙·中国之旅》继续运营公告",
+      "details": {
+        "kind": "news",
+        "background": "运营团队此前发布停运公告，安排游戏于2026年12月8日停止运营，并接受相关退款申请。",
+        "keyFacts": [
+          {
+            "name": "服务安排",
+            "value": "取消停运，保留三叶草、道具、照片、图鉴及旅行记录等账号数据",
+            "period": "2026-12-04",
+            "nature": "statement",
+            "evidenceRefs": [
+              "frog1"
+            ]
+          },
+          {
+            "name": "退款确认截止时间",
+            "value": "2027-01-31 18:00前未收到确认，将按照继续退款方案执行",
+            "nature": "statement",
+            "evidenceRefs": [
+              "frog1"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-04",
+            "precision": "date",
+            "event": "运营团队发布继续运营公告。",
+            "evidenceRefs": [
+              "frog1"
+            ]
+          }
+        ],
+        "watchpoints": [
+          "各渠道下载与充值功能的实际恢复进度。"
+        ],
+        "evidence": [
+          {
+            "id": "frog1",
+            "name": "《旅行青蛙·中国之旅》运营团队：继续运营公告",
+            "url": "https://www.taptap.cn/moment/877947300612148085",
+            "supports": "取消停运、新合作方案、数据保留、功能恢复及退款处理规则。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.taptap.cn",
+        "original_url": "https://www.taptap.cn/moment/877947300612148085",
+        "canonical_url": "https://www.taptap.cn/moment/877947300612148085",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "58432d442b44501587607d2db87f58db8109d85706988224ebe3058fa1dbb08d",
+      "category": "finance_consumption",
+      "importance": 3,
+      "fact_summary": "据每日经济新闻12月4日报道，一汽-大众大众品牌相关负责人当天确认大众CC已停产。记者同时从北京、上海等地经销商处获悉，宝来库存已清空；对于宝来停产消息，品牌官方当时表示仍在确认。新京报当天采访北京两家经销商，也得到宝来已无车可订的答复。",
+      "analysis": null,
+      "evidence_quote": "“一代神车”宝来，停产停售！大众CC同步确认停产",
+      "details": {
+        "kind": "news",
+        "background": "宝来于2001年进入中国市场，是一汽-大众长期销售的紧凑级燃油轿车。相关报道显示，经销商端停售与此前生产调整并非发生于同一天。",
+        "timeline": [
+          {
+            "time": "2026-12-04",
+            "precision": "date",
+            "event": "一汽-大众大众品牌相关负责人向每日经济新闻确认CC已停产。",
+            "evidenceRefs": [
+              "auto1"
+            ]
+          },
+          {
+            "time": "2026-12-04",
+            "precision": "date",
+            "event": "新京报采访北京两家经销商，工作人员称宝来已无新车可订。",
+            "evidenceRefs": [
+              "auto2"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "一汽-大众大众品牌",
+            "statement": "对于宝来停产消息，向每日经济新闻表示仍在确认。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "auto1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "经销商无库存不能推及全国所有门店；上述报道未披露厂家对宝来停产时间及后续规划的完整说明。"
+        ],
+        "evidence": [
+          {
+            "id": "auto1",
+            "name": "每日经济新闻：宝来停产停售，大众CC同步确认停产",
+            "url": "https://m.nbd.com.cn/articles/2026-12-04/4668478.html",
+            "supports": "CC停产的品牌方表态、宝来经销商库存情况及官方回应。"
+          },
+          {
+            "id": "auto2",
+            "name": "新京报：宝来已无车可订",
+            "url": "https://www.bjnews.com.cn/detail/1796384687168969.html",
+            "supports": "北京两家经销商的独立采访及宝来车型背景。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m.nbd.com.cn",
+        "original_url": "https://m.nbd.com.cn/articles/2026-12-04/4668478.html",
+        "canonical_url": "https://m.nbd.com.cn/articles/2026-12-04/4668478.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "5f57666694d59a18aa9d81891ffcff825fb9f624a81259f149eb4d6468dcf8f8",
+      "category": "finance_consumption",
+      "importance": 2,
+      "fact_summary": "据财联社12月4日消息，针对投资者关于计划收购腾讯控股、阿里巴巴集团的提问，九阳股份回应称不存在所述相关收购事项，将继续聚焦小家电主营业务，并提醒投资者理性辨别市场传闻、注意投资风险。",
+      "analysis": null,
+      "evidence_quote": "九阳股份：不存在所述的相关收购事项",
+      "details": {
+        "kind": "news",
+        "background": "有投资者就涉及腾讯、阿里巴巴的收购传闻，以及是否已开展尽调或磋商，向九阳股份提出询问。",
+        "timeline": [
+          {
+            "time": "2026-12-04",
+            "precision": "date",
+            "event": "九阳股份回答相关收购提问，否认存在所述收购事项。",
+            "evidenceRefs": [
+              "joy1",
+              "joy2"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "九阳股份",
+            "statement": "公司不存在所述的相关收购事项，将继续聚焦小家电主营业务。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "joy1",
+              "joy2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "joy1",
+            "name": "财联社：九阳股份不存在所述相关收购事项",
+            "url": "https://finance.eastmoney.com/a/202612043947687211.html",
+            "supports": "投资者提问内容、公司否认及主营业务表态。"
+          },
+          {
+            "id": "joy2",
+            "name": "财闻：九阳股份回应收购传言",
+            "url": "https://finance.eastmoney.com/a/202612043947711728.html",
+            "supports": "公司于12月4日回应相关收购提问。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "finance.eastmoney.com",
+        "original_url": "https://finance.eastmoney.com/a/202612043947687211.html",
+        "canonical_url": "https://finance.eastmoney.com/a/202612043947687211.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "a8d4290a7cd264e3af75ccdccbc53d37854f57df7462dd4e98031dbe0b8235d0",
+      "category": "gaming",
+      "importance": 2,
+      "fact_summary": "据直播吧12月4日报道，KRX宣布Viper、Scout、Lucid、Duro及Haetae加入，公布2027赛季新阵容：Haetae担任上单、Lucid打野、Scout中单、Viper下路、Duro辅助。Viper在当天发布会采访中表示，期待与新队友合作。",
+      "analysis": null,
+      "evidence_quote": "五连宣发👊KRX官宣Viper、Scout、Lucid、Duro、Haetae加入",
+      "details": {
+        "kind": "news",
+        "background": "KRX即Kiwoom DRX英雄联盟战队。本次公布的是其2027赛季五个位置的选手阵容。",
+        "keyFacts": [
+          {
+            "name": "2027赛季阵容",
+            "value": "上单Haetae、打野Lucid、中单Scout、下路Viper、辅助Duro",
+            "period": "2027赛季",
+            "nature": "reported",
+            "evidenceRefs": [
+              "krx1",
+              "krx2"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-04",
+            "precision": "date",
+            "event": "KRX公布新阵容并举行选手简短采访。",
+            "evidenceRefs": [
+              "krx1",
+              "krx2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "krx1",
+            "name": "直播吧：KRX宣布五名选手加入",
+            "url": "https://m2.zhibo8.com/news/web/other/2026-12-04/6b1298989c680native.htm",
+            "supports": "五名加盟选手名单及公告日期。"
+          },
+          {
+            "id": "krx2",
+            "name": "直播吧：Viper发布会短访",
+            "url": "https://m.qiumibao.com/news/web/other/2026-12-04/6b12cd75a1d93native.htm",
+            "supports": "2027赛季位置分工及Viper对新队友的表述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m2.zhibo8.com",
+        "original_url": "https://m2.zhibo8.com/news/web/other/2026-12-04/6b1298989c680native.htm",
+        "canonical_url": "https://m2.zhibo8.com/news/web/other/2026-12-04/6b1298989c680native.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
