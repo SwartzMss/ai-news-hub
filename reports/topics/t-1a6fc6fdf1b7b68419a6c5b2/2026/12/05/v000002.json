@@ -1,0 +1,752 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "f5a56670-bb61-44b6-ab03-526df5e3ac68",
+  "report_date": "2026-12-05",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-12-05｜北京时间统计：2026-12-04 08:07—2026-12-05 08:07；72小时回溯至2026-12-02 08:07",
+  "collected_at": "2026-12-05T00:26:18.647Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-05T00:26:18.657Z",
+  "reviewed_content_sha256": "5152189fb4193f5a736cdd7994d870a4843d905b08a0713c3a47b1dfab284540",
+  "items": [
+    {
+      "id": "5f11de0ecd2801a3ade7ed48e8b5743df1889abdb213ae1ae448f6db6854d999",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "OpenAI Agents SDK 官方宣布，Python 1.0.0-alpha.4支持沙箱内MCP、Agent作为工具、JSON Schema输出校验及Redis检查点，并调整自定义指令的覆盖语义。12月4日发布，属于24小时内更新；当前仍为预发布版本，升级涉及接口与会话数据库迁移。[项目仓库](https://github.com/openai/openai-agents-python)",
+      "analysis": "工具接入、结构化输出和会话持久化集中到同一执行框架，适合验证复杂Agent应用。预发布阶段的默认提示与接口变化较大，已有应用应先隔离验证迁移行为。",
+      "evidence_quote": "OpenAI Agents SDK v1.0.0-alpha.4",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "提供Python Agent执行接口，整合工具调用、跨Agent协作与会话状态。",
+        "change": {
+          "summary": "预发布alpha.4增加MCP、Agent工具、输出校验与Redis检查点；自定义指令默认替换基础提示。",
+          "version": "1.0.0-alpha.4",
+          "type": "release",
+          "publishedAt": "2026-12-04",
+          "evidenceRefs": [
+            "a1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "支持沙箱内stdio MCP服务器，以及将其他Agent作为工具调用。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          },
+          {
+            "description": "提供JSON Schema最终输出校验、Redis检查点及OpenTelemetry追踪。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "构建需要工具协作、结构化结果和持久会话的Agent应用。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码；不代表模型或外部服务授权。",
+          "evidenceRefs": [
+            "a2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "版本明确标为预发布；共享SQLite会话数据库的工作进程需共同升级。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "a1"
+            ]
+          },
+          {
+            "description": "适合先在隔离环境评估迁移和工具执行行为。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "a1",
+            "name": "alpha.4官方发布说明",
+            "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+            "supports": "发布时间、预发布状态、功能及迁移限制。"
+          },
+          {
+            "id": "a2",
+            "name": "根目录LICENSE",
+            "url": "https://github.com/openai/openai-agents-python/blob/main/LICENSE",
+            "supports": "MIT代码授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+        "canonical_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "5dea2dff4da907bd317ce0e55510db8c0d2bdd8b510b260f7991192b7e4a811a",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "OpenAgents 官方仓库称，它将人和多个Agent放入共享工作区，支持讨论线程、共享浏览器、执行观察、审批与定时例程，并可接入已有编码Agent。本次作为discovery收录；12月4日的官方开发活动提供维护证据，首次公开日期尚未确认。[项目仓库](https://github.com/openagents-org/openagents)",
+      "analysis": "适合需要多人参与、人工接管与任务交接的Agent协作场景。部署前应检查连接器权限和审批边界，仓库所述Workflow仍属实验性功能。",
+      "evidence_quote": "OpenAgents Workspace — the collaboration OS for people and AI agents",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "将已有Agent接入共享工作区，让团队在讨论线程中分配任务、观察执行并审核结果。",
+        "technical": [
+          {
+            "description": "共享浏览器允许人接管登录后再交回Agent。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          },
+          {
+            "description": "定时例程保存独立活动历史，支持在线程中调整后续任务。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "多人共同审阅Agent产物，或安排周期性检查并在线程中处理异常。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库根授权；具体组件可能另有授权。",
+          "evidenceRefs": [
+            "o1",
+            "o2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方开发记录显示2026年12月4日仍有合并、测试与部署活动；Workflow被标为实验性。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "o1",
+              "o3"
+            ]
+          },
+          {
+            "description": "共享上下文与人工审批有助于团队交接，但需要按实际协作方式配置权限。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "o1",
+            "name": "官方仓库README",
+            "url": "https://github.com/openagents-org/openagents",
+            "supports": "协作、浏览器、例程、实验功能及组件授权说明。"
+          },
+          {
+            "id": "o2",
+            "name": "根目录LICENSE",
+            "url": "https://github.com/openagents-org/openagents/blob/develop/LICENSE",
+            "supports": "Apache-2.0根授权。"
+          },
+          {
+            "id": "o3",
+            "name": "官方开发工作流记录",
+            "url": "https://github.com/openagents-org/openagents/actions",
+            "supports": "12月4日的维护活动。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/openagents-org/openagents",
+        "canonical_url": "https://github.com/openagents-org/openagents",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "f02f32bb2d789a8cdef3e3bd66a6f700ddab4c69d506a4dce158c2e8d78f7f63",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "zoxide 官方宣布，0.11.0将目录记录改为可手工编辑的db.txt，自动迁移旧数据库，并为发行二进制增加GitHub制品证明。这个Rust目录跳转工具还修复空路径导入导致数据库损坏等问题；12月3日发布，属于72小时回溯更新。[项目仓库](https://github.com/ajeetdsouza/zoxide)",
+      "analysis": "值得关注的是日常工具的数据可检查性和发行来源验证。适合频繁切换项目目录的终端用户；已有用户应留意旧数据库自动迁移和macOS数据目录变化。",
+      "evidence_quote": "Release binaries now come with GitHub artifact attestations.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "记录常用目录并按匹配结果跳转，减少终端中反复输入完整路径。",
+        "change": {
+          "summary": "正式发布0.11.0，迁移为纯文本数据库，增加制品证明并修复路径与Shell兼容问题。",
+          "version": "0.11.0",
+          "type": "release",
+          "publishedAt": "2026-12-03",
+          "evidenceRefs": [
+            "z1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "旧db.zo自动迁移至可编辑的db.txt，保存时保留文件权限。",
+            "evidenceRefs": [
+              "z1"
+            ]
+          },
+          {
+            "description": "发行二进制附带GitHub artifact attestations。",
+            "evidenceRefs": [
+              "z1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "通过少量目录名关键词跳转到常用项目路径。",
+            "evidenceRefs": [
+              "z2"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "z3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "升级会迁移旧数据库；macOS默认数据目录也发生变化。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "z1"
+            ]
+          },
+          {
+            "description": "纯文本存储便于排查目录记录异常，升级前适合保留数据备份。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "z1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "z1",
+            "name": "0.11.0官方发布说明",
+            "url": "https://github.com/ajeetdsouza/zoxide/releases/tag/v0.11.0",
+            "supports": "12月3日发布及数据库、证明、路径修复。"
+          },
+          {
+            "id": "z2",
+            "name": "官方仓库README",
+            "url": "https://github.com/ajeetdsouza/zoxide",
+            "supports": "Rust工程用途与目录跳转机制。"
+          },
+          {
+            "id": "z3",
+            "name": "LICENSE原文",
+            "url": "https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/LICENSE",
+            "supports": "MIT授权条款。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/ajeetdsouza/zoxide/releases/tag/v0.11.0",
+        "canonical_url": "https://github.com/ajeetdsouza/zoxide/releases/tag/v0.11.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c5f0a42d14cd5b64c64509302a234d03c4588f710737ac8d0ae5126a89920ede",
+      "category": "opensource",
+      "importance": 2,
+      "fact_summary": "ChronoBase 官方仓库称，它以Rust桌面应用和CLI整合数据库备份、加密、恢复与定时任务，并支持计算机、服务器和S3之间转移备份。本次作为discovery收录；12月3日的1.0.2提供维护证据，该版主要更新图标，不作为实质功能更新报道。[项目仓库](https://github.com/Subham-Maity/chronobase)",
+      "analysis": "统一界面和无界面调度适合整理个人或小团队的数据库备份流程。项目近期版本迭代密集，正式承担备份前仍应验证恢复流程、外部数据库工具依赖及加密密钥管理。",
+      "evidence_quote": "All-in-one Rust desktop & CLI app to back up, encrypt, restore, and move databases across PC, servers & S3.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "将数据库备份、恢复、加密和调度集中到桌面应用与命令行。",
+        "technical": [
+          {
+            "description": "Rust核心与Slint桌面界面分离，提供无界面调度模式。",
+            "evidenceRefs": [
+              "c1",
+              "c2"
+            ]
+          },
+          {
+            "description": "PostgreSQL和MongoDB备份恢复调用对应数据库命令行工具。",
+            "evidenceRefs": [
+              "c1",
+              "c2"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在本地或服务器上安排数据库定时备份，并管理恢复与迁移。",
+            "evidenceRefs": [
+              "c1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "c3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "12月3日发布1.0.2；数据库命令行工具未随发行包捆绑。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "c2"
+            ]
+          },
+          {
+            "description": "适合先以非关键数据库验证完整备份和恢复闭环。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "c1",
+              "c2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "c1",
+            "name": "官方仓库README",
+            "url": "https://github.com/Subham-Maity/chronobase",
+            "supports": "备份、加密、恢复、迁移与Rust架构。"
+          },
+          {
+            "id": "c2",
+            "name": "1.0.2官方发布说明",
+            "url": "https://github.com/Subham-Maity/chronobase/releases/tag/v1.0.2",
+            "supports": "维护日期、图标更新、外部工具与调度说明。"
+          },
+          {
+            "id": "c3",
+            "name": "根目录LICENSE",
+            "url": "https://github.com/Subham-Maity/chronobase/blob/main/LICENSE",
+            "supports": "MIT代码授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/Subham-Maity/chronobase",
+        "canonical_url": "https://github.com/Subham-Maity/chronobase",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "8252590e189239c1fbb89a285cd844133d42431b66fbb5651c96f5672ab87ff2",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "AutoClip 官方宣布，Desktop 1.6.8整合画面、字幕和封面编辑，支持导出NLE工程，并修复竖屏构图后的无限自动保存、竖屏素材模糊边条及长视频分析窗口问题。12月4日发布，属于24小时内更新，可用于长视频选段和短视频后期衔接。[项目仓库](https://github.com/zhouxiaoka/autoclip)",
+      "analysis": "这次变化覆盖从自动选段到人工精修的交接环节，修复也直接影响实际出片流程。适合播客、访谈和直播素材整理；不同剪辑软件的工程导出完整性仍应逐一验证。",
+      "evidence_quote": "AutoClip Desktop v1.6.8",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "将长视频选段、竖屏构图、字幕和封面处理整合为短视频制作流程。",
+        "change": {
+          "summary": "正式发布1.6.8，统一编辑卡片，提供三栏编辑与NLE工程导出，并修复保存和分析流程问题。",
+          "version": "1.6.8",
+          "type": "release",
+          "publishedAt": "2026-12-04",
+          "evidenceRefs": [
+            "m1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "统一VideoCard和画面、字幕、封面编辑入口，提供剪辑工程导出。",
+            "evidenceRefs": [
+              "m1"
+            ]
+          },
+          {
+            "description": "向视觉分析传递source_window，使超过两小时素材按选定时间段采样和校验。",
+            "evidenceRefs": [
+              "m1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "将访谈或直播长素材整理为短片，再交给专业剪辑软件精修。",
+            "evidenceRefs": [
+              "m1",
+              "m2"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码；不覆盖外部模型和输入素材。",
+          "evidenceRefs": [
+            "m3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "发布说明列出自动保存循环、竖屏边条及分析管线的具体修复。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "m1"
+            ]
+          },
+          {
+            "description": "适合评估自动处理与人工编辑之间的衔接，需验证目标NLE中的导入结果。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "m1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "m1",
+            "name": "1.6.8官方发布说明",
+            "url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.8",
+            "supports": "12月4日发布、编辑能力、工程导出和故障修复。"
+          },
+          {
+            "id": "m2",
+            "name": "官方仓库README",
+            "url": "https://github.com/zhouxiaoka/autoclip",
+            "supports": "长视频选段、字幕与短视频制作场景。"
+          },
+          {
+            "id": "m3",
+            "name": "根目录LICENSE",
+            "url": "https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE",
+            "supports": "MIT代码授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.8",
+        "canonical_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.8",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "50109d3970df41ea69cb136168b52e671ca261b5401f1831cf8ae9b84654cf3e",
+      "category": "security",
+      "importance": 3,
+      "fact_summary": "Codex Security 官方宣布，0.12.1修复托管扫描保存发现草稿前的执行线程关联，并统一实验性依赖调查的调用栈工作流。12月3日发布，属于72小时回溯更新；CLI、SDK和报告读取接口涉及调整，适合已有扫描流水线评估升级影响。[项目仓库](https://github.com/openai/codex-security)",
+      "analysis": "值得关注的是扫描证据与执行上下文的关联，以及依赖调查结果的消费方式。已有报告解析和自动化调用需要检查兼容性；本次属于工具更新，不代表新漏洞披露或检测效果提升。",
+      "evidence_quote": "Codex Security 0.12.1",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "通过CLI和TypeScript SDK开展代码安全调查，保存发现并支持后续验证和修复。",
+        "change": {
+          "summary": "正式发布0.12.1，修复托管扫描线程关联，重构实验性依赖调查并调整报告字段读取方式。",
+          "version": "0.12.1",
+          "type": "release",
+          "publishedAt": "2026-12-03",
+          "evidenceRefs": [
+            "s1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "托管扫描在保存发现草稿前关联执行线程。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          },
+          {
+            "description": "依赖调查改用原始v2调用栈捕获，报告覆盖信息从analyses[].coverage.observations读取。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "将安全扫描及依赖可利用性调查接入仓库审查或CI流程。",
+            "evidenceRefs": [
+              "s1",
+              "s2"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码；外部服务另有使用条件。",
+          "evidenceRefs": [
+            "s3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "实验性依赖调查存在破坏性变更，旧模式、保存的调用栈包及部分SDK类型被移除。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "s1"
+            ]
+          },
+          {
+            "description": "已有自动化接入应优先验证报告解析和调查恢复流程。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "s1",
+            "name": "0.12.1官方发布说明",
+            "url": "https://github.com/openai/codex-security/releases/tag/npm-v0.12.1",
+            "supports": "发布时间、线程修复和接口迁移。"
+          },
+          {
+            "id": "s2",
+            "name": "官方仓库README",
+            "url": "https://github.com/openai/codex-security",
+            "supports": "安全扫描、调查、SDK和CI场景。"
+          },
+          {
+            "id": "s3",
+            "name": "根目录LICENSE",
+            "url": "https://github.com/openai/codex-security/blob/main/LICENSE",
+            "supports": "Apache-2.0代码授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/openai/codex-security/releases/tag/npm-v0.12.1",
+        "canonical_url": "https://github.com/openai/codex-security/releases/tag/npm-v0.12.1",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "cde6c7f2688210d27ac838044cbc9f305af02fb77445eebdb1b9de8d5272a3fb",
+      "category": "security",
+      "importance": 3,
+      "fact_summary": "test-fuzz 官方仓库称，它通过Cargo子命令和Rust宏记录普通测试中的函数参数，生成模糊测试语料与配合afl.rs使用的测试入口。本次作为成熟工具discovery收录；官方组织页面显示12月4日仍有更新，可用于扩展已有Rust测试的输入覆盖。[项目仓库](https://github.com/trailofbits/test-fuzz)",
+      "analysis": "把已有测试中的真实参数复用为初始语料，有助于减少手工编写模糊测试入口的工作。适合函数边界清晰的Rust库；参数序列化要求和工具链适配仍会限制接入范围。",
+      "evidence_quote": "To make fuzzing Rust easy",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "复用Rust测试机制，自动生成模糊测试语料与执行入口。",
+        "technical": [
+          {
+            "description": "test_fuzz宏记录测试调用参数，并生成读取、反序列化和执行目标函数的测试入口。",
+            "evidenceRefs": [
+              "f1"
+            ]
+          },
+          {
+            "description": "cargo test生成语料，cargo test-fuzz配合afl.rs开展模糊测试。",
+            "evidenceRefs": [
+              "f1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "将已有Rust单元测试扩展为针对异常输入的持续模糊测试。",
+            "evidenceRefs": [
+              "f1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "AGPL-3.0",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "f2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方组织页面显示2026年12月4日更新；目标函数参数存在序列化与反序列化要求。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "f1",
+              "f3"
+            ]
+          },
+          {
+            "description": "已有较完整单元测试的Rust库更容易复用其语料生成机制。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "f1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "f1",
+            "name": "官方仓库README",
+            "url": "https://github.com/trailofbits/test-fuzz",
+            "supports": "宏、语料生成、测试入口和参数限制。"
+          },
+          {
+            "id": "f2",
+            "name": "根目录LICENSE",
+            "url": "https://github.com/trailofbits/test-fuzz/blob/main/LICENSE",
+            "supports": "AGPL第三版授权文本。"
+          },
+          {
+            "id": "f3",
+            "name": "维护组织仓库列表",
+            "url": "https://github.com/orgs/trailofbits/repositories?q=test-fuzz",
+            "supports": "12月4日维护活动。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/trailofbits/test-fuzz",
+        "canonical_url": "https://github.com/trailofbits/test-fuzz",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "d7ccadcd0b617ec28089d3dd9b27b58338c5fab68209749631ee30963a6dbd06",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "go-libp2p 官方仓库称，它将P2P通信协议组织为可组合的Go网络栈，让应用按需选择协议并保持互操作性，同时提供生产监控仪表盘。本次作为成熟项目discovery收录；11月14日的0.52.0提供近90天维护证据，涉及连接释放修复与依赖更新。[项目仓库](https://github.com/libp2p/go-libp2p)",
+      "analysis": "适合需要自行组合节点通信能力的Go应用，模块边界和监控资源有助于工程集成。采用前仍需按实际网络环境选择协议，并评估连接管理、资源限制及依赖升级影响。",
+      "evidence_quote": "libp2p implementation in Go",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "为Go应用提供可组合的P2P网络协议栈，减少自行实现节点通信机制的工作。",
+        "technical": [
+          {
+            "description": "按协议分离网络能力，允许应用按需组合并保持互操作性。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          },
+          {
+            "description": "提供用于生产观察的Grafana仪表盘JSON。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为Go编写的P2P应用或内容分发节点集成通信能力。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "d2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "11月14日发布0.52.0，包含连接在Accept前关闭时的释放修复及依赖更新。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "d3"
+            ]
+          },
+          {
+            "description": "适合需要控制协议组合的应用，集成仍需结合实际网络与资源预算验证。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "d1",
+            "name": "官方仓库README",
+            "url": "https://github.com/libp2p/go-libp2p",
+            "supports": "模块化协议栈、工程集成及监控资源。"
+          },
+          {
+            "id": "d2",
+            "name": "根目录LICENSE",
+            "url": "https://github.com/libp2p/go-libp2p/blob/master/LICENSE",
+            "supports": "MIT代码授权。"
+          },
+          {
+            "id": "d3",
+            "name": "0.52.0官方发布说明",
+            "url": "https://github.com/libp2p/go-libp2p/releases/tag/v0.52.0",
+            "supports": "近90天维护证据和连接修复。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/libp2p/go-libp2p",
+        "canonical_url": "https://github.com/libp2p/go-libp2p",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
