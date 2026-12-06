@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-88b97a2bbe7ff58573a6a061",
+    "name": "每日科技投资简报"
+  },
+  "report_id": "7bad3fa6-1364-4ea0-bf02-5ff52acbb867",
+  "report_date": "2026-12-06",
+  "channel": "opensource",
+  "version": 3,
+  "title": "每日科技投资简报｜截至2026年12月6日08:10（北京时间）",
+  "collected_at": "2026-12-06T00:21:43.591Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-06T00:21:43.599Z",
+  "reviewed_content_sha256": "075073ca568e4040b879122db244bbd871884f82de71c33b8143bbd75c72fc94",
+  "items": [
+    {
+      "id": "0bc0a1b6674a29ff337675685ddc9e3c64cd27049f8f3df79e8548cddd65285d",
+      "category": "ai_industry_chain",
+      "importance": 4,
+      "fact_summary": "Google于12月2日宣布，拟投资170亿美元开发美国佐治亚州Columbia County新数据中心园区。新增为明确金额的项目投资承诺，未披露支出期限、算力采购、AI负载占比或投运容量，不能全部计作本期新增资本支出。原文未列时刻，纳入7天补充窗口。",
+      "analysis": "推断该项目增加了中长期基础设施投入的可见度，但对近期设备订单及云收入的贡献仍取决于建设、供电和采购进度。",
+      "evidence_quote": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "details": {
+        "kind": "investment",
+        "background": "本次披露为园区开发投资计划。公告未将金额拆分为土地、建筑、供电及服务器采购，也未确认全部用于AI。",
+        "metrics": [
+          {
+            "name": "园区开发投资计划",
+            "value": "170",
+            "unit": "亿美元",
+            "period": "项目开发期，起止未披露",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Alphabet（GOOGL、GOOG；NASDAQ）：云服务及数据中心投资主体",
+            "direction": "计划扩大基础设施",
+            "reason": "Google直接宣布园区投资；设备供应商和采购关系未披露。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "园区计划若转化为施工和设备采购，将增加Alphabet资本支出并压低建设期自由现金流；投运后的盈利贡献取决于利用率、算力商业化和新增折旧，公告金额不足以支持近期收入上修。",
+        "watchpoints": [
+          "年度资本支出是否包含该项目、分期投入安排及首次上电日期",
+          "服务器采购、可交付MW及AI负载占比"
+        ],
+        "risks": [
+          "许可或供电延期；投资可能已包含于既有预算，不能重复计增量。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Google：Columbia County数据中心投资公告",
+            "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+            "supports": "12月2日宣布170亿美元新园区开发投资；未提供容量和支出期限。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "blog.google",
+        "original_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+        "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "621111ac2c327d8c8a8bc0e1a70b320cf5a2c4e8fa1ab26c20ffb98098f89c6a",
+      "category": "semiconductor",
+      "importance": 4,
+      "fact_summary": "台积电宣布，美国当地12月4日已举行亚利桑那第五座先进晶圆厂动土仪式，并公布南方扩建园区。相较近期日报的活动日程确认，新增为实际动土状态；公告未披露第五厂单独投资额、月产能和投产时间。原文无时刻，纳入72小时窗口。",
+      "analysis": "推断建设推进增强美国先进制造扩张的确定性，但尚不足以提高近期晶圆出货或盈利预期。",
+      "evidence_quote": "Company Breaks Ground on Fifth Arizona Fab, Unveils South Campus",
+      "details": {
+        "kind": "investment",
+        "background": "此前记录仅为动土日程。本次公司公告确认仪式举行；园区整体制程规划不能全部归属于第五厂，也不能视作新增产能已经交付。",
+        "supplyChain": [
+          {
+            "segment": "台积电（TSM；NYSE）：先进晶圆代工及项目建设主体",
+            "direction": "建设状态推进",
+            "reason": "公司确认第五厂动土及南方园区规划，未披露设备订单。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "项目推进后，土建及设备付款可能先于收入增加，影响台积电资本支出和自由现金流；只有完成装机、客户认证和产能爬坡，才可能贡献晶圆收入。回报取决于利用率、良率、定价和美国运营成本。",
+        "watchpoints": [
+          "第五厂节点、月产能、设备搬入及量产日期",
+          "分厂投资预算、补助兑现、客户承诺和成本变化"
+        ],
+        "risks": [
+          "动土仪式不等于设备安装或量产；延期和成本超支可能拉长回收期。",
+          "投资总额存在不同说法，本条不采用未经明确确认的新增金额。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "台积电：美国扩张及第五厂动土公告",
+            "url": "https://pr.tsmc.com/english/news/3358",
+            "supports": "美国当地12月4日举行第五座先进晶圆厂动土仪式，并公布南方园区。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "pr.tsmc.com",
+        "original_url": "https://pr.tsmc.com/english/news/3358",
+        "canonical_url": "https://pr.tsmc.com/english/news/3358",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "72a7a441ef617ebf0f77851280fc5c153227ceafed49e4fb88e5325a40915818",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "AirTrunk于12月4日宣布，日本新开发项目规划投资约200亿美元、新增约900MW IT容量，明确面向云和AI基础设施。大阪及大东京园区仍在规划，初始容量预计2029年起可用；区域集群首期规划400MW。新增为项目规模和时间表，尚非开工、签约租赁或容量交付。原文无时刻，纳入72小时窗口。",
+      "analysis": "推断该计划支持日本AI数据中心中长期建设需求，但对上市股东的盈利贡献仍受融资、预租和交付执行约束。",
+      "evidence_quote": "AirTrunk plans ~US$20B for new developments in Japan under its ~US$30B roadmap",
+      "details": {
+        "kind": "investment",
+        "background": "AirTrunk为非上市运营商，由Blackstone等投资者支持。新增项目投资与既有日本路线图不能重复相加。",
+        "metrics": [
+          {
+            "name": "新增项目规划投资",
+            "value": "约200",
+            "unit": "亿美元",
+            "period": "项目开发期，完整期限未披露",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "新增IT容量",
+            "value": "约900",
+            "unit": "MW",
+            "period": "规划最终容量；大阪及东京初始容量预计2029年起可用",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Blackstone（BX；NYSE）：AirTrunk投资管理方",
+            "direction": "投资平台开发储备扩大",
+            "reason": "Blackstone原始披露确认投资关系；项目金额不能直接计为BX自身资本支出。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "项目取得电力、许可和融资后才会形成建设付款及设备需求；预租和按期交付决定租金现金流。Blackstone的经济收益还取决于基金持股、收费及投资结构，不能按项目总额直接推算。",
+        "watchpoints": [
+          "融资与预租承诺、供电协议及施工许可",
+          "2029年初始交付是否兑现"
+        ],
+        "risks": [
+          "规划可能分期、延期或缩减；未确认任何上市设备商获得订单。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "AirTrunk：日本新增开发计划",
+            "url": "https://airtrunk.com/zh-hans/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+            "supports": "12月4日披露约200亿美元、900MW规划及2029年初始容量时间表。"
+          },
+          {
+            "id": "e2",
+            "name": "Blackstone：AirTrunk投资关系披露",
+            "url": "https://www.blackstone.com/news/press/humain-and-blackstone-backed-airtrunk-announce-partnership-to-build-state-of-the-art-data-centers-in-the-kingdom-of-saudi-arabia/",
+            "supports": "仅支持Blackstone与AirTrunk的已证实投资关系，不作为本次日本项目增量来源。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "airtrunk.com",
+        "original_url": "https://airtrunk.com/zh-hans/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+        "canonical_url": "https://airtrunk.com/zh-hans/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "96bc8b2e4c309371096878b4714d47b23018afe7225b3c35e5092129595d0703",
+      "category": "semiconductor",
+      "importance": 3,
+      "fact_summary": "TrendForce于12月1日发布研究称，北美CSP追加RDIMM采购推动第三季度DRAM合约价上涨；预计2026年第四季度常规DRAM合约价环比上涨10%—15%，含HBM整体合约价上涨15%—20%。新增为机构供需研究及价格预测，非实际成交、公司指引或一致预期。原文无时刻，纳入7天补充窗口。",
+      "analysis": "推断价格预测若兑现，将支持存储厂商盈利；长约价格上限和买方承受能力可能限制后续涨价空间。",
+      "evidence_quote": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26",
+      "details": {
+        "kind": "investment",
+        "background": "保留原始研究中的价格展望，不将机构数据当作厂商财报。预测是否较前值上调未获确认，不能表述为预期上修。",
+        "metrics": [
+          {
+            "name": "常规DRAM合约价环比预测",
+            "value": "10—15",
+            "unit": "%",
+            "period": "2026Q4",
+            "comparison": "相对2026Q3",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "含HBM整体DRAM合约价环比预测",
+            "value": "15—20",
+            "unit": "%",
+            "period": "2026Q4",
+            "comparison": "相对2026Q3",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "美光（MU；NASDAQ）：DRAM及服务器内存供应商",
+            "direction": "潜在价格受益",
+            "reason": "公司产品角色已确认；行业涨价对美光实际ASP和利润的影响为推断，匿名CSP订单不能归属美光。",
+            "relationship": "potential",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "若行业价格上涨传导至美光实际合同，且出货和单位成本稳定，收入与毛利可能改善；资本开支、产品组合及长约条款决定现金流转化，不能用行业涨幅直接替代公司ASP。",
+        "watchpoints": [
+          "厂商实际ASP、位元出货及毛利率",
+          "长约价格上限、客户库存和新增采购"
+        ],
+        "risks": [
+          "机构预测可能落空；原文指出近半采购量受长约价格上限约束。",
+          "需求转弱或供给释放可能抵消价格收益。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "TrendForce：DRAM需求与第四季度价格预测",
+            "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+            "supports": "12月1日发布，披露RDIMM追加采购判断、价格预测及长约约束。"
+          },
+          {
+            "id": "e2",
+            "name": "美光：服务器DRAM产品公告",
+            "url": "https://investors.micron.com/news/press-release/2026/Micron-Advances-Memory-Innovation-With-the-Worlds-First-Ultra-Dense-Module-for-Next-Generation-Servers/default.aspx",
+            "supports": "仅确认MU的NASDAQ代码及服务器内存供应商角色，不作为本期新增事件。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.trendforce.com",
+        "original_url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+        "canonical_url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "f385cdb52e56ef5e3e86d9cca94659c0fce7121f0d9234468eb5e249bb5dca24",
+      "category": "semiconductor",
+      "importance": 2,
+      "fact_summary": "TrendForce于12月2日研究称，多数NAND供应商已通过LTA、SCA或NBM配置2027年约半数产能，并预计2026年第四季度NAND平均售价小幅上涨，AI企业SSD需求提供支撑。新增为机构披露的产能分配判断及价格预测，不代表不可撤销订单或已收预付款。原文无时刻，纳入7天补充窗口。",
+      "analysis": "推断长协覆盖有助于需求可见度，但只有实际提货、定价及现金回收兑现，才能支持盈利持续性。",
+      "evidence_quote": "TrendForce集邦咨询：3Q26全球前五大NAND Flash品牌商营收季增25.2%，AI需求成核心引擎",
+      "details": {
+        "kind": "investment",
+        "background": "本条聚焦NAND产能分配及ASP展望。原文部分收入与份额的计算口径存在疑点，未采用相关绝对额或市占数字。",
+        "metrics": [
+          {
+            "name": "多数供应商通过长协配置的NAND产能比例",
+            "value": "约50",
+            "unit": "%",
+            "period": "2027年",
+            "comparison": "未提供前期比例",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "闪迪（SNDK；NASDAQ）：NAND及企业SSD供应商",
+            "direction": "潜在需求与定价受益",
+            "reason": "研究具名讨论其企业SSD需求；行业长协覆盖率不能直接归属于闪迪，具体CSP客户未证实。",
+            "relationship": "potential",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "企业SSD需求若转化为闪迪实际提货和更高价值产品占比，可能支持收入与毛利；长协只有在价格、数量和付款义务明确时才能提高现金流确定性，不能据行业产能覆盖率推算公司在手订单。",
+        "watchpoints": [
+          "企业SSD实际收入、ASP、出货及客户库存",
+          "长协提货义务、预付款和产能分配调整"
+        ],
+        "risks": [
+          "长期协议可能允许调整；配置产能不等于确定收入。",
+          "消费需求疲弱、客户削减采购或产能释放可能压低价格；来源数据口径疑点降低证据权重。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "TrendForce：NAND产能分配及价格研究",
+            "url": "https://www.trendforce.cn/presscenter/news/20261202-13335.html",
+            "supports": "12月2日披露2027年约半数产能经长协配置、第四季度ASP预测及企业SSD需求判断。"
+          },
+          {
+            "id": "e2",
+            "name": "闪迪投资者FAQ",
+            "url": "https://investor.sandisk.com/ir-resources/investor-faqs",
+            "supports": "确认闪迪股票代码SNDK及NASDAQ交易市场。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.trendforce.cn",
+        "original_url": "https://www.trendforce.cn/presscenter/news/20261202-13335.html",
+        "canonical_url": "https://www.trendforce.cn/presscenter/news/20261202-13335.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
