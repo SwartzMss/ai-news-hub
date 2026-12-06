@@ -1,0 +1,816 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "482e45a7-70d3-435b-b307-fba3991beddf",
+  "report_date": "2026-12-06",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-12-06｜统计：2026-12-05 08:07:56—2026-12-06 08:07:56（北京时间；更新回溯72小时，项目发现参考近90天维护）",
+  "collected_at": "2026-12-06T00:19:34.465Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-06T00:19:34.481Z",
+  "reviewed_content_sha256": "e4c3b5a04d59fcec1e678fbeae80b54b1c427a10a73259f799028fbdac4a7985",
+  "items": [
+    {
+      "id": "12b922448e3c1232f254c274ed6bb5cd99acafe34f5c4ea49f715983bd018daf",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "AnythingMCP 官方宣布，0.55.21加强数据库连接器的只读SQL检查，覆盖WITH后写操作、批处理及文件和会话函数，并增加工具参数允许列表。12月3日发布，属于72小时回溯更新，可供数据库工具调用场景评估权限边界。[项目仓库](https://github.com/HelpCode-ai/anythingmcp)",
+      "analysis": "这项更新直接关系到Agent连接数据库时的授权边界，适合已有MCP数据工具使用者关注。语句检查应与数据库自身权限配合，不能推导为任意查询均可安全执行。",
+      "evidence_quote": "The read-only check for database connectors refuses more statements that write or reach outside the query",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "通过连接器向AI客户端提供工具，包含数据库查询与外部业务系统访问。",
+        "change": {
+          "summary": "正式发布0.55.21，加强只读SQL识别并加入envAllowlist参数限制。",
+          "version": "0.55.21",
+          "type": "release",
+          "publishedAt": "2026-12-03",
+          "evidenceRefs": [
+            "a1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "按MySQL、Postgres和SQL Server的语句词法处理转义、注释与标识符，遇到不确定情况拒绝执行。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          },
+          {
+            "description": "envAllowlist可将工具参数限制为连接器变量中配置的值。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "约束Agent可查询的数据范围和工具参数。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "AGPL-3.0",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "a2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "SQL检查不能替代数据库最小权限配置。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "a1",
+            "name": "AnythingMCP 0.55.21发行说明",
+            "url": "https://github.com/HelpCode-ai/anythingmcp/releases/tag/v0.55.21",
+            "supports": "发行日期、数据库只读检查和参数允许列表"
+          },
+          {
+            "id": "a2",
+            "name": "AnythingMCP授权文件",
+            "url": "https://raw.githubusercontent.com/HelpCode-ai/anythingmcp/main/LICENSE",
+            "supports": "AGPL第三版授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/HelpCode-ai/anythingmcp/releases/tag/v0.55.21",
+        "canonical_url": "https://github.com/HelpCode-ai/anythingmcp/releases/tag/v0.55.21",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "8103c635b889ec7937ab0e789be2ae498b893e88ecf4deef82d8b62f08b0bc07",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "GAIA 官方宣布，0.27.2支持通过Claude Code插件和MCP调用原生Agent，统一不同运行模式的记忆，并收紧工作目录与审批检查。12月5日正式发布，属于本轮24小时优先更新，可用于已有Agent工具链的接入与自动执行。[项目仓库](https://github.com/amd/gaia)",
+      "analysis": "值得关注的是执行器接入、记忆共享与权限检查一起推进，适合评估本地Agent如何嵌入已有工作流。目录检查修复仍不能直接等同于完整沙箱隔离。",
+      "evidence_quote": "GAIA v0.27.2 Release Notes",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "提供Agent框架与SDK，帮助开发者构建、运行和嵌入本地Agent。",
+        "change": {
+          "summary": "正式发布0.27.2，增加Claude Code插件、MCP bundle与共享记忆，修复目录和审批边界。",
+          "version": "0.27.2",
+          "type": "release",
+          "publishedAt": "2026-12-05",
+          "evidenceRefs": [
+            "g1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "Claude Code插件将gaiacpp作为子Agent运行，MCP客户端可通过bundle接入。",
+            "evidenceRefs": [
+              "g1"
+            ]
+          },
+          {
+            "description": "不同运行模式共享记忆，并支持删除学习得到的技能过程。",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在已有编码Agent流程中调用GAIA执行器。",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "项目代码；不延伸至外部模型权重",
+          "evidenceRefs": [
+            "g2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "发行说明列出工作目录与审批检查修复，适合已有用户评估升级。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "g1",
+            "name": "GAIA 0.27.2官方发行说明",
+            "url": "https://github.com/amd/gaia/releases/tag/v0.27.2",
+            "supports": "正式发行日期、插件、MCP、共享记忆及权限修复"
+          },
+          {
+            "id": "g2",
+            "name": "GAIA授权文件",
+            "url": "https://raw.githubusercontent.com/amd/gaia/main/LICENSE.md",
+            "supports": "MIT代码授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/amd/gaia/releases/tag/v0.27.2",
+        "canonical_url": "https://github.com/amd/gaia/releases/tag/v0.27.2",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "573faf2a9a18aa6949cc3162d68503cb20b8cae0d93498e15b27c7e55fa0b712",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "rustic 官方仓库称，它提供加密、去重备份，读写restic仓库格式，并支持本地及云存储。本次作为Rust备份工具discovery收录；11月17日的0.12.0提供维护证据，该版修复并行清理和备份时可能导致数据丢失的问题。[项目仓库](https://github.com/rustic-rs/rustic)",
+      "analysis": "兼容既有仓库格式使它适合已有restic用户评估替代客户端。备份工具的选择应重视恢复验证，已有并发清理任务的用户尤其需要检查版本与操作安排。",
+      "evidence_quote": "fast, encrypted, and deduplicated backups",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "通过加密与去重保存备份，提供快照、保留策略和恢复操作。",
+        "technical": [
+          {
+            "description": "读写restic仓库格式，代码拆分为主程序、核心库和后端库。",
+            "evidenceRefs": [
+              "b1"
+            ]
+          },
+          {
+            "description": "后续备份处理变化文件，同时创建完整备份快照。",
+            "evidenceRefs": [
+              "b1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为本地或云存储数据建立加密去重备份。",
+            "evidenceRefs": [
+              "b1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "项目代码的MIT授权选项；仓库另提供Apache-2.0选项",
+          "evidenceRefs": [
+            "b1",
+            "b3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "11月17日的0.12.0修复并发prune与backup相关的潜在数据丢失问题。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "b2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "b1",
+            "name": "rustic官方仓库",
+            "url": "https://github.com/rustic-rs/rustic",
+            "supports": "备份机制、存储后端及双重授权声明"
+          },
+          {
+            "id": "b2",
+            "name": "rustic 0.12.0发行说明",
+            "url": "https://github.com/rustic-rs/rustic/releases/tag/v0.12.0",
+            "supports": "维护日期和并发操作修复"
+          },
+          {
+            "id": "b3",
+            "name": "rustic MIT授权文件",
+            "url": "https://raw.githubusercontent.com/rustic-rs/rustic/main/LICENSE-MIT",
+            "supports": "MIT授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/rustic-rs/rustic",
+        "canonical_url": "https://github.com/rustic-rs/rustic",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "cbbbc0ee0e720d1390f1dfd4d677b0e6d096d077d36e090eff9dd61d0c828710",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "ripgrep 官方仓库称，它递归搜索目录中的正则匹配，默认遵守忽略规则并跳过隐藏和二进制文件，支持按文件类型筛选。本次作为成熟Rust工具discovery收录；11月22日的16.0.0提供近期维护证据，可用于目录检索和脚本化搜索。[项目仓库](https://github.com/BurntSushi/ripgrep)",
+      "analysis": "默认过滤规则适合日常代码与文本检索，文件类型筛选也方便嵌入脚本。处理完整目录盘点时需明确过滤设置，避免把默认跳过的内容误认为没有匹配。",
+      "evidence_quote": "ripgrep is a line-oriented search tool that recursively searches the current directory for a regex pattern.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "在目录树中执行正则文本搜索，并提供忽略规则和文件类型筛选。",
+        "technical": [
+          {
+            "description": "默认递归搜索，遵守忽略规则并跳过隐藏及二进制文件；过滤行为可关闭。",
+            "evidenceRefs": [
+              "r1"
+            ]
+          },
+          {
+            "description": "支持按文件类型限定或排除搜索目标。",
+            "evidenceRefs": [
+              "r1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "检索大型源码目录或文本资料集合。",
+            "evidenceRefs": [
+              "r1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT OR Unlicense",
+          "scope": "项目代码，二选一",
+          "evidenceRefs": [
+            "r3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "2026年11月22日发布16.0.0，提供近90天维护证据。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "r2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "r1",
+            "name": "ripgrep官方仓库",
+            "url": "https://github.com/BurntSushi/ripgrep",
+            "supports": "递归搜索、过滤和文件类型能力"
+          },
+          {
+            "id": "r2",
+            "name": "ripgrep 16.0.0发行说明",
+            "url": "https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0",
+            "supports": "近期维护日期"
+          },
+          {
+            "id": "r3",
+            "name": "ripgrep授权声明",
+            "url": "https://github.com/BurntSushi/ripgrep/blob/master/COPYING",
+            "supports": "MIT或Unlicense双重授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/BurntSushi/ripgrep",
+        "canonical_url": "https://github.com/BurntSushi/ripgrep",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "b9cdeba46112f10ce75a3172a2a29c76e046d8307c7fac1f038630b29228ae59",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "LosslessCut 官方仓库称，它以FFmpeg提供音视频裁切、合并、轨道提取和无重编码换封装，也支持场景、黑帧及静音检测。本次作为媒体创作工具discovery收录；10月28日的3.70.2提供近90天维护证据，可用于素材粗剪和归档。[项目仓库](https://github.com/mifi/lossless-cut)",
+      "analysis": "适合先从长素材中保留片段，再交给后续编辑流程，或完成轨道与封装整理。无重编码操作仍受输入编码和切点条件影响，不能推定所有裁切都能逐帧精确。",
+      "evidence_quote": "The swiss army knife of lossless video/audio editing",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "为音视频提供以直接数据复制为主的裁切、轨道整理与换封装界面。",
+        "technical": [
+          {
+            "description": "通过FFmpeg执行无重编码裁切、同编码文件合并和换封装。",
+            "evidenceRefs": [
+              "l1"
+            ]
+          },
+          {
+            "description": "支持场景、黑帧和静音检测，并可据此分段。",
+            "evidenceRefs": [
+              "l1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "对相机、无人机等长素材进行粗剪并提取所需轨道。",
+            "evidenceRefs": [
+              "l1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "GPL-2.0",
+          "scope": "项目代码；外部依赖另计",
+          "evidenceRefs": [
+            "l3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "10月28日的3.70.2修复Windows静音与黑场检测，并为Linux ARM64构建补入FFmpeg。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "l2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "l1",
+            "name": "LosslessCut官方仓库",
+            "url": "https://github.com/mifi/lossless-cut",
+            "supports": "媒体处理机制、功能及场景"
+          },
+          {
+            "id": "l2",
+            "name": "LosslessCut 3.70.2发行说明",
+            "url": "https://github.com/mifi/lossless-cut/releases/tag/v3.70.2",
+            "supports": "近期维护日期和修复内容"
+          },
+          {
+            "id": "l3",
+            "name": "LosslessCut授权文件",
+            "url": "https://raw.githubusercontent.com/mifi/lossless-cut/master/LICENSE",
+            "supports": "GPL第二版授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/mifi/lossless-cut",
+        "canonical_url": "https://github.com/mifi/lossless-cut",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "511a5089717fad8aad5196b9c7bb80fab44cb234d370beac9dbfc5ff552f6bdf",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "yt-dlp 官方仓库称，它提供命令行音视频下载、字幕选择和后处理选项，可作为媒体整理流程的输入环节。本次作为成熟媒体工具discovery收录；11月23日的发行提供维护证据，涉及字幕提取及直播结束后媒体处理修复。[项目仓库](https://github.com/yt-dlp/yt-dlp)",
+      "analysis": "适合把媒体获取与转写、字幕整理或剪辑流程衔接。站点接口变化会影响提取结果，流水线应保留失败处理；分发程序时还需区分仓库代码与打包产物授权。",
+      "evidence_quote": "yt-dlp is a feature-rich command-line audio/video downloader",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "以命令行接口获取音视频及相关字幕，并提供格式选择和后处理选项。",
+        "technical": [
+          {
+            "description": "通过站点提取器处理媒体来源，并提供字幕、格式选择与后处理选项。",
+            "evidenceRefs": [
+              "y1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为字幕整理和媒体处理流水线准备输入素材。",
+            "evidenceRefs": [
+              "y1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Unlicense",
+          "scope": "仓库代码及PyPI源码、wheel；部分发行包包含其他许可证代码",
+          "evidenceRefs": [
+            "y1",
+            "y3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "2026.11.23发行提供近期维护证据；官方说明站点变化仍可能使稳定版失效。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "y1",
+              "y2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "y1",
+            "name": "yt-dlp官方仓库",
+            "url": "https://github.com/yt-dlp/yt-dlp",
+            "supports": "媒体能力、更新限制和发行产物授权差异"
+          },
+          {
+            "id": "y2",
+            "name": "yt-dlp 2026.11.23发行说明",
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23",
+            "supports": "维护日期及字幕、媒体提取修复"
+          },
+          {
+            "id": "y3",
+            "name": "yt-dlp授权文件",
+            "url": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/LICENSE",
+            "supports": "Unlicense授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/yt-dlp/yt-dlp",
+        "canonical_url": "https://github.com/yt-dlp/yt-dlp",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "8560986eb81c10c32e8d76eaac5fbe1678f5e77b220d61904e54fa3f99bec9e6",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "Grype 官方仓库称，它扫描镜像、文件系统和SBOM中的已知漏洞，支持多种系统与语言包，并提供风险排序和OpenVEX结果过滤。本次作为漏洞工具discovery收录；11月18日的0.122.1提供维护证据，修正JVM版本比较及包匹配问题。[项目仓库](https://github.com/anchore/grype)",
+      "analysis": "适合将已有SBOM转成可处理的漏洞清单，尤其便于与Syft衔接。扫描结果仍需核对包身份、版本和应用上下文，风险评分不能直接代表实际可利用性。",
+      "evidence_quote": "A vulnerability scanner for container images and filesystems.",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "把软件包资产与已知漏洞关联，辅助漏洞排查和处理排序。",
+        "technical": [
+          {
+            "description": "可扫描镜像、目录或已有SBOM，覆盖系统包与语言包。",
+            "evidenceRefs": [
+              "v1"
+            ]
+          },
+          {
+            "description": "支持EPSS、KEV风险排序及OpenVEX结果过滤。",
+            "evidenceRefs": [
+              "v1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "扫描构建产物或Syft生成的SBOM，整理待处理漏洞。",
+            "evidenceRefs": [
+              "v1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "项目代码",
+          "evidenceRefs": [
+            "v3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "11月18日的0.122.1修复JVM版本比较，以及Airflow漏洞错误匹配到lightning包的问题。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "v2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "v1",
+            "name": "Grype官方仓库",
+            "url": "https://github.com/anchore/grype",
+            "supports": "扫描目标、风险排序及OpenVEX能力"
+          },
+          {
+            "id": "v2",
+            "name": "Grype 0.122.1发行说明",
+            "url": "https://github.com/anchore/grype/releases/tag/v0.122.1",
+            "supports": "维护日期及版本、包匹配修复"
+          },
+          {
+            "id": "v3",
+            "name": "Grype授权文件",
+            "url": "https://raw.githubusercontent.com/anchore/grype/main/LICENSE",
+            "supports": "Apache-2.0代码授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/anchore/grype",
+        "canonical_url": "https://github.com/anchore/grype",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "ffdc07203ba7d7b170bcc4c23ccb31b4a21a0df69855351c2dc41464034d61e3",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "Syft 官方仓库称，它通过CLI和Go库从镜像、文件系统及归档生成SBOM，支持CycloneDX、SPDX等输出，并可衔接Grype扫描。本次作为供应链工具discovery收录；11月16日的1.57.2提供维护证据，涉及包识别和许可证文件发现修复。[项目仓库](https://github.com/anchore/syft)",
+      "analysis": "适合先建立可交换的依赖清单，再接入漏洞和许可证治理流程。清单质量受包识别覆盖影响，SBOM输出本身也不能代替漏洞判断或完整授权审查。",
+      "evidence_quote": "A CLI tool and Go library for generating a Software Bill of Materials (SBOM) from container images and filesystems.",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "识别软件制品中的包，为供应链盘点生成结构化SBOM。",
+        "technical": [
+          {
+            "description": "支持多种包生态，并输出CycloneDX、SPDX和Syft JSON等格式。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          },
+          {
+            "description": "支持按in-toto规范创建签名SBOM证明。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在构建流程中生成依赖清单，交给下游漏洞扫描器。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "项目代码",
+          "evidenceRefs": [
+            "s3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "11月16日的1.57.2修正PEP 639许可证文件发现和部分包、版本识别。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "s2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "s1",
+            "name": "Syft官方仓库",
+            "url": "https://github.com/anchore/syft",
+            "supports": "SBOM生成、格式及签名能力"
+          },
+          {
+            "id": "s2",
+            "name": "Syft 1.57.2发行说明",
+            "url": "https://github.com/anchore/syft/releases/tag/v1.57.2",
+            "supports": "维护日期和识别修复"
+          },
+          {
+            "id": "s3",
+            "name": "Syft授权文件",
+            "url": "https://raw.githubusercontent.com/anchore/syft/main/LICENSE",
+            "supports": "Apache-2.0代码授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/anchore/syft",
+        "canonical_url": "https://github.com/anchore/syft",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "547c31bd8ecb32e715da95d9b506d5cd6848331fa2a7cbaa60f9ea30e4c78ada",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "iroh 官方仓库称，它通过公钥标识连接端点，结合QUIC、NAT打洞和中继回退为应用提供P2P连接。本次作为连接库discovery收录；12月2日的1.6.0提供近期维护证据。它聚焦连接层，区别于此前收录的iroh-blobs对象传输层。[项目仓库](https://github.com/n0-computer/iroh)",
+      "analysis": "适合需要跨网络连接设备、同时保留直连和中继路径的应用。公钥寻址可简化应用接口，但部署仍要评估地址发现、中继可用性和具体网络条件下的连接行为。",
+      "evidence_quote": "Iroh gives you an API for dialing by public key.",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "为应用提供按公钥连接端点的接口，处理直连与中继通信。",
+        "technical": [
+          {
+            "description": "尝试NAT打洞，失败时可回退到公共中继服务器。",
+            "evidenceRefs": [
+              "i1"
+            ]
+          },
+          {
+            "description": "基于QUIC提供认证加密、并发流和数据报传输。",
+            "evidenceRefs": [
+              "i1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "构建设备间通信或上层P2P应用协议。",
+            "evidenceRefs": [
+              "i1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "项目代码的MIT授权选项；另提供Apache-2.0选项",
+          "evidenceRefs": [
+            "i1",
+            "i3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "12月2日发布1.6.0；其时间早于本轮72小时下界，按discovery收录。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "i2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "i1",
+            "name": "iroh官方仓库",
+            "url": "https://github.com/n0-computer/iroh",
+            "supports": "公钥寻址、打洞、中继、QUIC及授权选项"
+          },
+          {
+            "id": "i2",
+            "name": "iroh 1.6.0发行说明",
+            "url": "https://github.com/n0-computer/iroh/releases/tag/v1.6.0",
+            "supports": "近期维护时间"
+          },
+          {
+            "id": "i3",
+            "name": "iroh MIT授权文件",
+            "url": "https://github.com/n0-computer/iroh/blob/main/LICENSE-MIT",
+            "supports": "MIT授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/n0-computer/iroh",
+        "canonical_url": "https://github.com/n0-computer/iroh",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "d1ce859113aa1bc0eda716bdd582916d820d2d558b260f12ef2620d54d9fbd0c",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "HyperDHT 官方仓库称，它为Hyperswarm提供DHT节点发现，通过打洞建立连接，并以端到端加密的Noise流通信。本次作为成熟P2P组件discovery收录；11月24日的6.37.0发行PR及npm部署记录提供维护证据，不作为今日功能更新。[项目仓库](https://github.com/holepunchto/hyperdht)",
+      "analysis": "适合希望按节点公钥建立加密双向流的P2P应用。发现、打洞与流通信接口有助于集中处理网络连接，但目标网络中的连接成功条件仍需按部署环境验证。",
+      "evidence_quote": "The DHT powering Hyperswarm",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "通过DHT协助发现节点，并建立端到端加密的P2P连接。",
+        "technical": [
+          {
+            "description": "结合打洞技术与Noise加密流，支持按公钥连接对端。",
+            "evidenceRefs": [
+              "h1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为P2P应用建立加密双向数据流。",
+            "evidenceRefs": [
+              "h1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "项目代码",
+          "evidenceRefs": [
+            "h3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "6.37.0发行PR于2026年11月24日合并，并显示npm发布部署记录。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "h2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "h1",
+            "name": "HyperDHT官方仓库",
+            "url": "https://github.com/holepunchto/hyperdht",
+            "supports": "DHT、打洞、公钥连接及Noise流能力"
+          },
+          {
+            "id": "h2",
+            "name": "HyperDHT 6.37.0发行PR",
+            "url": "https://github.com/holepunchto/hyperdht/pull/332",
+            "supports": "合并日期和npm发布部署记录"
+          },
+          {
+            "id": "h3",
+            "name": "HyperDHT授权文件",
+            "url": "https://raw.githubusercontent.com/holepunchto/hyperdht/main/LICENSE",
+            "supports": "MIT代码授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/holepunchto/hyperdht",
+        "canonical_url": "https://github.com/holepunchto/hyperdht",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
