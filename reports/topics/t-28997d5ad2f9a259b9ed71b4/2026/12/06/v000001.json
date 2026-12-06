@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "0911ac42-6279-4a0b-b7a6-6790b258689e",
+  "report_date": "2026-12-06",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月6日",
+  "collected_at": "2026-12-06T00:15:46.173Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-06T00:15:46.192Z",
+  "reviewed_content_sha256": "39f9bced53cba37d2bca5b50bc277437f10ef35a7b06ab4a20d8c7b36a2c55fe",
+  "items": [
+    {
+      "id": "9970a4bb900d56f907a915cf025df641b86a99e26dd298e3a200877909284ad6",
+      "category": "social_event",
+      "importance": 5,
+      "fact_summary": "据宁德市事故应急处置指挥部12月5日通报，沈海高速吉坑隧道车辆起火事故截至当日14时造成26人死亡、10人受伤，伤者生命体征平稳。客车及货车驾驶员等5人已被公安机关控制，福建省政府成立事故调查组，国务院安委会决定对事故查处挂牌督办。",
+      "analysis": null,
+      "evidence_quote": "关于沈海高速公路吉坑隧道火情处置情况的通报",
+      "details": {
+        "kind": "news",
+        "background": "12月5日0时许，一辆重型半挂牵引车在吉坑隧道内起火并产生大量浓烟，导致包括一辆客车在内的58辆车被困。",
+        "keyFacts": [
+          {
+            "name": "死亡人数",
+            "value": "26",
+            "unit": "人",
+            "period": "截至2026年12月5日14时",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "受伤人数",
+            "value": "10",
+            "unit": "人",
+            "period": "截至2026年12月5日14时",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "被公安机关控制人员",
+            "value": "客车及货车驾驶员等5人",
+            "period": "2026年12月5日通报",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-05 00时许（北京时间）",
+            "precision": "approximate",
+            "event": "吉坑隧道内发生车辆起火事故。",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          },
+          {
+            "time": "2026-12-05",
+            "precision": "date",
+            "event": "指挥部通报伤亡、人员控制及调查安排。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "事故应急处置指挥部",
+            "statement": "事故原因调查取证和责任认定工作正在展开；福建省政府成立事故调查组，国务院安委会决定挂牌督办。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "起火原因及各方责任尚待事故调查认定。"
+        ],
+        "watchpoints": [
+          "伤员救治进展及事故调查结果。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "宁德市事故应急处置指挥部：火情处置情况通报",
+            "url": "https://h5.ndhcw.cn/davmu/share/holly/doc/2026/12/OpMQyUEhd/index.html",
+            "supports": "事故经过、截至14时的伤亡情况、5人被控制及挂牌督办安排。"
+          },
+          {
+            "id": "e2",
+            "name": "新华社：沈海高速福鼎段隧道着火事故致26人死亡",
+            "url": "https://www.xinhuanet.com/20261205/aed67b22e7824ad484cea6699090f041/c.html",
+            "supports": "记者从当地部门获悉的死亡人数及事故基本情况。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "h5.ndhcw.cn",
+        "original_url": "https://h5.ndhcw.cn/davmu/share/holly/doc/2026/12/OpMQyUEhd/index.html",
+        "canonical_url": "https://h5.ndhcw.cn/davmu/share/holly/doc/2026/12/OpMQyUEhd/index.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "8ac13f9f55c847f06d00933a156aa3097cbc24c68084b4d9235d31f11adb21f4",
+      "category": "social_event",
+      "importance": 4,
+      "fact_summary": "据新华财经12月5日报道，上海市徐家汇气象站当日最高气温达25.2℃，刷新该站有气象记录以来12月单日最高气温纪录。上海市气象服务中心6日早间预报，当天最高气温预计达27℃，午后至夜间局部可能出现短时阵雨或雷雨，7日起冷空气将带来明显降温。",
+      "analysis": null,
+      "evidence_quote": "上海12月单日最高气温破纪录",
+      "details": {
+        "kind": "news",
+        "background": "徐家汇站此前的12月最高气温纪录为24.1℃，出现在1921年12月16日。",
+        "keyFacts": [
+          {
+            "name": "徐家汇站最高气温",
+            "value": "25.2",
+            "unit": "℃",
+            "period": "2026年12月5日",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "上海最高气温预报",
+            "value": "27",
+            "unit": "℃",
+            "period": "2026年12月6日",
+            "nature": "estimate",
+            "evidenceRefs": [
+              "e2"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "上海市气象服务中心",
+            "statement": "预计12月6日午后至夜间局部有短时阵雨或雷雨，雷雨时阵风可达7至9级；7日起气温明显下降。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e2"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "12月6日27℃为预报值，尚非当日最终实测最高气温。"
+        ],
+        "watchpoints": [
+          "局地雷雨、阵风及随后冷空气影响。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "新华财经：上海12月单日最高气温破纪录",
+            "url": "https://www.cnfin.com/hg-lb/detail/20261205/4505051_1.html",
+            "supports": "徐家汇站25.2℃实测值及此前纪录。"
+          },
+          {
+            "id": "e2",
+            "name": "上海市气象服务中心：12月6日早间天气预报",
+            "url": "https://sh.weather.com.cn/gdtp/12/4885544.shtml",
+            "supports": "12月6日高温、局地雷雨阵风及7日起降温预报。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.cnfin.com",
+        "original_url": "https://www.cnfin.com/hg-lb/detail/20261205/4505051_1.html",
+        "canonical_url": "https://www.cnfin.com/hg-lb/detail/20261205/4505051_1.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "45078d7f6d737dcec14571bf6ef1bc4f0c46a8861d6de5956f825774912a20fb",
+      "category": "social_event",
+      "importance": 3,
+      "fact_summary": "据澎湃号·媒体12月5日报道，VOGUE编辑“辣堡”在公开学生求职邮件并配文“扶贫中”后再次致歉，称已于当日下午办好离职手续。报道同时收录公司声明，称员工张某某存在严重违规行为，公司已对其作出停职处理，并将依制度处分。",
+      "analysis": null,
+      "evidence_quote": "VOGUE涉事编辑再发声：已办好离职手续，再次向当事人道歉",
+      "details": {
+        "kind": "news",
+        "background": "事件涉及一名大三学生咨询实习机会的邮件被编辑公开，并附上“扶贫中”的文字。VOGUE编辑总监刘冲此前已致歉，承认团队管理存在疏漏。",
+        "timeline": [
+          {
+            "time": "2026-12-05下午（北京时间）",
+            "precision": "approximate",
+            "event": "公司宣布对涉事员工停职；涉事编辑随后表示已办好离职手续。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "涉事编辑“辣堡”",
+            "statement": "再次向当事人致歉，称个人言行由个人负责，不代表公司立场，并表示已办好离职手续。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "actor": "VOGUE方面",
+            "statement": "员工张某某存在一系列严重违规行为，违反公司员工行为准则，已被停职，并将依据公司制度处分。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "澎湃号·媒体：VOGUE涉事编辑称已办好离职手续",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34635355",
+            "supports": "涉事编辑再次致歉及离职表述、公司停职声明和事件背景。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.thepaper.cn",
+        "original_url": "https://www.thepaper.cn/newsDetail_forward_34635355",
+        "canonical_url": "https://www.thepaper.cn/newsDetail_forward_34635355",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "7b402dc83a2db6297f2b52e6eb62b48ab92dbca019d06f2d204efae798e16848",
+      "category": "sports",
+      "importance": 3,
+      "fact_summary": "据华声在线12月5日晚报道，2026湖南省足球联赛总决赛在长沙贺龙体育场举行，湘潭队与长沙队常规时间战平后直接进入点球大战，湘潭队以4比1获胜，夺得本届湘超冠军。",
+      "analysis": null,
+      "evidence_quote": "湘潭队夺得2026湘超联赛冠军 谢卫江观赛并颁奖",
+      "details": {
+        "kind": "news",
+        "background": "本届湘超联赛7月25日开幕，长沙队和湘潭队经过常规赛、淘汰赛会师决赛。",
+        "keyFacts": [
+          {
+            "name": "点球大战比分",
+            "value": "湘潭4比1长沙",
+            "period": "2026年12月5日总决赛",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "冠军",
+            "value": "湘潭队",
+            "period": "2026湖南省足球联赛",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "华声在线：湘潭队夺得2026湘超联赛冠军",
+            "url": "https://hunan.voc.com.cn/mobile/news/202612/34439508.html",
+            "supports": "决赛日期、场地、点球大战结果及冠军归属。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "hunan.voc.com.cn",
+        "original_url": "https://hunan.voc.com.cn/mobile/news/202612/34439508.html",
+        "canonical_url": "https://hunan.voc.com.cn/mobile/news/202612/34439508.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c6737c69ea7d6e58ca4d45875baead4bf1149e785e0340740f83e15d439d03ac",
+      "category": "gaming",
+      "importance": 3,
+      "fact_summary": "据IT之家12月5日报道，方块游戏在合肥“寻仙之夜”活动上宣布，《仙剑奇侠传四：重制》PC国区中文版定于2027年5月28日发售，标准数字版和精装收藏版均为198元，豪华收藏版560元；《仙剑奇侠传三：重制》同时宣布立项。",
+      "analysis": null,
+      "evidence_quote": "十九年之约如期而至：198 元《仙剑奇侠传四：重制》定档 2027 年 5 月 28 日发售，虚幻引擎 5 完全重制",
+      "details": {
+        "kind": "news",
+        "background": "《仙剑奇侠传四：重制》由UP software研发、方块游戏发行，采用虚幻引擎5重制原作。",
+        "keyFacts": [
+          {
+            "name": "计划发售日期",
+            "value": "2027-05-28",
+            "period": "2026年12月5日宣布",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "标准数字版及精装收藏版定价",
+            "value": "198",
+            "unit": "元",
+            "period": "2026年12月5日公布",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "豪华收藏版定价",
+            "value": "560",
+            "unit": "元",
+            "period": "2026年12月5日公布",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "IT之家：《仙剑奇侠传四：重制》公布发售日期和定价",
+            "url": "https://m.ithome.com/html/1037502.htm",
+            "supports": "方块游戏公布的发售日期、版本价格及《仙剑三：重制》立项消息。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m.ithome.com",
+        "original_url": "https://m.ithome.com/html/1037502.htm",
+        "canonical_url": "https://m.ithome.com/html/1037502.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
