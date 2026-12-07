@@ -1,0 +1,806 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "8873a5ef-2fa5-42ff-b685-a1446e9a08bb",
+  "report_date": "2026-12-07",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-12-07｜统计：2026-12-06 08:07:59—2026-12-07 08:07:59（北京时间）；更新回溯至12-04 08:07:59，另含项目发现",
+  "collected_at": "2026-12-07T00:20:12.288Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-07T00:20:12.312Z",
+  "reviewed_content_sha256": "5cd183ed501ea1a79128ec6081a4f1bd6eb971e4e6236f8a48747bed5e72ca8d",
+  "items": [
+    {
+      "id": "9313a3b8475a4bad3d5970865e4b6277ada531c568e8afea78ced66702d80408",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "Agent OS Protocol 官方宣布，1.6.0加入工作区文件搜索与RAG索引、MCP服务器管理、任务DAG视图和统一审批收件箱。12月6日发布，属于24小时窗口内更新，可用于集中观察Agent任务及处理执行审批。[项目仓库](https://github.com/ronnikc/agent-os-protocol)",
+      "analysis": "值得关注的是文件、任务和审批被放入同一工作区，适合需要人工监督的多Agent开发流程。功能覆盖较广，采用前仍应验证权限边界及各模块的稳定程度。",
+      "evidence_quote": "Agent OS Protocol v1.6.0",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "为Agent软件开发提供任务编排与工作区操作界面，集中呈现文件、任务关系和审批。",
+        "change": {
+          "summary": "正式发布1.6.0，加入工作区文件管理与RAG索引、MCP管理、DAG视图和统一审批收件箱。",
+          "version": "1.6.0",
+          "type": "release",
+          "publishedAt": "2026-12-06",
+          "evidenceRefs": [
+            "a1",
+            "a2"
+          ]
+        },
+        "technical": [
+          {
+            "description": "文件浏览器结合搜索、CRUD、租约与RAG索引。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          },
+          {
+            "description": "统一审批收件箱与多来源任务DAG视图进入本次发行。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在统一界面监督Agent任务、查找工作区资料并处理审批。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库许可证覆盖的代码",
+          "evidenceRefs": [
+            "a3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "适合评估需要人工监督的Agent工作区；发布说明不能替代权限隔离验证。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "a1",
+            "name": "1.6.0官方发布说明",
+            "url": "https://github.com/ronnikc/agent-os-protocol/releases/tag/v1.6.0",
+            "supports": "正式发行及具体功能"
+          },
+          {
+            "id": "a2",
+            "name": "官方发行附件",
+            "url": "https://github.com/ronnikc/agent-os-protocol/releases/expanded_assets/v1.6.0",
+            "supports": "2026年12月6日发行制品时间"
+          },
+          {
+            "id": "a3",
+            "name": "LICENSE",
+            "url": "https://raw.githubusercontent.com/ronnikc/agent-os-protocol/main/LICENSE",
+            "supports": "Apache-2.0授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/ronnikc/agent-os-protocol/releases/tag/v1.6.0",
+        "canonical_url": "https://github.com/ronnikc/agent-os-protocol/releases/tag/v1.6.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c53347638b89317758954ebec2bc552d82b19f700069061b461a65fd1155d25e",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "Omnigent 官方仓库称，它为Claude Code、Codex、Cursor、Pi及自定义Agent提供共同编排层，支持策略、沙箱和跨设备会话协作。本次作为discovery收录；12月6日提交记录提供维护证据，首次公开日期尚未确认。[项目仓库](https://github.com/omnigent-ai/omnigent)",
+      "analysis": "适合已有多种Coding Agent、希望集中监督任务的团队评估。统一入口可能减少工具切换，但各harness能力与平台沙箱存在差异，不能据此假定执行行为完全一致。",
+      "evidence_quote": "orchestrate Claude Code, Codex, Cursor, Pi, and custom agents",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "通过共同编排层管理多种Coding Agent，并让会话在终端、浏览器等入口间同步。",
+        "technical": [
+          {
+            "description": "支持在同一会话监督和组合不同Agent。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          },
+          {
+            "description": "部分原生终端harness在Linux使用bubblewrap，macOS使用seatbelt。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "让不同Agent分工执行任务或相互审查，并集中观察会话。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库许可证覆盖的代码",
+          "evidenceRefs": [
+            "o3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方提交记录列出2026年12月6日开发活动；本次按项目发现收录。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "o2"
+            ]
+          },
+          {
+            "description": "集成前应逐项验证目标harness与操作系统的执行能力。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "o1",
+            "name": "官方仓库与README",
+            "url": "https://github.com/omnigent-ai/omnigent",
+            "supports": "共同编排、多Agent协作及平台沙箱机制"
+          },
+          {
+            "id": "o2",
+            "name": "官方提交记录",
+            "url": "https://github.com/omnigent-ai/omnigent/commits",
+            "supports": "近期维护活动"
+          },
+          {
+            "id": "o3",
+            "name": "LICENSE",
+            "url": "https://raw.githubusercontent.com/omnigent-ai/omnigent/main/LICENSE",
+            "supports": "Apache-2.0授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/omnigent-ai/omnigent",
+        "canonical_url": "https://github.com/omnigent-ai/omnigent",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "16cbb322135a187ff7f5510aef2cd970d5601cc637049b3c1b85b8609dab3da7",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "dua-cli 官方宣布，3.1.1修复大量清理候选引发的重复界面重建与平方级统计开销，并只构建可见列表行。这个Rust磁盘占用与清理工具于12月4日发布更新，属于72小时回溯，适合大目录交互式空间排查。[项目仓库](https://github.com/Byron/dua-cli)",
+      "analysis": "改动针对扫描和批量标记时的界面响应，直接影响大目录清理体验，已有用户值得评估升级。维护者提供的耗时数字来自特定数据集和环境，不能外推为普遍加速比例。",
+      "evidence_quote": "Total work grew quadratically with the number of candidates, so scans slowed down over time and starved input.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "在终端查看磁盘空间占用并清理不需要的数据。",
+        "change": {
+          "summary": "正式发布3.1.1，优化候选发布、批量标记统计和可见列表行构建。",
+          "version": "3.1.1",
+          "type": "release",
+          "publishedAt": "2026-12-04",
+          "evidenceRefs": [
+            "d1",
+            "d2"
+          ]
+        },
+        "technical": [
+          {
+            "description": "节流候选发布，仅在候选变化时重建相关行。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          },
+          {
+            "description": "批量标记后统一重算统计，列表只构建可见窗口。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "交互式扫描并批量整理包含大量清理候选的目录树。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "v3.1.1许可证覆盖的代码",
+          "evidenceRefs": [
+            "d3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "发布说明包含维护者场景测试数字，本日报未进行独立性能测试。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "d1",
+            "name": "3.1.1官方Release",
+            "url": "https://github.com/Byron/dua-cli/releases/tag/v3.1.1",
+            "supports": "具体优化与维护者测试条件"
+          },
+          {
+            "id": "d2",
+            "name": "版本内Changelog",
+            "url": "https://raw.githubusercontent.com/Byron/dua-cli/v3.1.1/CHANGELOG.md",
+            "supports": "2026年12月4日版本日期"
+          },
+          {
+            "id": "d3",
+            "name": "版本内LICENSE",
+            "url": "https://raw.githubusercontent.com/Byron/dua-cli/v3.1.1/LICENSE",
+            "supports": "MIT授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/Byron/dua-cli/releases/tag/v3.1.1",
+        "canonical_url": "https://github.com/Byron/dua-cli/releases/tag/v3.1.1",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "b240a40936e7152fb40f274ff514adb3903a6990c5735d7ec4ba06256e6c3bc4",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "whisper.cpp 官方仓库称，它以C/C++实现Whisper语音识别，支持CPU推理、整数数量化和多种硬件后端，可用于本地转写与原生应用集成。本次作为成熟项目discovery收录；12月1日官方提交记录提供近90天维护证据。[项目仓库](https://github.com/ggml-org/whisper.cpp)",
+      "analysis": "适合希望把转写留在本地、减少服务依赖的媒体处理流程。实际速度和识别质量取决于模型、硬件及音频条件，代码许可证也不能替代对所用权重和素材授权的确认。",
+      "evidence_quote": "Port of OpenAI's Whisper model in C/C++",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "将Whisper语音识别集成到本地程序和媒体处理流程。",
+        "technical": [
+          {
+            "description": "提供C/C++实现，支持CPU推理与整数数量化。",
+            "evidenceRefs": [
+              "w1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "本地音频转写及原生应用中的语音识别集成。",
+            "evidenceRefs": [
+              "w1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码；不扩展解释为所有外部权重、数据集或音频素材的授权",
+          "evidenceRefs": [
+            "w3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方提交记录显示2026年12月1日仍有维护，本次按成熟项目发现收录。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "w2"
+            ]
+          },
+          {
+            "description": "适合本地处理需求，目标设备效果仍需使用实际音频评估。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "w1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "w1",
+            "name": "官方仓库与README",
+            "url": "https://github.com/ggml-org/whisper.cpp",
+            "supports": "语音识别实现、CPU与量化支持"
+          },
+          {
+            "id": "w2",
+            "name": "官方提交记录",
+            "url": "https://github.com/ggml-org/whisper.cpp/commits",
+            "supports": "近90天维护活动"
+          },
+          {
+            "id": "w3",
+            "name": "LICENSE",
+            "url": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/LICENSE",
+            "supports": "代码MIT授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/ggml-org/whisper.cpp",
+        "canonical_url": "https://github.com/ggml-org/whisper.cpp",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "0f9c6ea44c31fa803b64199fbb9ca99ec2598f9a9ca1a0acbbf25cbd8aac5369",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "Reelsaw 官方宣布，0.59.0支持从片段自身精彩时刻选取1—6秒作为开场，再接回正文，并提供关闭、建议和自动应用模式。12月4日发布，属于72小时回溯；编辑器和MCP均可调整这类开场，适合长视频转短视频流程。[项目仓库](https://github.com/osbytes/reelsaw)",
+      "analysis": "自动挑选开场与人工编辑入口结合，适合访谈、播客等长内容的短视频制作。精彩片段是否需要铺垫仍涉及语义判断，建议模式更便于保留编辑审核。",
+      "evidence_quote": "Clips can open on a cold open",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "辅助视频选段和短视频编辑，将精彩时刻作为可调整的片头。",
+        "change": {
+          "summary": "正式发布0.59.0，增加精彩时刻开场、编辑器调整与MCP接口。",
+          "version": "0.59.0",
+          "type": "release",
+          "publishedAt": "2026-12-04",
+          "evidenceRefs": [
+            "r1",
+            "r2"
+          ]
+        },
+        "technical": [
+          {
+            "description": "开场取自片段自身1—6秒内容，随后通过转场接回正文。",
+            "evidenceRefs": [
+              "r1"
+            ]
+          },
+          {
+            "description": "coldOpen设置支持off、suggest、auto；MCP可操作teaser及转场参数。",
+            "evidenceRefs": [
+              "r1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为访谈或播客短片建议开场，并在编辑器预览调整。",
+            "evidenceRefs": [
+              "r1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "AGPL-3.0",
+          "scope": "仓库许可证覆盖的软件；不据此推定输入素材或外部模型授权",
+          "evidenceRefs": [
+            "r3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "自动开场仍需检查上下文与铺垫，适合保留人工复核的制作流程。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "r1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "r1",
+            "name": "0.59.0官方Release",
+            "url": "https://github.com/osbytes/reelsaw/releases/tag/v0.59.0",
+            "supports": "开场选择、编辑器与MCP能力"
+          },
+          {
+            "id": "r2",
+            "name": "官方Changelog",
+            "url": "https://reelsaw.com/releases",
+            "supports": "2026年12月4日发布日期"
+          },
+          {
+            "id": "r3",
+            "name": "LICENSE",
+            "url": "https://raw.githubusercontent.com/osbytes/reelsaw/main/LICENSE",
+            "supports": "AGPL第三版授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/osbytes/reelsaw/releases/tag/v0.59.0",
+        "canonical_url": "https://github.com/osbytes/reelsaw/releases/tag/v0.59.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "b31448baed313e2d49e317f67e224c53414d8818b7793c14db9cf37491219fba",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "py-spy 官方仓库称，它通过进程外采样观察Python耗时，无需修改代码或重启目标程序，并提供火焰图、实时热点和线程栈输出。本次作为性能工具discovery收录；11月19日的0.4.4提供维护证据，该版增加自由线程Python支持。[项目仓库](https://github.com/benfred/py-spy)",
+      "analysis": "适合定位已有Python服务的热点或卡住位置，尤其适用于不便修改代码的场景。采样需要读取目标进程内存，能否附加受系统权限约束，原生扩展分析也存在平台条件。",
+      "evidence_quote": "py-spy: Sampling profiler for Python programs",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "从外部采样Python程序，帮助定位耗时函数和线程停顿。",
+        "technical": [
+          {
+            "description": "通过操作系统接口读取目标进程内存以取得Python栈。",
+            "evidenceRefs": [
+              "p1"
+            ]
+          },
+          {
+            "description": "record、top、dump分别提供记录、实时热点和线程栈。",
+            "evidenceRefs": [
+              "p1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "对已有Python进程生成火焰图或检查卡住线程。",
+            "evidenceRefs": [
+              "p1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "p3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "2026年11月19日发布0.4.4并增加自由线程Python支持，作为维护证据。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "p2"
+            ]
+          },
+          {
+            "description": "附加现有进程前需确认系统权限与目标解释器支持。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "p1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "p1",
+            "name": "官方仓库与README",
+            "url": "https://github.com/benfred/py-spy",
+            "supports": "采样机制、输出方式和权限限制"
+          },
+          {
+            "id": "p2",
+            "name": "官方Releases",
+            "url": "https://github.com/benfred/py-spy/releases",
+            "supports": "0.4.4日期及自由线程Python支持"
+          },
+          {
+            "id": "p3",
+            "name": "LICENSE",
+            "url": "https://raw.githubusercontent.com/benfred/py-spy/master/LICENSE",
+            "supports": "MIT授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/benfred/py-spy",
+        "canonical_url": "https://github.com/benfred/py-spy",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "ce34d82b2247332b5d16df08d7f9477bbc528636269eaeb5702c96ba15ec92d9",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "OpenVAS Scanner 官方宣布，23.53.1修复IP包处理中的缓冲区越界读取和溢出。12月4日发布，属于72小时回溯；这个执行漏洞测试的扫描引擎，本次更新涉及自身输入处理，已有部署可据此评估升级。[项目仓库](https://github.com/greenbone/openvas-scanner)",
+      "analysis": "扫描工具自身也需要正确处理网络输入，因此这项修复值得运维人员关注。当前短说明不足以判断可利用性、影响范围或严重等级，不宜据此推导远程代码执行等结论。",
+      "evidence_quote": "buffer over-read and overflow in ip packet handling",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "Greenbone Community Edition的扫描引擎，执行持续更新的漏洞测试。",
+        "change": {
+          "summary": "正式发布23.53.1，修复IP包处理中的缓冲区越界读取和溢出。",
+          "version": "23.53.1",
+          "type": "release",
+          "publishedAt": "2026-12-04",
+          "evidenceRefs": [
+            "s1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "扫描引擎执行漏洞测试Feed；本次修复位于IP包处理环节。",
+            "evidenceRefs": [
+              "s1",
+              "s2"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "已有Greenbone扫描部署评估版本升级。",
+            "evidenceRefs": [
+              "s1",
+              "s2"
+            ]
+          }
+        ],
+        "license": {
+          "code": "GPL-2.0-only / GPL-2.0-or-later",
+          "scope": "C实现总体为GPL-2.0-only，部分文件允许后续版本；Rust实现为GPL-2.0-or-later并含OpenSSL例外，部分文件另有MIT授权。",
+          "evidenceRefs": [
+            "s2",
+            "s3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "发布说明未给出足够信息支持漏洞严重等级或可利用性判断。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "s1",
+            "name": "23.53.1官方Release",
+            "url": "https://github.com/greenbone/openvas-scanner/releases/tag/v23.53.1",
+            "supports": "修复内容与完整发布日期"
+          },
+          {
+            "id": "s2",
+            "name": "官方README",
+            "url": "https://raw.githubusercontent.com/greenbone/openvas-scanner/main/README.md",
+            "supports": "扫描引擎能力及分实现授权说明"
+          },
+          {
+            "id": "s3",
+            "name": "COPYING",
+            "url": "https://raw.githubusercontent.com/greenbone/openvas-scanner/main/COPYING",
+            "supports": "GPL第二版授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/greenbone/openvas-scanner/releases/tag/v23.53.1",
+        "canonical_url": "https://github.com/greenbone/openvas-scanner/releases/tag/v23.53.1",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "5b021e43f28293b502a9493ceca796528afb4ea052bcb932d4d97bca4305cb26",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Sendme 官方仓库称，它基于iroh和iroh-blobs传送文件与目录，结合NAT打洞、中继回退及BLAKE3校验流，支持中断后继续下载。本次作为P2P文件工具discovery收录；12月3日的0.37.2发行制品提供维护证据。[项目仓库](https://github.com/n0-computer/sendme)",
+      "analysis": "适合临时跨网络文件交付，也适合作为iroh应用集成示例。实际连接可能经过中继，采用前应结合网络环境和ticket交付方式评估访问边界，不能假定始终直连。",
+      "evidence_quote": "A tool to send files and directories, based on iroh",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "通过ticket在设备间传送文件和目录，同时作为iroh协议栈的示例应用。",
+        "technical": [
+          {
+            "description": "打洞失败时回退到中继；iroh-blobs提供BLAKE3校验流和续传。",
+            "evidenceRefs": [
+              "n1"
+            ]
+          },
+          {
+            "description": "使用节点标识与TLS连接，IP变化后ticket仍可保持有效。",
+            "evidenceRefs": [
+              "n1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "临时跨网络复制文件或目录。",
+            "evidenceRefs": [
+              "n1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0 OR MIT",
+          "scope": "仓库代码，可任选其一",
+          "evidenceRefs": [
+            "n1",
+            "n3",
+            "n4"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "0.37.2制品时间为2026年12月3日，本次仅作为维护证据。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "n2"
+            ]
+          },
+          {
+            "description": "适合快速交付，但不应假定所有网络环境都能直连。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "n1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "n1",
+            "name": "官方仓库与README",
+            "url": "https://github.com/n0-computer/sendme",
+            "supports": "传输、校验、续传、连接机制及双许可证选择"
+          },
+          {
+            "id": "n2",
+            "name": "0.37.2官方发行制品",
+            "url": "https://github.com/n0-computer/sendme/releases/expanded_assets/v0.37.2",
+            "supports": "近期维护日期"
+          },
+          {
+            "id": "n3",
+            "name": "LICENSE-APACHE",
+            "url": "https://raw.githubusercontent.com/n0-computer/sendme/main/LICENSE-APACHE",
+            "supports": "Apache-2.0授权文本"
+          },
+          {
+            "id": "n4",
+            "name": "LICENSE-MIT",
+            "url": "https://raw.githubusercontent.com/n0-computer/sendme/main/LICENSE-MIT",
+            "supports": "MIT授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/n0-computer/sendme",
+        "canonical_url": "https://github.com/n0-computer/sendme",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "e7f824a4ad041c351b88922662cb82f0d617a9c8fb071214d4d54e8034c66bfa",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Hypercore 官方仓库称，它提供分布式追加日志，通过按需复制和签名Merkle树分发并验证数据流。本次作为成熟项目discovery收录；12月4日的11.41.1发行制品提供维护证据，未将缺少具体说明的版本发布作为功能更新报道。[项目仓库](https://github.com/holepunchto/hypercore)",
+      "analysis": "适合需要可验证数据流和按需复制的P2P应用。它提供的是基础数据结构，上层协作仍需额外组件；README中的最新版本文字已落后于发行记录，集成时应核对版本接口。",
+      "evidence_quote": "Hypercore is a secure, distributed append-only log.",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "为分布式应用提供可复制、可验证的追加日志。",
+        "technical": [
+          {
+            "description": "稀疏复制只下载需要的数据，签名Merkle树用于验证日志完整性。",
+            "evidenceRefs": [
+              "h1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "构建P2P数据集分发或实时数据流应用。",
+            "evidenceRefs": [
+              "h1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "h3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "11.41.1制品时间为2026年12月4日，提供维护证据。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "h2"
+            ]
+          },
+          {
+            "description": "README仍称最新版本为10，集成时应核对发行版本的接口。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "h1",
+              "h2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "h1",
+            "name": "官方仓库与README",
+            "url": "https://github.com/holepunchto/hypercore",
+            "supports": "日志、按需复制和完整性验证机制"
+          },
+          {
+            "id": "h2",
+            "name": "11.41.1官方发行制品",
+            "url": "https://github.com/holepunchto/hypercore/releases/expanded_assets/v11.41.1",
+            "supports": "近期维护日期"
+          },
+          {
+            "id": "h3",
+            "name": "LICENSE",
+            "url": "https://raw.githubusercontent.com/holepunchto/hypercore/main/LICENSE",
+            "supports": "MIT授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/holepunchto/hypercore",
+        "canonical_url": "https://github.com/holepunchto/hypercore",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
