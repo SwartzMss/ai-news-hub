@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-88b97a2bbe7ff58573a6a061",
+    "name": "每日科技投资简报"
+  },
+  "report_id": "96845a55-31a8-4f44-a7b8-3aa758b58eaa",
+  "report_date": "2026-12-07",
+  "channel": "opensource",
+  "version": 3,
+  "title": "每日科技投资简报｜2026-12-07｜北京时间08:10截止，精选3条",
+  "collected_at": "2026-12-07T00:21:51.286Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-07T00:21:51.302Z",
+  "reviewed_content_sha256": "b5271281dbfc47645014ae650661235f295cdfabeed701f2bc7679c1a421d9b6",
+  "items": [
+    {
+      "id": "80e71874ef1cb33c3a45be48c081bb9e2711ff0e5d3b040bfd599340bbf17dcd",
+      "category": "optical_communications",
+      "importance": 4,
+      "fact_summary": "Marvell于12月1日提交收购Lumentum的初步S-4文件，并宣布合并后FY2031非GAAP每股收益目标超过35美元，独立经营目标为超过30美元；公司对2027自然年末前完成交易表示更乐观。新增为注册文件提交及交易财务展望，不重复收录已报道的季度业绩。交易仍需股东及监管批准。来源未列发布时刻，纳入7天补充窗口。",
+      "analysis": "推断：交易将使光器件制造能力与互连芯片业务进一步整合，但投资价值取决于协同收益能否覆盖换股摊薄和整合成本，远期目标不足以直接支持估值上调。",
+      "evidence_quote": "By our fiscal year 2031, we are targeting combined company non-GAAP EPS of over $35,",
+      "details": {
+        "kind": "investment",
+        "background": "收购协议于11月1日签署，属于背景。本次原始披露日期为12月1日；S-4为初步文件，提交不代表生效或完成交割。",
+        "metrics": [
+          {
+            "name": "合并公司非GAAP每股收益目标",
+            "value": ">35",
+            "unit": "美元/股",
+            "period": "FY2031",
+            "comparison": "独立经营目标为超过30美元/股；不是一致预期",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Marvell（MRVL，NASDAQ）：互连芯片供应商、收购方",
+            "direction": "拟整合光通信产品能力",
+            "reason": "已签署并披露收购协议，完成仍有条件。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          },
+          {
+            "segment": "Lumentum（LITE，NASDAQ）：激光器、光模块及光交换产品供应商",
+            "direction": "拟被收购",
+            "reason": "S-4确认交易标的身份；未确认本次新增客户订单。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "若交易完成且交叉销售与产品整合兑现，可能扩大组合收入并改善利润率；每股收益还取决于换股后的股数、研发及整合支出。非GAAP增厚不能直接等同现金流改善。",
+        "watchpoints": [
+          "S-4生效、股东表决与监管批准进度",
+          "协同收入兑现、整合现金支出及完全摊薄股数"
+        ],
+        "risks": [
+          "交易延迟或未获批准，整合扰动及协同收益落空",
+          "FY2031目标期限较远，非GAAP指标排除部分收购相关费用"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Marvell财报中的Lumentum交易更新",
+            "url": "https://investor.marvell.com/_assets/_31e263373cb81aaa44b876594988ce59/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+            "supports": "每股收益目标、业务范围及完成交易时间展望。"
+          },
+          {
+            "id": "e2",
+            "name": "Marvell收购Lumentum初步S-4",
+            "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133358/tm2630233-1_s4.htm",
+            "supports": "12月1日提交、双方上市代码及交易条件；与公司公告同源，不构成独立交叉验证。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "investor.marvell.com",
+        "original_url": "https://investor.marvell.com/_assets/_31e263373cb81aaa44b876594988ce59/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+        "canonical_url": "https://investor.marvell.com/_assets/_31e263373cb81aaa44b876594988ce59/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "a81413ca381a3c87ed7fe9872b5d87d8bdebaf35850de1f43f55c3d598165004",
+      "category": "semiconductor",
+      "importance": 3,
+      "fact_summary": "ESIA于12月1日发布的WSTS秋季预测称，2026年全球半导体销售额预计为1.80324万亿美元，同比增长126.6%，较春季预测增加约2920亿美元；2027年预计为2.598558万亿美元，同比增长44.1%。预测主要由存储及逻辑驱动，来源明确指出存储收入增长同时受需求和ASP上涨推动。以上为机构预测，非全年实际值。来源无发布时刻，纳入7天补充窗口。",
+      "analysis": "推断：预测上修支持检验AI存储与逻辑芯片的收入假设，但价格贡献显著，不能据此同比例上调位元出货、晶圆需求或设备采购预期。",
+      "evidence_quote": "Global semiconductor market forecast points to continued growth through 2027",
+      "details": {
+        "kind": "investment",
+        "background": "原始材料落款2026年12月1日。采用表格的精确值；正文将全球增速四舍五入为127%和44%。",
+        "metrics": [
+          {
+            "name": "全球半导体销售额",
+            "value": "18032.40",
+            "unit": "亿美元",
+            "period": "2026自然年",
+            "comparison": "同比增长126.6%；较春季预测增加约2920亿美元",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "全球半导体销售额",
+            "value": "25985.58",
+            "unit": "亿美元",
+            "period": "2027自然年",
+            "comparison": "同比增长44.1%",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "存储半导体销售额",
+            "value": "10232.61",
+            "unit": "亿美元",
+            "period": "2026自然年",
+            "comparison": "同比增长344.8%；包含ASP上涨贡献",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Micron（MU，NASDAQ）：存储芯片供应商",
+            "direction": "潜在收入与盈利影响",
+            "reason": "存储需求和价格变化可能影响经营表现；来源未给出公司份额、客户关系或收入预测。",
+            "relationship": "potential",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "若存储需求与ASP持续，可能通过产品组合和产能利用率传导至供应商收入及毛利；扩产支出和营运资金占用决定利润能否转为自由现金流。公司份额与合同定价仍需单独验证。",
+        "watchpoints": [
+          "后续月度实际销售与预测偏差",
+          "公司披露的ASP、位元出货及资本开支变化"
+        ],
+        "risks": [
+          "行业预测不能直接套用单家公司；销售额增长可能主要来自价格",
+          "ASP回落、客户库存调整或需求延后将削弱盈利传导"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "ESIA发布WSTS秋季2026市场预测",
+            "url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf",
+            "supports": "全球与存储销售额预测、同比口径、春季预测修订及ASP贡献。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.eusemiconductors.eu",
+        "original_url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf",
+        "canonical_url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "a9fec97ac2ea461c536015140773dafb74a54702305e88d2df201c708808b618",
+      "category": "ai_industry_chain",
+      "importance": 2,
+      "fact_summary": "Amazon于12月2日宣布，Claude首次可通过AWS AI Factories在客户自有数据中心运行推理。公司称客户提供场地及电力，AWS部署和运营包括加速器、网络及存储的专用基础设施。新增为服务可用状态，未披露新增合同金额、GPU数量、容量或验收交付；文中客户的探索意向不等于采购。来源无发布时刻，纳入7天补充窗口。",
+      "analysis": "推断：这一部署渠道可能扩大AWS在受监管及主权算力市场的商业覆盖，但尚无量化订单证据，收入和资本回报仍待项目落地验证。",
+      "evidence_quote": "For the first time, Claude models are available on-premises in AWS AI Factories, through Amazon Bedrock.",
+      "details": {
+        "kind": "investment",
+        "background": "原文发布于2026年12月2日。保留与客户机房物理算力部署直接相关的增量；模型及Agent软件更新不单独计入。",
+        "supplyChain": [
+          {
+            "segment": "Amazon（AMZN，NASDAQ）：AWS基础设施部署与运营方",
+            "direction": "扩展客户机房算力服务",
+            "reason": "公告明确AWS部署、运营AI Factories，客户提供空间与电力。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "NVIDIA（NVDA，NASDAQ）：GPU平台供应商",
+            "direction": "列入方案支持的硬件平台",
+            "reason": "公告明确包含NVIDIA GPU，但未确认具体项目新增采购量或供货份额。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "若客户探索转化为签约和设备部署，AWS可在客户既有场地提供专用算力并产生服务收入；硬件采购、利用率及合同收费结构决定毛利和资本回收。不能将服务上线计作新增GPU订单。",
+        "watchpoints": [
+          "首批正式签约及验收项目、部署容量和租期",
+          "设备投入承担方、利用率与收入确认节奏"
+        ],
+        "risks": [
+          "客户停留在评估阶段，部署或监管审批延后",
+          "低利用率或较高建设运营成本拖累资本回报",
+          "Trainium与GPU配置比例变化，硬件需求难以直接归属"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Amazon：Claude通过AWS AI Factories进入客户机房",
+            "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+            "supports": "服务可用状态、基础设施组成、部署职责及客户探索阶段。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.aboutamazon.com",
+        "original_url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+        "canonical_url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
