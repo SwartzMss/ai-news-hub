@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "6dc3c0a2-bdcf-4cf9-8863-2101e0f2e90e",
+  "report_date": "2026-12-07",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月7日",
+  "collected_at": "2026-12-07T00:16:28.825Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-07T00:16:28.872Z",
+  "reviewed_content_sha256": "71bb6ecf524195f8af9626d7e506c8c3a1fbd123ea9a5d49f0c1f8922d187262",
+  "items": [
+    {
+      "id": "92ca1278b26d5ada61cc6ad9b23d5e93e0d5be0b9c638bb4a94622e961df49c5",
+      "category": "international_topic",
+      "importance": 4,
+      "fact_summary": "据香港电台12月6日刊载的法新社报道，MH370航班失联者家属表示，Ocean Infinity的搜寻工作当天恢复。报道援引家属收到的通知称，搜寻定于12月6日重启；截至该报道发布，搜寻公司及马来西亚政府尚未回应置评请求。",
+      "analysis": null,
+      "evidence_quote": "Search for long-missing flight MH370 resumes",
+      "details": {
+        "kind": "news",
+        "background": "MH370航班于2014年3月8日从吉隆坡飞往北京途中失联，机上载有239人，飞机主体残骸位置仍待查明。",
+        "keyFacts": [
+          {
+            "name": "本次搜寻恢复日期",
+            "value": "2026-12-06",
+            "nature": "reported",
+            "evidenceRefs": [
+              "mh1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "报道所述恢复搜寻消息来自家属；截至该报道发布，Ocean Infinity及马来西亚政府尚未回应置评请求。",
+          "该报道未披露本次搜寻取得的新发现。"
+        ],
+        "watchpoints": [
+          "搜寻方公布的作业进度及是否发现可识别的飞机残骸。"
+        ],
+        "evidence": [
+          {
+            "id": "mh1",
+            "name": "香港电台／法新社：MH370搜寻恢复",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1880493-20261206.htm?spTabChangeable=0",
+            "supports": "家属所述12月6日恢复搜寻的安排、航班背景及有关方面当时尚未回应的情况。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "news.rthk.hk",
+        "original_url": "https://news.rthk.hk/rthk/en/component/k2/1880493-20261206.htm?spTabChangeable=0",
+        "canonical_url": "https://news.rthk.hk/rthk/en/component/k2/1880493-20261206.htm?spTabChangeable=0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "a6cd8529cdd2b3ebcb31cf7607ea9391dcf6b823caf6fa0973cf90da5f90b579",
+      "category": "sports",
+      "importance": 4,
+      "fact_summary": "据联合早报12月6日报道，中国队在成都国际乒联混合团体世界杯决赛中以8比1战胜日本队，以11连胜的战绩夺冠，实现该项赛事四连冠。",
+      "analysis": null,
+      "evidence_quote": "中国乒队连续两年决赛8比1胜日本 夺混团世界杯四连冠",
+      "details": {
+        "kind": "news",
+        "background": "中国队与日本队再次会师成都混合团体世界杯决赛，日本队连续两届获得亚军。",
+        "keyFacts": [
+          {
+            "name": "决赛比分",
+            "value": "中国队8比1日本队",
+            "period": "2026年混合团体世界杯决赛",
+            "nature": "reported",
+            "evidenceRefs": [
+              "tt1"
+            ]
+          },
+          {
+            "name": "中国队连续夺冠次数",
+            "value": "4",
+            "unit": "届",
+            "period": "截至2026年本届赛事",
+            "nature": "reported",
+            "evidenceRefs": [
+              "tt1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "tt1",
+            "name": "联合早报：国乒夺混团世界杯四连冠",
+            "url": "https://www.zaobao.com.sg/news/sports/story20261206-10114389",
+            "supports": "决赛日期、比分、中国队11连胜夺冠及四连冠结果。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.zaobao.com.sg",
+        "original_url": "https://www.zaobao.com.sg/news/sports/story20261206-10114389",
+        "canonical_url": "https://www.zaobao.com.sg/news/sports/story20261206-10114389",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "ec5f8a41b542c1e9011bf860ee1b2a68c7ef7b505475a63bc07516e9a91cb21b",
+      "category": "social_event",
+      "importance": 4,
+      "fact_summary": "据北京市应急管理局发布的气象预警信息，北京市气象台12月6日16时10分升级发布暴雪黄色预警；至12月7日01时45分，因降雪已基本结束，解除该预警。",
+      "analysis": null,
+      "evidence_quote": "北京市气象台2026年12月7日01时45分解除暴雪黄色预警信号",
+      "details": {
+        "kind": "news",
+        "background": "北京12月6日出现降雪，市气象台当日下午升级暴雪预警，预计降雪持续至夜间。",
+        "timeline": [
+          {
+            "time": "2026-12-06T16:10:00+08:00",
+            "precision": "datetime",
+            "event": "北京市气象台升级发布暴雪黄色预警。",
+            "evidenceRefs": [
+              "bj1"
+            ]
+          },
+          {
+            "time": "2026-12-07T01:45:00+08:00",
+            "precision": "datetime",
+            "event": "北京市气象台宣布降雪已基本结束，解除暴雪黄色预警。",
+            "evidenceRefs": [
+              "bj2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "bj1",
+            "name": "北京市应急管理局：升级发布暴雪黄色预警信号",
+            "url": "https://yjglj.beijing.gov.cn/art/2026/12/6/art_2472_694264.html",
+            "supports": "12月6日暴雪预警升级时间及当时降雪预报。"
+          },
+          {
+            "id": "bj2",
+            "name": "北京市应急管理局：解除暴雪黄色预警信号",
+            "url": "https://yjglj.beijing.gov.cn/art/2026/12/7/art_2472_694266.html",
+            "supports": "12月7日凌晨降雪基本结束及预警解除。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "yjglj.beijing.gov.cn",
+        "original_url": "https://yjglj.beijing.gov.cn/art/2026/12/7/art_2472_694266.html",
+        "canonical_url": "https://yjglj.beijing.gov.cn/art/2026/12/7/art_2472_694266.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "98a6077269f93badb1281d1b7d35a6b9a444a5ca29635ca87449bff2ea6ddb81",
+      "category": "gaming",
+      "importance": 3,
+      "fact_summary": "据极目新闻12月6日晚报道，成都AG在武汉举行的2026CFS世界总决赛中以3比2战胜菲律宾STS，连续两届夺冠。赛事官方公布的赛果显示，AG在决胜图以10比8获胜，欧欧获得本届总决赛FMVP。",
+      "analysis": null,
+      "evidence_quote": "最终，中国成都AG战队以3比2战胜菲律宾STS战队，夺得本届CFS世界总决赛冠军。",
+      "details": {
+        "kind": "news",
+        "background": "CFS是《穿越火线》国际赛事。成都AG与STS曾在2025年世界总决赛决赛交手，本届再次争夺冠军。",
+        "keyFacts": [
+          {
+            "name": "总决赛比分",
+            "value": "AG3比2STS",
+            "period": "2026CFS世界总决赛",
+            "nature": "confirmed",
+            "evidenceRefs": [
+              "cf1",
+              "cf2"
+            ]
+          },
+          {
+            "name": "决胜图比分",
+            "value": "AG10比8STS",
+            "period": "总决赛第五图",
+            "nature": "confirmed",
+            "evidenceRefs": [
+              "cf2"
+            ]
+          },
+          {
+            "name": "总决赛FMVP",
+            "value": "欧欧",
+            "period": "2026CFS世界总决赛",
+            "nature": "statement",
+            "evidenceRefs": [
+              "cf2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf1",
+            "name": "极目新闻：成都AG连续两届CFS世界总决赛夺冠",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34641831",
+            "supports": "比赛日期、地点、最终比分及连续两届夺冠。"
+          },
+          {
+            "id": "cf2",
+            "name": "CFS赛事官方：2026世界总决赛赛果",
+            "url": "https://www.sina.cn/news/detail/5373260621415711.html",
+            "supports": "主办方公布的各图比分、冠军及FMVP归属。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.thepaper.cn",
+        "original_url": "https://www.thepaper.cn/newsDetail_forward_34641831",
+        "canonical_url": "https://www.thepaper.cn/newsDetail_forward_34641831",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "ef9ed2ffbdf45b7b243cc4a8a1ee9175ef6cf64f3bb686dafc4d3724bc04e23a",
+      "category": "sports",
+      "importance": 3,
+      "fact_summary": "据直播吧12月7日战报，吴宜泽在斯诺克英锦赛决赛中以6比10不敌特鲁姆普，获得亚军。他在第一阶段2比6落后，第二阶段一度追至6比8，随后连丢两局。赛后采访中，吴宜泽表示自己开局状态不佳，并认可对手的表现。",
+      "analysis": null,
+      "evidence_quote": "遗憾！吴宜泽连追3局仍6-10不敌特鲁姆普，无缘英锦赛冠军",
+      "details": {
+        "kind": "news",
+        "background": "本届英锦赛决赛采用19局10胜制，分两个阶段进行，吴宜泽与特鲁姆普争夺冠军。",
+        "keyFacts": [
+          {
+            "name": "决赛结果",
+            "value": "吴宜泽6比10特鲁姆普",
+            "period": "2026年斯诺克英锦赛决赛",
+            "nature": "reported",
+            "evidenceRefs": [
+              "sn1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "吴宜泽",
+            "statement": "认为自己决赛开局状态不佳，特鲁姆普的发挥配得上胜利，并表示会调整心情，明年再来。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "sn2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "sn1",
+            "name": "直播吧：吴宜泽英锦赛决赛6比10告负",
+            "url": "https://m2.zhibo8.com/news/web/other/2026-12-07/match2349150vnative.htm",
+            "supports": "决赛最终比分、阶段比分及吴宜泽获得亚军。"
+          },
+          {
+            "id": "sn2",
+            "name": "直播吧：吴宜泽赛后采访",
+            "url": "https://honor-h5.zhibo8.cc/news/web/other/2026-12-07/6b15dec14ff57native.htm",
+            "supports": "吴宜泽对开局状态、对手表现及未来参赛的表述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "m2.zhibo8.com",
+        "original_url": "https://m2.zhibo8.com/news/web/other/2026-12-07/match2349150vnative.htm",
+        "canonical_url": "https://m2.zhibo8.com/news/web/other/2026-12-07/match2349150vnative.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
