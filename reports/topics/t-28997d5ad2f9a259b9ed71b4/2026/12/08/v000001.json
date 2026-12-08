@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "310f730b-9be8-45d1-ae2f-00d05aad9b5d",
+  "report_date": "2026-12-08",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月8日",
+  "collected_at": "2026-12-08T00:15:49.467Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-08T00:15:49.476Z",
+  "reviewed_content_sha256": "b6e4ca497233cd36b5620171a12d5d6ad9ed61711c99026f66d2b3b33e344b35",
+  "items": [
+    {
+      "id": "b617fc6f93b3224277fb40f8b777a9a9ce03af5d9b3f6a2cc01ca73361e1809f",
+      "category": "social_event",
+      "importance": 4,
+      "fact_summary": "据外交部12月7日例行记者会实录，毛宁就中国公民梁杰财在纽约遇袭身亡表示，中国驻纽约总领馆已向美方提出交涉，将根据家属需要依法提供必要协助。毛宁表示，希望案件得到依法公正处理，肇事者受到严惩。",
+      "analysis": null,
+      "evidence_quote": "2026年12月7日外交部发言人毛宁主持例行记者会",
+      "details": {
+        "kind": "news",
+        "background": "中国公民梁杰财在纽约地铁遇袭身亡，案件涉及海外中国公民安全及领事协助。",
+        "keyFacts": [
+          {
+            "name": "领事协助",
+            "value": "中国驻纽约总领馆已向美方提出交涉，将根据家属需要依法提供必要协助。",
+            "period": "2026年12月7日",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "外交部发言人毛宁",
+            "statement": "希望案件得到依法公正处理，肇事者受到严惩；希望美方采取有效措施，防止歧视性暴力行为。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "watchpoints": [
+          "案件后续司法进展及对家属的领事协助安排。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "外交部：2026年12月7日例行记者会实录",
+            "url": "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261207_12074540.shtml",
+            "supports": "支持中方对梁杰财遇袭身亡案件的正式表态、交涉及领事协助安排。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.fmprc.gov.cn",
+        "original_url": "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261207_12074540.shtml",
+        "canonical_url": "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261207_12074540.shtml",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "10abed0f4bf7d72a6ed1854e5e69d40e3f27fd3ea37ba3936bc6dbb6c1238de1",
+      "category": "internet_culture",
+      "importance": 3,
+      "fact_summary": "据青岛新闻网旗下浪涨新闻12月7日报道，吃播博主邓炫疯回应探店拍摄中的吐食质疑，称目前正在取证，会尽快交代事件，并表示名为“邓炫疯疯”的账号是冒充账号。该回应尚未详细解释被指吐食的具体经过。",
+      "analysis": null,
+      "evidence_quote": "目前正在取证，我会尽快将整件事情交代清楚，对不起各位",
+      "details": {
+        "kind": "news",
+        "background": "邓炫疯此前以真实进食作为内容卖点。此次质疑涉及探店拍摄时将食物咀嚼后吐回盘中的画面，其具体经过尚待进一步说明。",
+        "positions": [
+          {
+            "actor": "邓炫疯",
+            "statement": "称正在取证，将尽快交代事件，并表示“邓炫疯疯”并非本人账号。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "被指吐食画面的完整上下文及相关拍摄经过尚不明确。",
+          "现有回应不能据以认定其全部吃播内容存在造假。"
+        ],
+        "watchpoints": [
+          "本人是否公布进一步说明及相关证据。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "浪涨新闻：邓炫疯回应吐食质疑",
+            "url": "https://k.sina.com.cn/article_2292899701_88aadf7504001uvnw.html",
+            "supports": "支持12月7日本人回应的内容，以及其否认冒充账号与本人有关的表述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "k.sina.com.cn",
+        "original_url": "https://k.sina.com.cn/article_2292899701_88aadf7504001uvnw.html",
+        "canonical_url": "https://k.sina.com.cn/article_2292899701_88aadf7504001uvnw.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "1a9fbbd54a04bec05b0f11be621319adf1c858dc3f4b3072763f086e5f0bfdff",
+      "category": "internet_culture",
+      "importance": 2,
+      "fact_summary": "据凤凰全球声量12月7日报道，美国博主IShowSpeed（甲亢哥）当天再次开启中国行，在上海金茂大厦高空步道上以中文为直播开场。他表示，上次来中国受到的热情接待令他至今难忘。",
+      "analysis": null,
+      "evidence_quote": "甲亢哥中国行直播用中文开场",
+      "details": {
+        "kind": "news",
+        "background": "IShowSpeed是一名美国直播博主，此前曾到访中国。本次上海直播是其再次来华后的活动。",
+        "timeline": [
+          {
+            "time": "2026-12-07",
+            "precision": "date",
+            "event": "在上海金茂大厦高空步道上用中文为中国行直播开场。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "凤凰全球声量：甲亢哥中国行直播用中文开场",
+            "url": "https://original.ifeng.com/c/8yfVo2S8U8s",
+            "supports": "支持12月7日上海直播开场的地点、中文交流及本人对此前中国行的表述。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "original.ifeng.com",
+        "original_url": "https://original.ifeng.com/c/8yfVo2S8U8s",
+        "canonical_url": "https://original.ifeng.com/c/8yfVo2S8U8s",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "ed39ad25cd7a10c26af3e686b7dfdaf2ac51db8a3bb139f2f3be95c00039c764",
+      "category": "finance_consumption",
+      "importance": 2,
+      "fact_summary": "据蓝鲸新闻12月7日报道，茶百道当天上线苹果糖产品，多家门店已售罄。报道介绍，11月以来，薛记炒货、鲍师傅、书亦烧仙草等连锁品牌也陆续推出相关产品；苹果糖售价多集中在10至30元，书亦烧仙草已有9.9元一杯的产品。",
+      "analysis": null,
+      "evidence_quote": "以今日上线苹果糖的茶百道为例，多家门店已经售罄。",
+      "details": {
+        "kind": "news",
+        "background": "苹果糖通常将苹果裹上糖衣后切块装杯，部分产品另搭配奶油、酸奶或冰淇淋。该产品此前已有商家售卖，近期更多连锁品牌加入。",
+        "keyFacts": [
+          {
+            "name": "茶百道上新",
+            "value": "12月7日上线苹果糖，报道时多家门店售罄。",
+            "period": "2026年12月7日",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "常见售价区间",
+            "value": "10至30",
+            "unit": "元",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "报道未披露茶百道全国销量及售罄门店的具体数量。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "蓝鲸新闻：多家连锁品牌推出苹果糖",
+            "url": "https://finance.eastmoney.com/a/202612073949020328.html",
+            "supports": "支持茶百道12月7日上新、部分门店售罄，以及品牌入局和产品售价信息。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "finance.eastmoney.com",
+        "original_url": "https://finance.eastmoney.com/a/202612073949020328.html",
+        "canonical_url": "https://finance.eastmoney.com/a/202612073949020328.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
