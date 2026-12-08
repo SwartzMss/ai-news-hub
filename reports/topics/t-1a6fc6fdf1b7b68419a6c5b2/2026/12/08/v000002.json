@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "5f1d8553-9fa9-4f16-9eaf-a2f80cc8b719",
+  "report_date": "2026-12-08",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-12-08｜统计：2026-12-07 08:08—12-08 08:08（北京时间）；更新回溯至12-05 08:08，另含项目发现",
+  "collected_at": "2026-12-08T00:19:13.011Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-08T00:19:13.027Z",
+  "reviewed_content_sha256": "e56b50e248330b292f0e5be3f5b97bb1f630b30dba5abeb65bc7e40a4bcb88bc",
+  "items": [
+    {
+      "id": "e89e09c257e4f21865a795aa0d85b51a3ef2ca049c959e2177741cb6373e530a",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "CAO 官方宣布，2.6.0加入会话Agent分屏、实验性远端实例管理和可选记忆关系检索，并修复消息投递与终端生命周期竞争。这个编码Agent编排工具可用于集中观察多个执行会话；发布页显示12月7日，完整发布时间未提供。[项目仓库](https://github.com/awslabs/cli-agent-orchestrator)",
+      "analysis": "值得关注的是多会话观察、远端管理与投递可靠性的共同改进，适合已有多个编码Agent的工作流。远端管理仍属实验性能力，采用前需评估接口变化。",
+      "evidence_quote": "feat(web): fill split panes with the session's agents",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "协调多个编码Agent，并集中呈现会话和执行状态。",
+        "change": {
+          "summary": "update：2.6.0正式发布，增加分屏、实验性远端管理和记忆关系能力；页面显示12月7日，完整日期留空。",
+          "version": "2.6.0",
+          "type": "release",
+          "evidenceRefs": [
+            "cao1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "新增实验性cao remote add/list/remove及只读check命令。",
+            "evidenceRefs": [
+              "cao1"
+            ]
+          },
+          {
+            "description": "可选内容链接可形成记忆关系边，并通过memory_related检索。",
+            "evidenceRefs": [
+              "cao1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在同一界面观察一个会话中的多个编码Agent。",
+            "evidenceRefs": [
+              "cao1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "cao2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "远端实例管理明确标记为实验性功能。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "cao1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cao1",
+            "name": "CAO 2.6.0发布说明",
+            "url": "https://github.com/awslabs/cli-agent-orchestrator/releases/tag/v2.6.0",
+            "supports": "版本、变化、实验性范围及页面显示的发布时间"
+          },
+          {
+            "id": "cao2",
+            "name": "CAO LICENSE",
+            "url": "https://github.com/awslabs/cli-agent-orchestrator/blob/main/LICENSE",
+            "supports": "Apache-2.0授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/awslabs/cli-agent-orchestrator/releases/tag/v2.6.0",
+        "canonical_url": "https://github.com/awslabs/cli-agent-orchestrator/releases/tag/v2.6.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "b120ebd626696256ad76c7d15c2efd05162f9a8afdcd6811995f12f488359dd2",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "OpenWorker 官方仓库称，它同时提供桌面Agent应用与Harness SDK，支持文件研究、MCP工具、周期任务、动作审批和执行记录。本次作为discovery收录；12月7日的协作者PR提供近期开发活动线索，首次公开日期尚未确认。[项目仓库](https://github.com/andrewyng/openworker)",
+      "analysis": "适合研究如何将桌面自动化、工具接入和权限控制组合为应用，也可作为自建Agent产品的参考。沙箱是可选能力，需按平台和命令支持范围评估。",
+      "evidence_quote": "A Desktop App for everyday work. A Harness SDK to power your AI ideas.",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "通过桌面应用执行日常知识工作，并提供构建Agent应用的SDK。",
+        "technical": [
+          {
+            "description": "支持云端模型或本地兼容服务，通过MCP扩展工具。",
+            "evidenceRefs": [
+              "ow1"
+            ]
+          },
+          {
+            "description": "整合审批、动作记录和可选的OpenShell或平台沙箱。",
+            "evidenceRefs": [
+              "ow1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "从本地笔记和文件整理简报，或安排周期性报告。",
+            "evidenceRefs": [
+              "ow1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码及随附文档",
+          "evidenceRefs": [
+            "ow2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "discovery：2026年12月7日有协作者提交评估相关PR；提案不视为已发布功能。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "ow3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "ow1",
+            "name": "OpenWorker README",
+            "url": "https://github.com/andrewyng/openworker",
+            "supports": "桌面应用、SDK、工具接入和执行控制"
+          },
+          {
+            "id": "ow2",
+            "name": "OpenWorker LICENSE",
+            "url": "https://github.com/andrewyng/openworker/blob/main/LICENSE",
+            "supports": "MIT授权"
+          },
+          {
+            "id": "ow3",
+            "name": "OpenWorker开发活动",
+            "url": "https://github.com/andrewyng/openworker/pulls",
+            "supports": "12月7日协作者PR及开发中状态"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/andrewyng/openworker",
+        "canonical_url": "https://github.com/andrewyng/openworker",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "2feafd2a118eed464c0a539cc2172087dce142d9236d8f3e4b5e475f5d1abfaa",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "RustGIS 官方宣布，0.10.0改进地图标签避让、拼接图幅和QGIS打印布局导入，并支持按范围读取远端Parquet。这个Rust GIS可用于空间数据处理与制图；12月6日发行属于72小时回溯，本次还统一了助手访问级别和审批展示。[项目仓库](https://github.com/opengeos/RustGIS)",
+      "analysis": "标签布局、远端数据读取和QGIS互操作都有明确的制图价值，适合评估已有地理数据流程的衔接。布局导入保真度及大型数据集资源消耗仍需自行验证。",
+      "evidence_quote": "RustGIS v0.10.0 puts you in charge of the AI Assistant and of the map's text.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "以Rust实现地理数据分析、地图绘制与打印布局。",
+        "change": {
+          "summary": "update：12月6日发布0.10.0，改进标签布局、QGIS导入和远端Parquet读取。",
+          "version": "0.10.0",
+          "type": "release",
+          "publishedAt": "2026-12-06",
+          "evidenceRefs": [
+            "rg1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "标签通过障碍权重避让其他图层，并支持长标签分两行。",
+            "evidenceRefs": [
+              "rg1"
+            ]
+          },
+          {
+            "description": "远端Parquet表可按范围读取；QGIS打印布局可导入图例、网格、表格和图集。",
+            "evidenceRefs": [
+              "rg1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "制作带总览图和编号细节图的拼接图幅。",
+            "evidenceRefs": [
+              "rg1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "rg2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "适合用已有QGIS项目评估布局迁移效果。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "rg1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "rg1",
+            "name": "RustGIS 0.10.0发布说明",
+            "url": "https://github.com/opengeos/RustGIS/releases/tag/v0.10.0",
+            "supports": "功能变化、发行日期及制品时间"
+          },
+          {
+            "id": "rg2",
+            "name": "RustGIS LICENSE",
+            "url": "https://github.com/opengeos/RustGIS/blob/main/LICENSE",
+            "supports": "Apache-2.0授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/opengeos/RustGIS/releases/tag/v0.10.0",
+        "canonical_url": "https://github.com/opengeos/RustGIS/releases/tag/v0.10.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "6e7b9e3b7eb96fe8547db685a8ad912e24beee4723d193eb5323ef4957bbd995",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Watchexec 官方仓库称，它监听文件变化并运行命令，能够合并重复事件、遵守忽略规则和管理子进程，可用于自动构建、测试及文件处理。本次作为成熟Rust工具discovery收录；10月6日的2.8.0提供近90天维护证据。[项目仓库](https://github.com/watchexec/watchexec)",
+      "analysis": "适合把已有脚本接到文件变化事件上，减少为不同语言重复实现监听逻辑的工作。涉及网络文件系统或大量事件时，仍需验证触发和退出行为是否符合预期。",
+      "evidence_quote": "watchexec is a simple, standalone tool that watches a path and runs a command whenever it detects modifications.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "监听目录变化，自动运行或重启已有命令。",
+        "technical": [
+          {
+            "description": "合并编辑器保存产生的多个文件系统事件，并读取.gitignore和.ignore。",
+            "evidenceRefs": [
+              "wx1"
+            ]
+          },
+          {
+            "description": "通过进程组管理派生程序，可用环境变量或标准输入传递变更路径。",
+            "evidenceRefs": [
+              "wx1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "文件保存后自动测试、重建产物或重启开发服务。",
+            "evidenceRefs": [
+              "wx1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "wx2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "discovery：2026年10月6日的2.8.0改善交互程序运行，作为维护背景。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "wx3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "wx1",
+            "name": "Watchexec README",
+            "url": "https://github.com/watchexec/watchexec",
+            "supports": "监听、事件合并、忽略规则和进程管理"
+          },
+          {
+            "id": "wx2",
+            "name": "Watchexec LICENSE",
+            "url": "https://github.com/watchexec/watchexec/blob/main/LICENSE",
+            "supports": "Apache-2.0授权"
+          },
+          {
+            "id": "wx3",
+            "name": "Watchexec 2.8.0发行",
+            "url": "https://github.com/watchexec/watchexec/releases/tag/v2.8.0",
+            "supports": "近期维护及交互程序改进"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/watchexec/watchexec",
+        "canonical_url": "https://github.com/watchexec/watchexec",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "13309c08c5f932ef47fb0022cf25e71f5a85a2359242818cbe98a61e13d3fd87",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "Fono 官方宣布，0.22.0可将朗读发送到Cast、UPnP/DLNA和ESPHome网络音箱，设备不可用时回退本机播放，并改善远端客户端的流式响应。12月6日发行属于72小时回溯，适合语音助手与已有家庭音频设备衔接。[项目仓库](https://github.com/bogdanr/fono)",
+      "analysis": "网络音箱输出让语音助手可接入现有音频设备，回退机制也有助于避免播报丢失。免提实时对话仍留在本机，部分AV接收器可能被中断，需先确认使用场景。",
+      "evidence_quote": "Fono can speak through your network speakers.",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "提供语音听写和助手交互，并将语音输出连接到网络音箱。",
+        "change": {
+          "summary": "update：12月6日发布0.22.0，加入网络音箱输出和本机回退。",
+          "version": "0.22.0",
+          "type": "release",
+          "publishedAt": "2026-12-06",
+          "evidenceRefs": [
+            "fo1",
+            "fo3"
+          ]
+        },
+        "technical": [
+          {
+            "description": "自动发现Cast、UPnP及ESPHome设备；ESPHome需要API加密密钥。",
+            "evidenceRefs": [
+              "fo1"
+            ]
+          },
+          {
+            "description": "音箱忙碌、关闭或无法获取音频时回退本机播放。",
+            "evidenceRefs": [
+              "fo1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "将助手回复和Agent播报发送到现有网络音箱。",
+            "evidenceRefs": [
+              "fo1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "GPL-3.0",
+          "scope": "仓库代码；不据此推定外部模型权重授权",
+          "evidenceRefs": [
+            "fo2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "免提实时对话仍在本机；无法检测AV接收器是否正在播放其他输入。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "fo1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "fo1",
+            "name": "Fono 0.22.0发布说明",
+            "url": "https://github.com/bogdanr/fono/releases/tag/v0.22.0",
+            "supports": "网络音箱、回退机制和使用限制"
+          },
+          {
+            "id": "fo2",
+            "name": "Fono LICENSE",
+            "url": "https://github.com/bogdanr/fono/blob/main/LICENSE",
+            "supports": "GPL第三版授权文本"
+          },
+          {
+            "id": "fo3",
+            "name": "Fono发行制品记录",
+            "url": "https://github.com/bogdanr/fono/releases",
+            "supports": "0.22.0制品的2026年12月6日时间"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/bogdanr/fono/releases/tag/v0.22.0",
+        "canonical_url": "https://github.com/bogdanr/fono/releases/tag/v0.22.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "fd42faf194455c5fcbce6b6a5b645e35191ae57e156d63154a736a1b9aa8a13c",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "VHS 官方仓库称，它通过文本脚本编排终端输入、等待和截图，输出GIF、MP4、WebM或PNG帧序列，可用于自动生成CLI演示素材。本次作为媒体创作工具discovery收录；9月24日的0.12.1提供近90天维护证据。[项目仓库](https://github.com/charmbracelet/vhs)",
+      "analysis": "适合需要反复更新终端教程或产品演示的团队，脚本能随代码一起维护。生成结果仍受字体、终端环境和交互时序影响，复杂TUI需要检查录制效果。",
+      "evidence_quote": "Write terminal GIFs as code for integration testing and demoing your CLI tools.",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "将终端演示过程写成可重复执行的媒体生成脚本。",
+        "technical": [
+          {
+            "description": "Tape脚本可控制输入、等待、终端设置及截图，支持多个输出文件。",
+            "evidenceRefs": [
+              "vh1"
+            ]
+          },
+          {
+            "description": "支持GIF、MP4、WebM和PNG帧序列，运行需要FFmpeg。",
+            "evidenceRefs": [
+              "vh1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为CLI和TUI项目生成教程动画、发布演示视频。",
+            "evidenceRefs": [
+              "vh1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "VHS代码；不自动覆盖录制素材",
+          "evidenceRefs": [
+            "vh2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "discovery：2026年9月24日的0.12.1修复渲染上下文与编码错误报告。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "vh3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "vh1",
+            "name": "VHS README与命令参考",
+            "url": "https://github.com/charmbracelet/vhs",
+            "supports": "脚本编排、输出格式和FFmpeg依赖"
+          },
+          {
+            "id": "vh2",
+            "name": "VHS LICENSE",
+            "url": "https://github.com/charmbracelet/vhs/blob/main/LICENSE",
+            "supports": "MIT授权"
+          },
+          {
+            "id": "vh3",
+            "name": "VHS 0.12.1发行",
+            "url": "https://github.com/charmbracelet/vhs/releases/tag/v0.12.1",
+            "supports": "维护日期和修复内容"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/charmbracelet/vhs",
+        "canonical_url": "https://github.com/charmbracelet/vhs",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "2691334bdbb62800483215901225a4778cac2ac204c0820b184f88d9b39eafd9",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "Memray 官方仓库称，它追踪Python代码、原生扩展和解释器的内存分配，提供火焰图、实时视图与线程分析。本次作为性能工具discovery收录；11月26日的1.21.0提供维护证据，涉及大型报告处理及多线程分配追踪改进。[项目仓库](https://github.com/bloomberg/memray)",
+      "analysis": "适合排查混合Python与C/C++扩展程序的内存增长，能把分配热点关联到完整调用栈。官方限定Linux和macOS；追踪开销及报告改进尚无本轮独立测试。",
+      "evidence_quote": "Memray is a memory profiler for Python.",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "定位Python程序的内存泄漏、高占用与频繁分配热点。",
+        "technical": [
+          {
+            "description": "追踪Python、原生扩展及解释器分配，并可呈现C/C++调用栈。",
+            "evidenceRefs": [
+              "mr1"
+            ]
+          },
+          {
+            "description": "支持火焰图、实时TUI和按线程查看分配。",
+            "evidenceRefs": [
+              "mr1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "分析NumPy或Pandas等原生扩展参与的内存增长。",
+            "evidenceRefs": [
+              "mr1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "mr2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方文档限定Linux和macOS。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "mr1"
+            ]
+          },
+          {
+            "description": "discovery：1.21.0的日期为2026年11月26日，性能改进仅为维护者描述。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "mr3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "mr1",
+            "name": "Memray README",
+            "url": "https://github.com/bloomberg/memray",
+            "supports": "追踪范围、报告形式和平台限制"
+          },
+          {
+            "id": "mr2",
+            "name": "Memray LICENSE",
+            "url": "https://github.com/bloomberg/memray/blob/main/LICENSE",
+            "supports": "Apache-2.0授权"
+          },
+          {
+            "id": "mr3",
+            "name": "Memray NEWS",
+            "url": "https://github.com/bloomberg/memray/blob/main/NEWS.rst",
+            "supports": "1.21.0日期及维护内容"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/bloomberg/memray",
+        "canonical_url": "https://github.com/bloomberg/memray",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "b990544cd9070e4e77da6eb185238bbbd7b68ec6128a7a773df82345c659d482",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "cargo-deny 官方仓库称，它检查Rust依赖的安全公告、许可证、禁止项和来源策略，可将依赖政策接入CI。本次作为供应链工具discovery收录；12月3日的0.22.3提供维护证据，修复索引yank状态解析导致的panic，不作为今日更新。[项目仓库](https://github.com/EmbarkStudios/cargo-deny)",
+      "analysis": "适合需要同时管理漏洞、许可证和依赖来源的Rust项目。检查结果取决于配置与依赖图，应先确认工作区及开发依赖的覆盖范围，不能将通过检查理解为完整安全保证。",
+      "evidence_quote": "The licenses check is used to verify that every crate you use has license terms you find acceptable.",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "将Rust依赖安全与许可证政策转为可自动执行的检查。",
+        "technical": [
+          {
+            "description": "通过公告数据库检查依赖问题，并按配置检查许可证、禁止依赖及来源。",
+            "evidenceRefs": [
+              "cd1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在CI中阻止不符合项目依赖政策的变更。",
+            "evidenceRefs": [
+              "cd1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "代码可选择Apache-2.0授权；README另声明MIT选项",
+          "evidenceRefs": [
+            "cd1",
+            "cd2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "discovery：Changelog标注0.22.3日期为2026年12月3日，已超出72小时更新窗口。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "cd3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cd1",
+            "name": "cargo-deny README",
+            "url": "https://github.com/EmbarkStudios/cargo-deny",
+            "supports": "检查范围、用途和授权选择"
+          },
+          {
+            "id": "cd2",
+            "name": "cargo-deny Apache授权文件",
+            "url": "https://github.com/EmbarkStudios/cargo-deny/blob/main/LICENSE-APACHE",
+            "supports": "Apache-2.0授权全文"
+          },
+          {
+            "id": "cd3",
+            "name": "cargo-deny Changelog",
+            "url": "https://github.com/EmbarkStudios/cargo-deny/blob/main/CHANGELOG.md",
+            "supports": "近期维护日期及索引解析修复"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/EmbarkStudios/cargo-deny",
+        "canonical_url": "https://github.com/EmbarkStudios/cargo-deny",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "ce23e16c1ad3ea2e4125cd7acc5508e35d2e22160ea99053d5554a464d90be92",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "litep2p 官方仓库称，它提供兼容libp2p的P2P网络库，支持Kademlia、Bitswap、请求响应及多种传输，可用于自定义节点通信。本次作为成熟组件discovery收录；官方组织列表显示12月7日更新，不将维护活动当作新功能发布。[项目仓库](https://github.com/paritytech/litep2p)",
+      "analysis": "适合需要组合内容交换、节点发现和自定义协议的P2P应用。它提供不同的API设计，不能直接替换rust-libp2p，迁移成本和协议互操作范围需要具体评估。",
+      "evidence_quote": "Peer-to-peer networking library",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "为P2P应用提供兼容libp2p协议的网络通信组件。",
+        "technical": [
+          {
+            "description": "提供Kademlia、Bitswap、mDNS、通知和请求响应协议，以及自定义协议API。",
+            "evidenceRefs": [
+              "lp1"
+            ]
+          },
+          {
+            "description": "支持TCP、QUIC、WebRTC和WebSocket传输。",
+            "evidenceRefs": [
+              "lp1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "构建需要节点发现、内容交换和定制消息协议的P2P节点。",
+            "evidenceRefs": [
+              "lp1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "lp2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "API与rust-libp2p不同，官方明确说明不能直接替换。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "lp1"
+            ]
+          },
+          {
+            "description": "discovery：官方组织页面显示2026年12月7日更新，仅作为维护证据。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "lp3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "lp1",
+            "name": "litep2p README",
+            "url": "https://github.com/paritytech/litep2p",
+            "supports": "协议、传输能力及API迁移限制"
+          },
+          {
+            "id": "lp2",
+            "name": "litep2p LICENSE",
+            "url": "https://github.com/paritytech/litep2p/blob/master/LICENSE",
+            "supports": "MIT授权条款"
+          },
+          {
+            "id": "lp3",
+            "name": "Parity官方仓库活动",
+            "url": "https://github.com/orgs/paritytech/repositories",
+            "supports": "12月7日维护活动"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/paritytech/litep2p",
+        "canonical_url": "https://github.com/paritytech/litep2p",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
