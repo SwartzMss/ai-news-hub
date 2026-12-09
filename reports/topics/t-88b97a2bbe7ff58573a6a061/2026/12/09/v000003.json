@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-88b97a2bbe7ff58573a6a061",
+    "name": "每日科技投资简报"
+  },
+  "report_id": "c388080c-8a9e-4029-bd92-2289fec3af19",
+  "report_date": "2026-12-09",
+  "channel": "opensource",
+  "version": 3,
+  "title": "每日科技投资简报｜2026年12月9日｜截至北京时间08:11",
+  "collected_at": "2026-12-09T00:28:20.068Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-09T00:28:20.076Z",
+  "reviewed_content_sha256": "3bb9efc43b4ded2bc97b1c8382a0c2ed365a0493f3003beefa69a3f0985943e4",
+  "items": [
+    {
+      "id": "500e006178e7e881a353ec056af9e3b14fcb6fe700fe35c2b49998bbb1a02371",
+      "category": "semiconductor",
+      "importance": 5,
+      "fact_summary": "Synopsys于北京时间12月9日05:05宣布，FY2026第四财季收入26.12亿美元，期末backlog约140亿美元、环比增加超过30亿美元；FY2027收入指引为111亿—112亿美元，中点与投资者日一致。新增为实际业绩及季度指引，并非全年展望上调。纳入24小时窗口。",
+      "analysis": "订单储备有助于支撑后续收入可见度，但并购贡献与订单确认节奏决定增长质量，集团增长不能全部归因于AI。",
+      "evidence_quote": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026",
+      "details": {
+        "kind": "investment",
+        "background": "12月8日公司发布截至10月31日财报；全年收入97.74亿美元、同比约增39%，其中Ansys贡献30.30亿美元。",
+        "metrics": [
+          {
+            "name": "第四财季收入",
+            "value": "26.12",
+            "unit": "亿美元",
+            "period": "FY2026 Q4",
+            "comparison": "上年同期22.55亿美元",
+            "basis": "actual",
+            "evidenceRefs": [
+              "s1"
+            ]
+          },
+          {
+            "name": "期末backlog",
+            "value": "约140",
+            "unit": "亿美元",
+            "period": "FY2026年末",
+            "comparison": "环比增加超过30亿美元",
+            "basis": "actual",
+            "evidenceRefs": [
+              "s1"
+            ]
+          },
+          {
+            "name": "全年收入指引",
+            "value": "111—112",
+            "unit": "亿美元",
+            "period": "FY2027",
+            "comparison": "中点维持投资者日指引",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Synopsys（SNPS，NASDAQ）｜EDA与设计IP",
+            "direction": "直接经营影响",
+            "reason": "公司为业绩披露主体；未据此确认任何新增客户关系。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：订单储备转为EDA订阅及IP收入，若费用增速受控，可改善利润和回款；成立条件是履约、收入确认及续约持续，而非仅有合同总额增长。",
+        "watchpoints": [
+          "FY2027首季收入能否达到28.25亿—28.75亿美元指引；backlog转化及原有业务增长。"
+        ],
+        "risks": [
+          "出口限制、客户延期及并购整合；GAAP与非GAAP盈利差异较大。"
+        ],
+        "evidence": [
+          {
+            "id": "s1",
+            "name": "Synopsys财报发布稿",
+            "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+            "supports": "业绩、订单储备、指引、NASDAQ代码及北京时间换算依据。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.prnewswire.com",
+        "original_url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+        "canonical_url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "6ef517095b3581365f4831d45113c344499d5f7841b572ecf80c4b742416a6ec",
+      "category": "ai_industry_chain",
+      "importance": 4,
+      "fact_summary": "Applied Digital于北京时间12月9日05:40宣布，子公司14.9亿美元高级担保票据已定价，票息8.500%、发行价为面值95.607%，预计12月11日前后交割。相较此前拟发行公告，新增为融资定价及成本条款，尚非资金到账。纳入24小时窗口。",
+      "analysis": "定价推进提高项目融资确定性，但折价发行和完工担保使资金成本及母公司追加投入成为现金流约束。",
+      "evidence_quote": "Applied Digital Announces Pricing of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1",
+      "details": {
+        "kind": "investment",
+        "background": "12月8日16:40 ET发布；资金拟用于Delta Forge 1的150 MW关键IT负载楼宇、偿还桥贷、项目账户及费用。",
+        "metrics": [
+          {
+            "name": "已定价票据本金",
+            "value": "14.9",
+            "unit": "亿美元",
+            "period": "2026年12月定价，2031年到期",
+            "comparison": "此前为拟发行",
+            "basis": "actual",
+            "evidenceRefs": [
+              "a1"
+            ]
+          },
+          {
+            "name": "票息及发行价",
+            "value": "8.500%；95.607%",
+            "unit": "年票息；面值比例",
+            "period": "本次融资",
+            "basis": "actual",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Applied Digital（APLD，NASDAQ）｜AI数据中心开发运营",
+            "direction": "项目融资推进",
+            "reason": "子公司为发行人，上市公司提供楼宇完工担保。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：交割后资金支持施工及桥贷偿还，项目按期交付才可转入租赁回款；折价、利息和完工追加资金会影响股东可得现金流，募集本金不能全部算作新增建设投入。",
+        "watchpoints": [
+          "实际交割、净募集金额、建设进度及完工担保资金调用。"
+        ],
+        "risks": [
+          "交割附条件；工程超支或延期可能增加母公司资金责任。"
+        ],
+        "evidence": [
+          {
+            "id": "a1",
+            "name": "Applied Digital票据定价公告",
+            "url": "https://www.globenewswire.com/news-release/2026/12/08/3417805/0/en/applied-digital-announces-pricing-of-1-49-billion-of-senior-secured-notes-to-fund-a-data-center-at-delta-forge-1.html",
+            "supports": "发布时间、定价条款、用途、交割预期及完工担保。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.globenewswire.com",
+        "original_url": "https://www.globenewswire.com/news-release/2026/12/08/3417805/0/en/applied-digital-announces-pricing-of-1-49-billion-of-senior-secured-notes-to-fund-a-data-center-at-delta-forge-1.html",
+        "canonical_url": "https://www.globenewswire.com/news-release/2026/12/08/3417805/0/en/applied-digital-announces-pricing-of-1-49-billion-of-senior-secured-notes-to-fund-a-data-center-at-delta-forge-1.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "7ed360259d91585ea06025fdabedb31a86c8bb1024144898241831cbf4b0d5d1",
+      "category": "ai_industry_chain",
+      "importance": 4,
+      "fact_summary": "Cerebras于12月7日宣布，与Scala达成巴西Tamboré园区推理基础设施部署协议，首期关键容量32.5 MW。新增为具名地点、合作方和部署规模，尚未披露上线日期、合同金额或已交付设备。原文无发布时刻，保守纳入72小时窗口。",
+      "analysis": "协议为推理服务海外扩张提供基础设施路径，商业价值仍取决于上线后的付费需求与利用率。",
+      "evidence_quote": "Scala Data Centers to Host Cerebras’ First AI Inference Deployment in Brazil",
+      "details": {
+        "kind": "investment",
+        "background": "公司称这是其首次巴西数据中心部署。此前披露约700 gross MW容量储备属于背景存量，不计为此次新增。",
+        "metrics": [
+          {
+            "name": "首期关键容量",
+            "value": "32.5",
+            "unit": "MW",
+            "period": "巴西首次部署计划，投运日未披露",
+            "comparison": "计划规模，非已投运容量",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "c1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Cerebras Systems（CBRS，NASDAQ）｜推理系统及云服务",
+            "direction": "海外部署扩张",
+            "reason": "原文确认其与Scala签署部署协议；未披露终端客户订单。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "c1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：园区空间与电力经设备安装转为可售推理容量，利用率和单位容量收入决定成本覆盖及回款；协议容量本身不能直接换算为收入。",
+        "watchpoints": [
+          "上线日期、设备安装验收、资本投入、付费客户及容量利用率。"
+        ],
+        "risks": [
+          "部署延期或需求不足会延后回款；合同金额与最低采购承诺未披露。"
+        ],
+        "evidence": [
+          {
+            "id": "c1",
+            "name": "Cerebras巴西部署公告",
+            "url": "https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil",
+            "supports": "协议、首期容量、地点、公司代码及部署性质。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.cerebras.ai",
+        "original_url": "https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil",
+        "canonical_url": "https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "2dccfdb80d255db600851cc1aa71fd3f3f47a7e1df273cac6761193153ae4909",
+      "category": "semiconductor",
+      "importance": 3,
+      "fact_summary": "GlobalFoundries于12月3日宣布新增55nm BCD Gen2和BCD-HV平台，覆盖AI数据中心供电。公司称BCD-HV已可通过新加坡工厂量产，BCD Gen2计划2027年中爬坡、2029年扩展至德国及美国。新增为工艺商业可用状态及生产路线，未披露订单或新增产能数量。原文无时刻，纳入7天补充窗口。",
+      "analysis": "供电工艺扩充提供设计导入机会，但缺乏客户与规模数据，尚不足以据此上调盈利预期。",
+      "evidence_quote": "BCD Gen2: A best-in-class power platform for connected and intelligent systems",
+      "details": {
+        "kind": "investment",
+        "background": "公司12月3日披露：Gen2面向负载点管理及智能功率级，HV面向高压转换、保护及48V基础设施，也覆盖其他终端市场。",
+        "metrics": [
+          {
+            "name": "BCD Gen2爬坡时间",
+            "value": "2027年中",
+            "unit": "计划时间",
+            "period": "新增55nm平台",
+            "comparison": "BCD-HV已可量产",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "GlobalFoundries（GFS，NASDAQ）｜电源管理晶圆代工",
+            "direction": "工艺组合扩充",
+            "reason": "公司直接披露平台及工厂路线；未确认具名客户供货。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：PDK导入需经过客户设计、流片及认证才能形成晶圆订单；收入和毛利取决于量产规模、ASP、良率及产能利用率，地域扩产则需额外投资。",
+        "watchpoints": [
+          "客户认证和量产订单、2027年爬坡、晶圆产能及资本投入。"
+        ],
+        "risks": [
+          "设计导入周期较长；AI需求占比未知，路线图可能延期。"
+        ],
+        "evidence": [
+          {
+            "id": "g1",
+            "name": "GlobalFoundries新增BCD平台公告",
+            "url": "https://gf.com/news-and-events/news/globalfoundries-expands-industry-leading-bcd-portfolio-with-new-high-density-high-efficiency-platforms-for-intelligent-power-and-mixed-signal-systems/",
+            "supports": "平台用途、商业可用状态、生产路线及NASDAQ代码。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "gf.com",
+        "original_url": "https://gf.com/news-and-events/news/globalfoundries-expands-industry-leading-bcd-portfolio-with-new-high-density-high-efficiency-platforms-for-intelligent-power-and-mixed-signal-systems/",
+        "canonical_url": "https://gf.com/news-and-events/news/globalfoundries-expands-industry-leading-bcd-portfolio-with-new-high-density-high-efficiency-platforms-for-intelligent-power-and-mixed-signal-systems/",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "9069fb9a1aec64dc82fb4a97b3e01c3e5bbc82617ee611cd861e2d3b976e5061",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "宾州DEP于12月4日宣布，与Amazon和QTS签署四份约束性数据中心协议。Amazon另承诺五年投入3亿美元帮助降低当地电费；指定项目须取得新增发电来源。新增为项目许可审查前置条件及成本义务落实，尚非获发建设许可。原文无时刻，纳入7天补充窗口。",
+      "analysis": "协议有助于推进许可审查，同时将电力及社区成本进一步内部化，项目回报仍取决于供电和建设进度。",
+      "evidence_quote": "Amazon and QTS will be subject to a $25,000-per-day penalty for any violation of their respective COAs.",
+      "details": {
+        "kind": "investment",
+        "background": "12月4日签署并披露：Amazon涉及Falls、Kline、Salem三处，QTS涉及Salem一处；四项目已获必要地方批准。",
+        "metrics": [
+          {
+            "name": "Amazon额外电费支持承诺",
+            "value": "3",
+            "unit": "亿美元",
+            "period": "五年",
+            "comparison": "额外承诺，非已支付金额",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "p1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Amazon（AMZN，NASDAQ）｜云数据中心业主",
+            "direction": "许可推进及成本增加",
+            "reason": "Amazon Data Services为政府公告具名签约主体。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "p1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：约束性协议满足州许可审查前置条件，但新增发电和基础设施成本须由开发商承担；许可、供电及建设完成后才能增加可用算力并形成收入。各项目AI负载占比未披露。",
+        "watchpoints": [
+          "州许可结果、Kline新增发电方案、实际付款及项目投运时间。"
+        ],
+        "risks": [
+          "协议不等于许可；供电延误或成本上升可能削弱项目回报。"
+        ],
+        "evidence": [
+          {
+            "id": "p1",
+            "name": "宾州DEP数据中心约束性协议公告",
+            "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+            "supports": "四份协议、签约方、许可条件、新增发电及五年资金承诺。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.pa.gov",
+        "original_url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "canonical_url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "f5f373e02f33990124e40c82132f1936f63d2f1c592e636a2649ccf9439aedb3",
+      "category": "ai_industry_chain",
+      "importance": 3,
+      "fact_summary": "Digital Realty于北京时间12月8日17:02宣布，签约购买德国Neuss约65英亩土地，规划三栋、合计最高264 MW的数据中心，支持AI及其他负载。首期预计2029年初开工、2031年提供容量。新增为土地收购协议，尚未交割、开工或签约出租；纳入24小时窗口。",
+      "analysis": "项目扩大长期开发储备，对近期收入贡献有限，投资回报需等待电力、预租及建设成本信息。",
+      "evidence_quote": "Digital Realty Expands Rhine-Ruhr Presence with Strategic Land Acquisition for New Data Center Campus",
+      "details": {
+        "kind": "investment",
+        "background": "12月8日04:02美东时间发布。卖方为Speira，收购附交割条件，土地价格及园区总投资未披露。",
+        "metrics": [
+          {
+            "name": "园区规划容量上限",
+            "value": "264",
+            "unit": "MW",
+            "period": "全园区规划；初始容量预计2031年可用",
+            "comparison": "非已出租或已投运容量",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Digital Realty（DLR，NYSE）｜数据中心业主及开发商",
+            "direction": "长期开发储备增加",
+            "reason": "公司为具名土地买方；未确认任何新增租户或设备供应商。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "investmentLogic": "推断：土地交割后，经供电、许可及建设转为可出租容量，预租与入住率决定租金回款；先期投入会早于运营现金流，不能将全部容量视为AI需求。",
+        "watchpoints": [
+          "土地交割、电力接入、预租率、总资本开支和首期容量。"
+        ],
+        "risks": [
+          "交割失败、建设延期或出租不足；AI负载占比及项目回报率未披露。"
+        ],
+        "evidence": [
+          {
+            "id": "d1",
+            "name": "Digital Realty德国土地收购公告",
+            "url": "https://www.globenewswire.com/fr/news-release/2026/12/08/3416961/0/en/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus.html",
+            "supports": "发布时间、收购协议、容量、负载范围及建设时间表。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.globenewswire.com",
+        "original_url": "https://www.globenewswire.com/fr/news-release/2026/12/08/3416961/0/en/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus.html",
+        "canonical_url": "https://www.globenewswire.com/fr/news-release/2026/12/08/3416961/0/en/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
