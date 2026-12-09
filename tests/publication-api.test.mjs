@@ -22,6 +22,7 @@ test("publication endpoints require admin auth and explicit matching approval; f
       AI_NEWS_HUB_GITHUB_TOKEN: token,
     }),
     {
+      now: fixture.now,
       githubAdapter: {
         async publish() {
           writes++;
@@ -96,7 +97,7 @@ test('template listing and report deletion require authentication and deletion r
   const dir = fixture.db.prepare('PRAGMA database_list').get().file.replace(/\/news.db$/, '');
   fixture.db.close();
   const token = 'test_only_0123456789_abcdefghijklmnop';
-  const app = buildServer(loadConfig({AI_NEWS_HUB_DATA_DIR:dir,AI_NEWS_HUB_ADMIN_TOKEN:token,AI_NEWS_HUB_LOG_LEVEL:'silent'}));
+  const app = buildServer(loadConfig({AI_NEWS_HUB_DATA_DIR:dir,AI_NEWS_HUB_ADMIN_TOKEN:token,AI_NEWS_HUB_LOG_LEVEL:'silent'}), {now: fixture.now});
   const headers={authorization:`Bearer ${token}`};
   try {
     assert.equal((await app.inject('/api/prompt-templates')).statusCode,401);
