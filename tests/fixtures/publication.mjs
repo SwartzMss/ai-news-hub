@@ -77,6 +77,8 @@ export function publicationFixture() {
   return {
     db,
     doc,
+    // Keep the fixture within the retention window when a test starts the Backend.
+    now: () => new Date(candidate.fetchedAt),
     close() {
       db.close();
       rmSync(dir, { recursive: true, force: true });

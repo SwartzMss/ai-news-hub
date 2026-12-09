@@ -9,7 +9,7 @@ const token='test_only_0123456789_abcdefghijklmnop';
 const headers={authorization:'Bearer '+token};
 function setup(githubAdapter){
  const fixture=publicationFixture();const dir=fixture.db.prepare('PRAGMA database_list').get().file.replace(/\/news.db$/,'');fixture.db.close();
- const app=buildServer(loadConfig({AI_NEWS_HUB_DATA_DIR:dir,AI_NEWS_HUB_ADMIN_TOKEN:token,AI_NEWS_HUB_LOG_LEVEL:'silent',...(githubAdapter?{AI_NEWS_HUB_GITHUB_REPOSITORY:'owner/archive',AI_NEWS_HUB_GITHUB_BRANCH:'reports',AI_NEWS_HUB_GITHUB_TOKEN:token}:{})}),{githubAdapter});
+ const app=buildServer(loadConfig({AI_NEWS_HUB_DATA_DIR:dir,AI_NEWS_HUB_ADMIN_TOKEN:token,AI_NEWS_HUB_LOG_LEVEL:'silent',...(githubAdapter?{AI_NEWS_HUB_GITHUB_REPOSITORY:'owner/archive',AI_NEWS_HUB_GITHUB_BRANCH:'reports',AI_NEWS_HUB_GITHUB_TOKEN:token}:{})}),{now: fixture.now,githubAdapter});
  const request=(method,url,payload)=>app.inject({method,url:'/api'+url,headers,payload});
  return {app,dir,request,async close(){await app.close();rmSync(dir,{recursive:true,force:true});}};
 }

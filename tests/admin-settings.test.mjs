@@ -110,7 +110,7 @@ test('missing encryption key fails startup without discarding settings or silent
 });
 test('changing GitHub destination through settings creates a separate publication identity',async()=>{
  const {publicationFixture}=await import('./fixtures/publication.mjs');const original=publicationFixture();const dir=original.db.prepare('PRAGMA database_list').get().file.replace(/\/news.db$/,'');original.db.close();let writes=0;
- const app=buildServer(loadConfig({AI_NEWS_HUB_DATA_DIR:dir,AI_NEWS_HUB_ADMIN_TOKEN:legacyToken,AI_NEWS_HUB_LOG_LEVEL:'silent',AI_NEWS_HUB_GITHUB_REPOSITORY:'owner/first',AI_NEWS_HUB_GITHUB_BRANCH:'reports',AI_NEWS_HUB_GITHUB_TOKEN:legacyToken}),{githubAdapter:{async publish(){writes++;return {sha:'a'.repeat(40),committedAt:'2026-11-03T00:00:00Z'};}}});const f={app};
+ const app=buildServer(loadConfig({AI_NEWS_HUB_DATA_DIR:dir,AI_NEWS_HUB_ADMIN_TOKEN:legacyToken,AI_NEWS_HUB_LOG_LEVEL:'silent',AI_NEWS_HUB_GITHUB_REPOSITORY:'owner/first',AI_NEWS_HUB_GITHUB_BRANCH:'reports',AI_NEWS_HUB_GITHUB_TOKEN:legacyToken}),{now: original.now,githubAdapter:{async publish(){writes++;return {sha:'a'.repeat(40),committedAt:'2026-11-03T00:00:00Z'};}}});const f={app};
  try{
   const status=(await get(f,'/news/reports/r/publication',legacyToken)).json();assert.equal((await post(f,'/news/reports/r/approve',{confirm:true,contentHash:status.contentHash},legacyToken)).statusCode,200);
   assert.equal((await post(f,'/news/reports/r/publish',{},legacyToken)).statusCode,200);
