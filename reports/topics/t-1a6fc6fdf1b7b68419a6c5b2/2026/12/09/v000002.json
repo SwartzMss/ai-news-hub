@@ -1,0 +1,706 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "ae375aa7-5d69-4bea-81cc-aad288579af5",
+  "report_date": "2026-12-09",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-12-09｜统计：2026-12-08 08:08:26—2026-12-09 08:08:26（北京时间；更新回溯至12月6日08:08:26）",
+  "collected_at": "2026-12-09T00:25:57.550Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-09T00:25:57.560Z",
+  "reviewed_content_sha256": "fd9a9b0e1a258facf6153fe1280449e3cddb74dfa2c5e51e381a9ac34076fcf9",
+  "items": [
+    {
+      "id": "bd44f9042e04c8a6c9952fbbc6c00058c25e4b4fdc9b025c623864ea1db0ec31",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "Agno 官方宣布，3.3.1加入MCP Tasks与工具调用中的补充输入，并修复用户隔离及调用中断处理。12月7日发行属于72小时回溯；相比此前收录的3.3.0，新增能力覆盖慢工具执行和多人身份边界。[项目仓库](https://github.com/agno-agi/agno)",
+      "analysis": "值得已有AgentOS部署评估：慢工具、交互输入与用户隔离都直接影响工作流可靠性。Tasks需要主动开启；部分Claude Code执行修复还要求重建沙箱镜像，升级不能只替换客户端依赖。",
+      "evidence_quote": "MCP interrupted and paused runs:",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "提供Agent与工作流运行框架，本次改进集中在MCP执行生命周期和身份隔离。",
+        "change": {
+          "summary": "正式发布3.3.1，加入MCP Tasks、elicitation及隔离修复；发行页显示12月7日，完整时间未提供。",
+          "version": "3.3.1",
+          "type": "release",
+          "evidenceRefs": [
+            "a1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "Tasks按客户端主动启用，等待超时或运行取消时发送tasks/cancel。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          },
+          {
+            "description": "elicitation处理器允许接受、拒绝或取消工具执行中的补充输入请求。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在多人Agent服务中执行耗时MCP工具并维持人员身份隔离。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "a2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "部分Claude Code修复需要重建沙箱镜像才能生效。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "a1",
+            "name": "Agno 3.3.1发行公告",
+            "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.1",
+            "supports": "正式发行、页面日期、MCP新增能力与升级限制"
+          },
+          {
+            "id": "a2",
+            "name": "Agno LICENSE",
+            "url": "https://github.com/agno-agi/agno/blob/main/LICENSE",
+            "supports": "Apache-2.0授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/agno-agi/agno/releases/tag/v3.3.1",
+        "canonical_url": "https://github.com/agno-agi/agno/releases/tag/v3.3.1",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "3113b966f9473d7b65b64535bfb2415ae848262e74da8cd43394fccda6ff2776",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "OpenCLI 官方仓库称，它将网站操作封装为CLI，通过已登录Chrome提供导航、点击、填表、提取和截图，并结合站点适配器与通用浏览器操作。本次作为discovery收录；2.0.3发行页提供近期维护线索，适合网页工具调用。[项目仓库](https://github.com/jackwener/OpenCLI)",
+      "analysis": "对需要复用登录态、反复操作固定网站的Agent流程有参考价值。站点适配器能减少调用方组织操作步骤的工作，但网页结构和登录流程变化仍可能影响可靠性，需要针对目标网站验证。",
+      "evidence_quote": "Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "把登录态网页操作暴露为CLI接口，供人和Agent组织浏览器自动化。",
+        "technical": [
+          {
+            "description": "同时提供内置站点适配器与通用浏览器操作原语。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          },
+          {
+            "description": "通过浏览器扩展连接已登录Chrome会话。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "让Agent提取登录后页面内容，或执行重复的网页表单操作。",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "o3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "2.0.3发行页显示11月7日，包含扩展连接、键盘输入和窗口恢复修复；完整日期未提供。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "o2"
+            ]
+          },
+          {
+            "description": "适合固定站点自动化，但目标页面仍需单独验证。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "o1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "o1",
+            "name": "OpenCLI官方仓库",
+            "url": "https://github.com/jackwener/OpenCLI",
+            "supports": "项目能力、会话复用和浏览器接口"
+          },
+          {
+            "id": "o2",
+            "name": "OpenCLI 2.0.3发行公告",
+            "url": "https://github.com/jackwener/OpenCLI/releases/tag/v2.0.3",
+            "supports": "维护线索及修复内容"
+          },
+          {
+            "id": "o3",
+            "name": "OpenCLI LICENSE",
+            "url": "https://github.com/jackwener/OpenCLI/blob/main/LICENSE",
+            "supports": "Apache-2.0授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/jackwener/OpenCLI",
+        "canonical_url": "https://github.com/jackwener/OpenCLI",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "99713f800245d4f8d5c5949ebe078d25a4e13b2e8a34b7e83960d5ea982bcea2",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "bottom 官方仓库称，它在终端集中展示CPU、内存、网络和磁盘活动，并支持进程搜索、排序及树形查看。本次作为Rust系统工具discovery收录；12月6日nightly提供近期维护证据，其中Intel GPU显存采集仍应按开发版能力理解。[项目仓库](https://github.com/ClementTsang/bottom)",
+      "analysis": "适合通过SSH观察服务器资源和定位异常进程，可配置布局方便针对不同任务组织信息。它提供系统观察入口；需要调用栈或分配来源时，仍需配合专门的Profiler。",
+      "evidence_quote": "A customizable cross-platform graphical process/system monitor for the terminal.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "以可配置终端界面观察系统资源和进程状态。",
+        "technical": [
+          {
+            "description": "以时间序列组件展示CPU、内存、网络及磁盘数据。",
+            "evidenceRefs": [
+              "b1"
+            ]
+          },
+          {
+            "description": "进程组件支持搜索、排序和树形模式，界面布局及列可配置。",
+            "evidenceRefs": [
+              "b1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在远程终端观察资源变化并查找高占用进程。",
+            "evidenceRefs": [
+              "b1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码",
+          "evidenceRefs": [
+            "b3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "2026-12-06 nightly增加Linux Intel GPU显存采集，属于预发布构建。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "b2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "b1",
+            "name": "bottom官方仓库",
+            "url": "https://github.com/ClementTsang/bottom",
+            "supports": "系统观察、进程管理与配置能力"
+          },
+          {
+            "id": "b2",
+            "name": "bottom发行列表",
+            "url": "https://github.com/ClementTsang/bottom/releases",
+            "supports": "2026年12月nightly维护证据及预发布状态"
+          },
+          {
+            "id": "b3",
+            "name": "bottom LICENSE",
+            "url": "https://github.com/ClementTsang/bottom/blob/main/LICENSE",
+            "supports": "MIT授权"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/ClementTsang/bottom",
+        "canonical_url": "https://github.com/ClementTsang/bottom",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "606b3df7c36dfdeccb8802f8fbaf2c3fcfe8ff031cf2f4ba2128ac4a38fbf0d3",
+      "category": "ai",
+      "importance": 3,
+      "fact_summary": "iroh-live 官方仓库称，它通过iroh与Media over QUIC传送实时音视频，让视频码率档位和音轨分别使用QUIC流，并由播放器选择可承载的画质。本次作为媒体工具discovery收录；12月2日开发构建提供维护证据，项目仍为早期技术预览。[项目仓库](https://github.com/n0-computer/iroh-live)",
+      "analysis": "适合设备直播、远程摄像头及应用内音视频传输原型。音轨与视频分流的设计值得关注，但官方明确提示API频繁变化，当前更适合技术验证，接入时需要固定提交并评估升级成本。",
+      "evidence_quote": "Real-time audio and video over iroh, written in Rust.",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "提供基于iroh的实时音视频库、命令行工具及浏览器媒体中继。",
+        "technical": [
+          {
+            "description": "采用Media over QUIC，各视频档位和音轨使用独立QUIC流。",
+            "evidenceRefs": [
+              "m1"
+            ]
+          },
+          {
+            "description": "播放器按链路条件选择视频档位并保持音画同步。",
+            "evidenceRefs": [
+              "m1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "发布摄像头或屏幕画面，并在另一设备或浏览器观看。",
+            "evidenceRefs": [
+              "m1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "项目代码的可选授权之一；README另提供MIT选项",
+          "evidenceRefs": [
+            "m1",
+            "m3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方标注早期技术预览、API可能频繁变化，且尚未发布到crates.io。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "m1"
+            ]
+          },
+          {
+            "description": "滚动构建标注2026-12-02 20:20 UTC；该时间不代表首次发布。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "m2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "m1",
+            "name": "iroh-live官方仓库",
+            "url": "https://github.com/n0-computer/iroh-live",
+            "supports": "传输机制、使用场景及预览状态"
+          },
+          {
+            "id": "m2",
+            "name": "iroh-live开发构建",
+            "url": "https://github.com/n0-computer/iroh-live/releases",
+            "supports": "明确构建时间及滚动发行说明"
+          },
+          {
+            "id": "m3",
+            "name": "iroh-live Apache授权文件",
+            "url": "https://github.com/n0-computer/iroh-live/blob/main/LICENSE-APACHE",
+            "supports": "Apache-2.0授权选项"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/n0-computer/iroh-live",
+        "canonical_url": "https://github.com/n0-computer/iroh-live",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "031efb1b26cfce53ee518cc1e659e8a3cc5c8561b9ac56e0c0f2b9b9f9191033",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "Semgrep 官方仓库称，它通过接近源码语法的规则执行多语言静态分析，用于搜索缺陷变体和落实代码检查策略。本次作为安全工具discovery收录；12月2日的1.188.0提供近期维护证据，涉及模式匹配、语言解析及基线扫描修复。[项目仓库](https://github.com/semgrep/semgrep)",
+      "analysis": "适合将团队已知的危险代码模式写成规则并接入CI，尤其适用于重复缺陷排查。需要区分社区引擎和商业分析能力，并结合实际代码评估规则覆盖范围与误报，不能把扫描通过理解为没有漏洞。",
+      "evidence_quote": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "使用代码模式规则搜索缺陷变体，支持多语言静态检查。",
+        "technical": [
+          {
+            "description": "规则模式接近目标源码语法，支持结构化代码匹配。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          },
+          {
+            "description": "1.188.0改进列表、数组和元组中的可变长度匹配及多种语言解析。",
+            "evidenceRefs": [
+              "s2"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "将项目特定的危险调用模式加入代码审查和CI检查。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "LGPL-2.1",
+          "scope": "官方开源仓库；不据此覆盖Pro服务或独立规则集",
+          "evidenceRefs": [
+            "s1",
+            "s3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "发行说明明确标注1.188.0日期为2026-12-02，作为维护证据，不作为本日更新。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "s2"
+            ]
+          },
+          {
+            "description": "采用前应验证规则质量，并区分开源与商业能力。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "s1",
+              "s2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "s1",
+            "name": "Semgrep官方仓库",
+            "url": "https://github.com/semgrep/semgrep",
+            "supports": "静态分析定位与开源项目说明"
+          },
+          {
+            "id": "s2",
+            "name": "Semgrep 1.188.0发行公告",
+            "url": "https://github.com/semgrep/semgrep/releases/tag/v1.188.0",
+            "supports": "明确日期、维护内容及Pro能力区分"
+          },
+          {
+            "id": "s3",
+            "name": "Semgrep LICENSE",
+            "url": "https://github.com/semgrep/semgrep/blob/develop/LICENSE",
+            "supports": "LGPL-2.1授权文本"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/semgrep/semgrep",
+        "canonical_url": "https://github.com/semgrep/semgrep",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "5b7b57ce0c9b2edfa784b6f6884a019352f7554d8563a9fe6026bb59177ed91c",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "Tracy 官方仓库称，它结合插桩和采样观察CPU、GPU、内存分配、锁与上下文切换，可用于应用热点及并发等待排查。本次作为性能工具discovery收录；10月23日官方主分支CI记录提供近90天维护证据。[项目仓库](https://github.com/wolfpld/tracy)",
+      "analysis": "适合需要把帧耗时、锁竞争和分配活动放到同一时间线上分析的应用。Linux附加采样降低了接入门槛，但符号信息和系统采样权限会影响结果完整性，不能据工具输出直接推导跨机器性能结论。",
+      "evidence_quote": "Tracy Profiler",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "把帧、采样、锁与分配等性能信息组织为可交互分析的时间线。",
+        "technical": [
+          {
+            "description": "结合插桩与采样，支持CPU、GPU、内存分配及锁分析。",
+            "evidenceRefs": [
+              "t1"
+            ]
+          },
+          {
+            "description": "0.15公告介绍Linux进程附加采样与死锁检测；采样质量受调试信息影响。",
+            "evidenceRefs": [
+              "t2"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "分析实时应用的帧耗时、线程等待和分配行为。",
+            "evidenceRefs": [
+              "t1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "BSD-3-Clause",
+          "scope": "Tracy项目代码",
+          "evidenceRefs": [
+            "t3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方CI记录显示2026-10-23主分支提交构建成功，提供近90天维护证据。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "t4"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "t1",
+            "name": "Tracy官方仓库",
+            "url": "https://github.com/wolfpld/tracy",
+            "supports": "混合Profiler与分析对象"
+          },
+          {
+            "id": "t2",
+            "name": "Tracy 0.15发行公告",
+            "url": "https://github.com/wolfpld/tracy/releases/tag/v0.15.0",
+            "supports": "进程附加采样、死锁检测及运行限制"
+          },
+          {
+            "id": "t3",
+            "name": "Tracy LICENSE",
+            "url": "https://github.com/wolfpld/tracy/blob/master/LICENSE",
+            "supports": "BSD三条款授权"
+          },
+          {
+            "id": "t4",
+            "name": "Tracy官方macOS工作流",
+            "url": "https://github.com/wolfpld/tracy/actions/workflows/macos.yml",
+            "supports": "2026年10月主分支维护记录"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/wolfpld/tracy",
+        "canonical_url": "https://github.com/wolfpld/tracy",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "2d359de35136215cb04740bef924b33d436226d22cbd6220a494f8843332f2d9",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "IRPC 官方仓库称，它为iroh提供流式RPC，支持远端传输、进程内通道、Stream/Sink转换和请求宏。本次作为P2P应用组件discovery收录；官方组织列表显示12月8日更新，该维护活动不作为新功能发布报道。[项目仓库](https://github.com/n0-computer/irpc)",
+      "analysis": "适合已使用iroh、希望把节点服务组织为请求和流式接口的Rust应用。可配置传输层有利于复用通信接口，但选型仍需结合实际服务验证取消、背压和版本兼容语义，本轮没有进行运行测试。",
+      "evidence_quote": "A streaming rpc system for iroh",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "为iroh应用组织流式RPC与进程内通信接口。",
+        "technical": [
+          {
+            "description": "rpc与iroh功能开关分别控制远端传输；关闭rpc时只保留进程内通道。",
+            "evidenceRefs": [
+              "i1"
+            ]
+          },
+          {
+            "description": "提供通道到Stream/Sink的转换，以及rpc_requests宏。",
+            "evidenceRefs": [
+              "i1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为已有iroh节点实现请求接口及连续数据流。",
+            "evidenceRefs": [
+              "i1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "项目代码的可选授权之一；README另提供MIT选项",
+          "evidenceRefs": [
+            "i1",
+            "i3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "官方组织列表显示2026-12-08更新，作为维护线索，不推断具体功能已经发布。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "i2"
+            ]
+          },
+          {
+            "description": "更适合已有iroh技术栈的应用，采用前需核对服务所需的流控制语义。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "i1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "i1",
+            "name": "IRPC官方仓库",
+            "url": "https://github.com/n0-computer/irpc",
+            "supports": "流式RPC、功能开关、宏及可选授权"
+          },
+          {
+            "id": "i2",
+            "name": "number zero官方组织列表",
+            "url": "https://github.com/n0-computer",
+            "supports": "IRPC于2026年12月8日更新的维护线索"
+          },
+          {
+            "id": "i3",
+            "name": "IRPC Apache授权文件",
+            "url": "https://github.com/n0-computer/irpc/blob/main/LICENSE-APACHE",
+            "supports": "Apache-2.0授权选项"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/n0-computer/irpc",
+        "canonical_url": "https://github.com/n0-computer/irpc",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "e1f683607b113ef4a4cdedfa595f54a692e7ea6efd19f7f238e680f10074270e",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "iroh-gossip 官方仓库称，它基于HyParView和PlumTree，在订阅同一主题的节点间传播消息，并将协议状态机与网络层分离。本次作为P2P组件discovery收录；11月16日的0.103.0提供维护证据，可用于节点通知和协作消息分发。[项目仓库](https://github.com/n0-computer/iroh-gossip)",
+      "analysis": "适合已采用iroh、需要主题消息广播的应用，可以减少自行组织节点拓扑和传播逻辑的工作。协议内部接口带有实验性标记，近期版本也包含破坏性变更，接入时应明确依赖的API边界。",
+      "evidence_quote": "The protocol implementation is a state machine without any IO.",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "为iroh应用提供按主题组织的节点间消息传播。",
+        "technical": [
+          {
+            "description": "使用基于HyParView与PlumTree的广播树传播主题消息。",
+            "evidenceRefs": [
+              "g1"
+            ]
+          },
+          {
+            "description": "协议状态机与网络层分离，网络部分运行在iroh连接上。",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "在P2P协作应用中广播状态变化或节点通知。",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Apache-2.0",
+          "scope": "项目代码的可选授权之一；README另提供MIT选项",
+          "evidenceRefs": [
+            "g1",
+            "g3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "Changelog明确标注0.103.0日期为2026-11-16，并列出API破坏性变更。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "g2"
+            ]
+          },
+          {
+            "description": "协议内部接口标注为实验性，可能在任意发行中变化。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "g1",
+            "name": "iroh-gossip官方仓库",
+            "url": "https://github.com/n0-computer/iroh-gossip",
+            "supports": "核心机制、接口边界及可选授权"
+          },
+          {
+            "id": "g2",
+            "name": "iroh-gossip官方Changelog",
+            "url": "https://raw.githubusercontent.com/n0-computer/iroh-gossip/main/CHANGELOG.md",
+            "supports": "明确维护日期和兼容性变化"
+          },
+          {
+            "id": "g3",
+            "name": "iroh-gossip Apache授权文件",
+            "url": "https://github.com/n0-computer/iroh-gossip/blob/main/LICENSE-APACHE",
+            "supports": "Apache-2.0授权选项"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/n0-computer/iroh-gossip",
+        "canonical_url": "https://github.com/n0-computer/iroh-gossip",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
