@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "51b26643-d4f6-435c-a7ef-3e46923e697f",
+  "report_date": "2026-12-09",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月9日",
+  "collected_at": "2026-12-09T00:22:33.162Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-09T00:22:33.172Z",
+  "reviewed_content_sha256": "2696f387ee99f1758edf27127374fe70d02ddc9a8137bba5866d8a4ebae783b8",
+  "items": [
+    {
+      "id": "598468ee8a562355d847e398f7a930e7a5b014f9388073461262da1e65fa2a81",
+      "category": "social_event",
+      "importance": 4,
+      "fact_summary": "中国驻日本大使馆12月8日通报，一名61岁中国籍女性12月3日在横滨购物途中遭陌生男子尾随殴打，造成严重颅脑损伤，嫌疑人被警方当场控制。使馆表示，已第一时间向当地警方提出交涉，要求依法严惩施暴者，并再次提醒在日中国公民注意人身安全。",
+      "analysis": null,
+      "evidence_quote": "中国公民横滨遇袭 驻日本大使馆再次提醒在日中国公民注意人身安全",
+      "details": {
+        "kind": "news",
+        "background": "袭击发生于12月3日的日本横滨桥通商店街，12月8日使馆公开通报了案件情况及交涉立场。",
+        "keyFacts": [
+          {
+            "name": "受害者情况",
+            "value": "61岁中国籍女性，被殴打至严重颅脑损伤并送医抢救。",
+            "period": "2026-12-03",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "嫌疑人情况",
+            "value": "被日本警方当场控制。",
+            "period": "2026-12-03",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-03",
+            "precision": "date",
+            "event": "受害者在横滨桥通商店街购物途中遇袭。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "time": "2026-12-08",
+            "precision": "date",
+            "event": "中国驻日本大使馆发布通报，披露交涉情况并作出安全提醒。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "中国驻日本大使馆",
+            "statement": "要求日方依法严惩施暴者，切实保护在日中国公民生命财产安全。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "通报未披露袭击动机及受害者后续伤情。"
+        ],
+        "watchpoints": [
+          "受害者救治情况与日方案件处理进展。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "中国驻日本大使馆通报",
+            "url": "https://jp.china-embassy.gov.cn/zytz_0/202612/t20261208_12075150.htm",
+            "supports": "遇袭经过、伤情、嫌疑人被控制及使馆交涉立场。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "jp.china-embassy.gov.cn",
+        "original_url": "https://jp.china-embassy.gov.cn/zytz_0/202612/t20261208_12075150.htm",
+        "canonical_url": "https://jp.china-embassy.gov.cn/zytz_0/202612/t20261208_12075150.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "7d179ff0af950697434e9ea5a63652369b66cc16eb8e979de2bc545a5c79a7d5",
+      "category": "social_event",
+      "importance": 4,
+      "fact_summary": "据读特客户端12月8日报道，针对考生质疑珞研教育考前题库与国家电网招聘笔试真题高度重合，国家电网总部纪委相关工作人员当天表示，已接到相关情况反馈，相关部门已经介入调查。目前尚无泄题调查结论。",
+      "analysis": null,
+      "evidence_quote": "国家电网招聘笔试被指涉嫌泄题？公司总部纪委：相关部门已介入调查",
+      "details": {
+        "kind": "news",
+        "background": "国家电网2027届高校毕业生第一批招聘笔试于12月6日举行。考生反映培训机构考前资料与部分试题高度重合，相关指控仍待调查。",
+        "keyFacts": [
+          {
+            "name": "调查进展",
+            "value": "国家电网总部纪委工作人员向记者表示，相关部门已介入调查。",
+            "period": "2026-12-08",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-06",
+            "precision": "date",
+            "event": "国家电网2027届高校毕业生第一批招聘笔试举行。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "time": "2026-12-08",
+            "precision": "date",
+            "event": "公司总部纪委工作人员回应称已接到反馈，相关部门正在办理。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "国家电网总部纪委相关工作人员",
+            "statement": "相关部门已经介入调查，有结果将第一时间对外公布。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "是否存在泄题、涉及范围及责任主体尚无调查结论。"
+        ],
+        "watchpoints": [
+          "调查结果及后续考试安排。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "读特客户端报道（澎湃新闻刊载）",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34654865?commTag=true",
+            "supports": "考试背景、考生质疑及12月8日纪委工作人员的调查回应。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.thepaper.cn",
+        "original_url": "https://www.thepaper.cn/newsDetail_forward_34654865?commTag=true",
+        "canonical_url": "https://www.thepaper.cn/newsDetail_forward_34654865?commTag=true",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "b9a3ba33ba37b9f3da63bf4026634f3245b7387c91358fe871f407f8f9f2b49e",
+      "category": "gaming",
+      "importance": 3,
+      "fact_summary": "据GAME Watch及IT之家12月8日报道，Visual Arts当天公布讣告，旗下Key品牌创作者麻枝准已于11月28日去世，周岁51岁。讣告称，葬礼已由近亲参加举行，之后计划举办告别会，具体时间和地点另行通知。麻枝准曾参与《AIR》《CLANNAD》等作品的剧本及音乐创作。",
+      "analysis": null,
+      "evidence_quote": "麻枝 准氏が逝去。「CLANNAD」などを手掛けたKey所属のクリエイター",
+      "details": {
+        "kind": "news",
+        "background": "麻枝准是Key品牌的剧本与音乐创作者，参与过《Kanon》《AIR》《CLANNAD》及《炽焰天穹》等作品。",
+        "keyFacts": [
+          {
+            "name": "讣告公布日期",
+            "value": "2026-12-08",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          },
+          {
+            "name": "去世日期",
+            "value": "2026-11-28",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "Visual Arts",
+            "statement": "葬礼已遵照逝者及家属意愿由近亲参加举行，告别会详情将在确定后公布。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e2"
+            ]
+          }
+        ],
+        "watchpoints": [
+          "告别会具体安排。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "GAME Watch讣告报道",
+            "url": "https://game.watch.impress.co.jp/docs/news/2162933.html",
+            "supports": "去世日期、创作经历及告别会计划。"
+          },
+          {
+            "id": "e2",
+            "name": "IT之家报道及Visual Arts讣告译文",
+            "url": "https://m.ithome.com/html/1038705.htm",
+            "supports": "12月8日公布消息、周岁年龄及葬礼安排。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "game.watch.impress.co.jp",
+        "original_url": "https://game.watch.impress.co.jp/docs/news/2162933.html",
+        "canonical_url": "https://game.watch.impress.co.jp/docs/news/2162933.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c473052573d70d730bbea16260b03da99eefaaf585b0735d19444089d0b50bc0",
+      "category": "finance_consumption",
+      "importance": 3,
+      "fact_summary": "据中新经纬12月8日采访，小鹏客服表示，图灵AI智驾预计2027年第二季度起向新购车用户提供订阅收费，价格尚未公布，此前购车及下订用户权益不变。蔚来客服称，ES6的NOP+按月订阅为380元，已有买断权益用户无需重复付费；理想客服表示，在售车型高阶辅助驾驶目前免费，尚未收到收费通知。",
+      "analysis": "各品牌的免费范围、买断权益和订阅条件存在差异。消费者比较成本时，需要结合具体车型、购车批次与已有权益，不能将单一收费口径套用于全部用户。",
+      "evidence_quote": "小鹏、蔚来、比亚迪、问界、理想，回应“智驾收费”",
+      "details": {
+        "kind": "news",
+        "background": "辅助驾驶功能存在随车提供、选装买断及按月订阅等不同安排。12月8日，中新经纬就收费细则和老用户权益采访多家车企客服。",
+        "keyFacts": [
+          {
+            "name": "小鹏订阅计划",
+            "value": "预计2027年第二季度起面向新购车用户开放，具体价格未公布。",
+            "period": "2026-12-08客服回应",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "蔚来ES6 NOP+订阅费用",
+            "value": "380",
+            "unit": "元/月",
+            "period": "2026-12-08客服回应",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "小鹏汽车客服",
+            "statement": "订阅服务上线前已购车、已下订用户的智驾权益维持不变。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "actor": "蔚来客服",
+            "statement": "已有智驾全配包买断权益的用户无需再按月付费，基础辅助驾驶保持免费。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "actor": "理想汽车客服",
+            "statement": "所有在售车型的高阶智驾功能目前免费开放，暂未收到开启收费的通知。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "小鹏订阅价格和具体细则尚未公布；各车型最终权益需以正式文件为准。"
+        ],
+        "watchpoints": [
+          "正式订阅方案、合同条款及老用户权益安排。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "中新经纬对多家车企客服的采访",
+            "url": "https://www.jwview.com/jingwei/12-08/699904.shtml",
+            "supports": "12月8日各品牌客服关于收费模式、价格及用户权益的回应。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.jwview.com",
+        "original_url": "https://www.jwview.com/jingwei/12-08/699904.shtml",
+        "canonical_url": "https://www.jwview.com/jingwei/12-08/699904.shtml",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "f4be5a1aa78775d87fa60d900ba965774558f164e0daf1907b1ee5a76179835b",
+      "category": "entertainment",
+      "importance": 3,
+      "fact_summary": "据Kstyle12月8日报道，ADOR当天宣布NewJeans后续活动计划：Haerin与Hyein预计于2027年上半年通过NewJeans新专辑回归，Minji将开展演艺活动，Hanni继续个人歌手活动。公司同时表示，仍保留四名成员未来以NewJeans身份共同活动的可能性。",
+      "analysis": null,
+      "evidence_quote": "ADORが8日、公式SNSを通じて、NewJeansの今後の活動計画を発表した。",
+      "details": {
+        "kind": "news",
+        "background": "NewJeans此前与所属公司ADOR发生专属合约争议。此次公告明确了四名成员接下来的团体及个人活动方向。",
+        "keyFacts": [
+          {
+            "name": "Haerin与Hyein",
+            "value": "计划通过NewJeans新专辑回归。",
+            "period": "2027年上半年",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "Minji与Hanni",
+            "value": "Minji开展演艺活动，Hanni继续个人歌手活动。",
+            "period": "12月8日公布的后续计划",
+            "nature": "statement",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ADOR",
+            "statement": "仍保留Minji、Hanni、Haerin、Hyein未来以NewJeans身份共同活动的可能性。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "新专辑具体发行日期及四人共同活动安排尚未确定。"
+        ],
+        "watchpoints": [
+          "新专辑发行安排及成员个人项目。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Kstyle关于ADOR活动计划的报道",
+            "url": "https://kstyle.com/article.ksn?articleNo=2287358",
+            "supports": "12月8日公告、成员活动分工及未来共同活动的可能性。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "kstyle.com",
+        "original_url": "https://kstyle.com/article.ksn?articleNo=2287358",
+        "canonical_url": "https://kstyle.com/article.ksn?articleNo=2287358",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "c36c0336890c3040cc9d9ee38d630fcf5fa635fe7dc0c8043254242b97dd63fc",
+      "category": "entertainment",
+      "importance": 2,
+      "fact_summary": "据界面新闻12月8日报道，演员宋祖儿已将各平台账号改回本名孙凡清。当天网剧《新聊斋》定档并发布角色海报，她饰演的“姥姥”一角也使用孙凡清署名。",
+      "analysis": null,
+      "evidence_quote": "演员宋祖儿全平台账号改回本名孙凡清",
+      "details": {
+        "kind": "news",
+        "background": "孙凡清此前使用艺名宋祖儿，此次新剧角色海报及账号名称均改用本名。",
+        "keyFacts": [
+          {
+            "name": "角色海报署名",
+            "value": "《新聊斋》“姥姥”角色海报使用孙凡清署名。",
+            "period": "2026-12-08",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "账号更名",
+            "value": "各平台账号已改回本名孙凡清。",
+            "period": "截至2026-12-08报道发布",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "报道未说明更名原因。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "界面新闻报道（新浪新闻刊载）",
+            "url": "https://news.sina.com.cn/c/2026-12-08/doc-inkcmecq6083282.shtml",
+            "supports": "账号更名及12月8日《新聊斋》角色海报署名变化。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "news.sina.com.cn",
+        "original_url": "https://news.sina.com.cn/c/2026-12-08/doc-inkcmecq6083282.shtml",
+        "canonical_url": "https://news.sina.com.cn/c/2026-12-08/doc-inkcmecq6083282.shtml",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
