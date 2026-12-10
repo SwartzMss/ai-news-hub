@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-88b97a2bbe7ff58573a6a061",
+    "name": "每日科技投资简报"
+  },
+  "report_id": "e7c2f75d-8261-4542-93fb-48e0f22fbbc4",
+  "report_date": "2026-12-10",
+  "channel": "opensource",
+  "version": 3,
+  "title": "每日科技投资简报｜2026年12月10日｜截至北京时间08:09",
+  "collected_at": "2026-12-10T00:21:01.274Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-10T00:21:01.284Z",
+  "reviewed_content_sha256": "9334b1e32378a4cbf324d50c629db687ea61ed9177e4846d7c643e8d7ec7d94d",
+  "items": [
+    {
+      "id": "01f04d384fe84af0850912d2e657de7efdec1c753560221932ecc74ec0dae2ac",
+      "category": "optical_communications",
+      "importance": 4,
+      "fact_summary": "GlobalFoundries于12月9日宣布，与美国商务部完成硅光研发资助最终协议，可在五年内按指定里程碑获得最高3亿美元，用于建立美国光子技术中心、推进硅光及先进封装。商务部同日原文确认最终资助签署。新增为最终协议，尚非资金全部到账、客户订单或CPO量产。原文未列发布时刻，保守纳入72小时窗口。",
+      "analysis": "资助可能降低硅光商业化的资金负担，但对盈利的实质贡献仍须等待制造能力、客户认证和量产收入兑现。",
+      "evidence_quote": "Department of Commerce Announces Finalization of CHIPS R&D Award with GlobalFoundries",
+      "details": {
+        "kind": "investment",
+        "background": "公司将项目定位于支持AI及高性能计算的光连接，推进近封装与共封装光学走向大批量制造；公告未提供量产日期。",
+        "metrics": [
+          {
+            "name": "里程碑研发资助上限",
+            "value": "3",
+            "unit": "亿美元",
+            "period": "协议规定的五年期间",
+            "comparison": "已签最终协议；按里程碑拨付，并非已收现金",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "GlobalFoundries（GFS，NASDAQ）：硅光制造平台及先进封装",
+            "direction": "研发资金与商业化能力获得支持",
+            "reason": "公司为协议接受方，商务部独立公告确认资助签署。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "investmentLogic": "资助按里程碑拨付可分担研发现金投入；若工艺、封装及客户认证完成，才可能转化为制造订单和收入。公告不足以估算近期利润增量。",
+        "watchpoints": [
+          "实际拨款、项目自筹投入与里程碑完成情况。",
+          "硅光工艺可用性、客户认证及量产时间表。"
+        ],
+        "risks": [
+          "拨款附条件；研发延迟、良率或成本不达标可能推迟商业回报。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "GlobalFoundries硅光资助最终协议公告",
+            "url": "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/",
+            "supports": "最终协议、五年资助期、里程碑条件及技术用途。"
+          },
+          {
+            "id": "e2",
+            "name": "美国商务部确认GlobalFoundries最终研发资助",
+            "url": "https://www.nist.gov/system/files/documents/2026/12/09/DOC%20PR%20-%20GF%20SiP%20(12.8.2026)_vF.pdf",
+            "supports": "政府确认最高3亿美元最终资助及光子技术中心用途。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "gf.com",
+        "original_url": "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/",
+        "canonical_url": "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "5d37380e54e6514e757f6ba669a11d123638ac45767dde881c047483a9d1e6d1",
+      "category": "semiconductor",
+      "importance": 4,
+      "fact_summary": "SEMI于北京时间12月9日09:00发布年末预测：2026年全球半导体制造设备销售额预计1,820亿美元，同比增长35.1%；2027年预计2,400亿美元。2026年晶圆厂设备预测从年中的1,439亿美元上调至1,567亿美元。新增为机构预测上修，区别于此前已收录的第三季度设备账单统计；并非实际订单或设备公司指引。纳入24小时窗口。",
+      "analysis": "预测上修支持先进逻辑和存储设备需求延续的判断，但行业投资增长向具体厂商盈利传导仍取决于份额、设备验收及区域限制。",
+      "evidence_quote": "Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028, SEMI Reports",
+      "details": {
+        "kind": "investment",
+        "background": "SEMI将上修归因于先进DRAM和领先逻辑投资增强；其预测汇集设备供应商信息及协会数据库。",
+        "metrics": [
+          {
+            "name": "全球半导体制造设备销售额",
+            "value": "1820",
+            "unit": "亿美元",
+            "period": "2026年全年",
+            "comparison": "同比增长35.1%",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "晶圆厂设备销售额",
+            "value": "1567",
+            "unit": "亿美元",
+            "period": "2026年全年",
+            "comparison": "年中预测1439亿美元；本次上修128亿美元",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "全球半导体制造设备销售额",
+            "value": "2400",
+            "unit": "亿美元",
+            "period": "2027年全年",
+            "basis": "estimate",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "应用材料（AMAT，NASDAQ）：半导体制造设备",
+            "direction": "潜在需求支撑",
+            "reason": "前道设备投资扩张可能扩大可服务市场；该报告未确认公司新增订单。",
+            "relationship": "potential",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "泛林集团（LRCX，NASDAQ）：刻蚀与沉积设备",
+            "direction": "潜在需求支撑",
+            "reason": "先进存储投资可能增加工艺设备需求；行业预测不等于公司收入指引。",
+            "relationship": "potential",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "芯片制造商扩产和工艺迁移增加设备采购，只有转化为厂商订单、交付与验收，才形成收入及现金流；市场预期应与各家公司后续指引比较。",
+        "watchpoints": [
+          "设备商新增订单、交付周期及客户资本开支兑现。"
+        ],
+        "risks": [
+          "预测可能下修；出口限制、项目延期或份额变化可使公司表现偏离行业增长。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "SEMI年末半导体设备市场预测",
+            "url": "https://www.prnewswire.com/news-releases/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028-semi-reports-302959902.html",
+            "supports": "设备销售预测、晶圆厂设备预测上修、需求驱动及发布时间。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.prnewswire.com",
+        "original_url": "https://www.prnewswire.com/news-releases/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028-semi-reports-302959902.html",
+        "canonical_url": "https://www.prnewswire.com/news-releases/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028-semi-reports-302959902.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "8cb72d99a18bbaa1cc4d6c442b6c658adac9328180a89c000cf57b87e4ab4cfd",
+      "category": "semiconductor",
+      "importance": 4,
+      "fact_summary": "Photronics于北京时间12月9日20:00披露，FY2026第四季度收入2.203亿美元，同比增长2.1%、环比增长2.0%；营业利润率20.6%。FY2027第一季度收入指引为2.03亿—2.23亿美元、营业利润率14%—18%。新增为实际业绩及季度指引，高端IC光掩模收入创新高，但下一季度利润率指引低于本季实际。纳入24小时窗口。",
+      "analysis": "利润率指引表明，高端产品增长尚不足以保证整体盈利同步改善。后续判断取决于产品组合、产能利用率及美国扩建设施的收入兑现。",
+      "evidence_quote": "Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results",
+      "details": {
+        "kind": "investment",
+        "background": "公司称高端IC业务推动季度收入超过原指引中点，同时存储供应紧张影响部分终端市场需求与短期可见度。",
+        "metrics": [
+          {
+            "name": "季度收入",
+            "value": "2.203",
+            "unit": "亿美元",
+            "period": "FY2026第四季度，截至2026-10-31",
+            "comparison": "同比增长2.1%；环比增长2.0%",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "营业利润率",
+            "value": "20.6",
+            "unit": "%",
+            "period": "FY2026第四季度",
+            "comparison": "上年同期24.1%；上一季度21.1%",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "收入指引",
+            "value": "2.03—2.23",
+            "unit": "亿美元",
+            "period": "FY2027第一季度",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "营业利润率指引",
+            "value": "14—18",
+            "unit": "%",
+            "period": "FY2027第一季度",
+            "comparison": "低于本季实际20.6%",
+            "basis": "guidance",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "Photronics（PLAB，NASDAQ）：光掩模制造商",
+            "direction": "近端盈利承压",
+            "reason": "直接披露财报及指引；集团包含IC与显示光掩模，不能全部归因于AI。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "光掩模需求及产品组合影响收入与产能利用率，进而影响营业利润；扩建设施若先增加成本、后贡献收入，可能延缓利润和现金回报兑现。",
+        "watchpoints": [
+          "下一季度实际利润率及高端IC收入占比。",
+          "Allen扩建初始出货与Boise设施进展。"
+        ],
+        "risks": [
+          "终端需求走弱或扩建爬坡延迟；反证是高端产品收入持续增长并带动利润率回升。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "Photronics FY2026第四季度业绩公告",
+            "url": "https://www.globenewswire.com/news-release/2026/12/09/3418103/0/en/photronics-reports-full-year-and-fourth-quarter-fiscal-2026-results.html",
+            "supports": "季度实际业绩、下一季度指引、经营评论及发布时间。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.globenewswire.com",
+        "original_url": "https://www.globenewswire.com/news-release/2026/12/09/3418103/0/en/photronics-reports-full-year-and-fourth-quarter-fiscal-2026-results.html",
+        "canonical_url": "https://www.globenewswire.com/news-release/2026/12/09/3418103/0/en/photronics-reports-full-year-and-fourth-quarter-fiscal-2026-results.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "3a6fa1e1267332e94db29e0c5f43104ca7e030fe110c8aa6ec0b88773662f021",
+      "category": "optical_communications",
+      "importance": 3,
+      "fact_summary": "阿莱德12月8日披露重组草案并签署股权转让及增资协议，拟以人民币3.60亿元取得源宝精密60%股权，其中股权转让款2.90亿元、增资0.70亿元。标的生产光模块壳体及连接器结构件，下游包括AI数据中心。新增为正式协议、交易价格及草案，尚需股东会批准，未完成交割或形成新增产能。原文未列发布时刻，纳入72小时窗口。",
+      "analysis": "交易可能扩大光通信配套业务及并表规模，但现金支出先于经营回报，盈利改善取决于交割、客户留存与整合效果。",
+      "evidence_quote": "重大资产购买报告书（草案）",
+      "details": {
+        "kind": "investment",
+        "background": "源宝主要产品包括光模块壳体及连接器结构件，覆盖高速光模块和AI数据中心应用。已复核公司重组草案原件的新浪托管副本。",
+        "metrics": [
+          {
+            "name": "协议约定交易总价",
+            "value": "3.60",
+            "unit": "亿元人民币",
+            "period": "2026-12-08签署的交易协议",
+            "comparison": "股权转让2.90亿元；增资0.70亿元；非已完成支付",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "拟取得股权比例",
+            "value": "60",
+            "unit": "%",
+            "period": "交易完成后",
+            "comparison": "协议约定，交割尚未完成",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "阿莱德（301419，SZSE）：光通信及热管理配套零部件",
+            "direction": "拟通过收购扩大产品范围",
+            "reason": "已签约收购非上市源宝精密；并购关系已确认，控制权取得尚附条件。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "交割后标的纳入并表，结构件销售及制造协同可能增加收入和利润；现金收购与增资先形成资金需求，投资回报仍需订单、毛利率及经营回款支持。",
+        "watchpoints": [
+          "股东会批准、支付及工商交割。",
+          "高速光模块产品收入、客户留存及经营现金流。"
+        ],
+        "risks": [
+          "审批和整合可能延迟；客户集中、价格竞争及资产减值可能削弱回报。未确认与美股光模块厂商的新增供货关系。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "阿莱德重大资产购买草案原件（新浪托管）",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-08/9178ACBFF9-2693AE6D0F03C1ADD703314C5A95F6B9.PDF",
+            "supports": "签约日期、交易价格及股权比例、标的产品应用、股东会批准条件。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "file.finance.sina.com.cn",
+        "original_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-08/9178ACBFF9-2693AE6D0F03C1ADD703314C5A95F6B9.PDF",
+        "canonical_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-08/9178ACBFF9-2693AE6D0F03C1ADD703314C5A95F6B9.PDF",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "4d031994a9670e00045bf2321ca5201a6085050d31eff13622a80a4e1d7cb622",
+      "category": "semiconductor",
+      "importance": 3,
+      "fact_summary": "亚翔集成12月8日落款公告称，子公司凌迈智收到联电新加坡分公司订单，成为Fab12i P4第一阶段扩建工程承包单位，中标金额5.22091470亿美元、含税，预计工期至2027年12月。公告预计P4于2028年下半年投产，初期重点提供硅光子产能。新增为收到订单及中标，正式项目合同仍待签署。披露日期标识为12月9日，未列时刻，纳入72小时窗口。",
+      "analysis": "订单为联电硅光制造扩张提供了具名工程进展，但距离产能投运和收入贡献仍有较长周期。",
+      "evidence_quote": "关于子公司重大项目中标的公告",
+      "details": {
+        "kind": "investment",
+        "background": "按主要受影响环节归入晶圆制造。已打开公司公告PDF的新浪托管副本；本轮未取得联电对投产时间的独立确认。",
+        "metrics": [
+          {
+            "name": "中标金额",
+            "value": "5.22091470",
+            "unit": "亿美元，含税",
+            "period": "本次Fab12i P4第一阶段扩建订单",
+            "comparison": "中标金额，非已确认收入或已收现金",
+            "basis": "actual",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "supplyChain": [
+          {
+            "segment": "亚翔集成（603929，SSE）：晶圆厂洁净室及厂务工程",
+            "direction": "工程订单增加",
+            "reason": "子公司凌迈智获确认为项目承包单位，仍待签署正式合同。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "segment": "联华电子（UMC，NYSE）：晶圆代工",
+            "direction": "推进未来硅光制造能力",
+            "reason": "新加坡分公司为公告具名业主；时间表来自承包方披露。",
+            "relationship": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "investmentLogic": "工程实施形成承包方收入与项目回款，同时推动业主厂区建设；联电须完成设备安装、认证及量产爬坡后，新增制造能力才可能贡献收入。",
+        "watchpoints": [
+          "正式合同、付款安排与工程进度。",
+          "联电确认的P4资本支出、产能及认证计划。"
+        ],
+        "risks": [
+          "合同条款和建设进度存在不确定性；不得将P3扩建产能归入本次P4新增产能。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "亚翔集成项目中标公告原件（新浪托管）",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-09/692B3AD95E-F67E691B9AC7C0EC2BEB8900851F1B00.PDF",
+            "supports": "业主及承包关系、中标金额、工程期限、P4投产预期及合同风险。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "file.finance.sina.com.cn",
+        "original_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-09/692B3AD95E-F67E691B9AC7C0EC2BEB8900851F1B00.PDF",
+        "canonical_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-09/692B3AD95E-F67E691B9AC7C0EC2BEB8900851F1B00.PDF",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
