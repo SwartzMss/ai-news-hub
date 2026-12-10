@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-28997d5ad2f9a259b9ed71b4",
+    "name": "每日热点观察"
+  },
+  "report_id": "6b9f20a0-5dc4-4e06-9b60-665c62e27c6d",
+  "report_date": "2026-12-10",
+  "channel": "opensource",
+  "version": 1,
+  "title": "每日热点观察｜2026年12月10日",
+  "collected_at": "2026-12-10T00:15:01.455Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-10T00:15:01.470Z",
+  "reviewed_content_sha256": "2f6882370c845510653d5ea739bec8b1061ddfc2c630dfbdbc4f7c9ced7f52e6",
+  "items": [
+    {
+      "id": "15853949393ee074eb091d0369844182b70d70a12536bfc59c93568e19a13233",
+      "category": "social_event",
+      "importance": 4,
+      "fact_summary": "新华社12月9日报道，经最高人民法院核准，江苏省常州市中级人民法院当天上午依法对南京经济技术开发区管委会原常务副主任杨有林执行死刑。报道援引最高人民法院复核结果称，杨有林非法收受财物共计折合人民币22.14亿余元，另涉及贪污、行贿、挪用公款、滥用职权及洗钱犯罪。",
+      "analysis": null,
+      "evidence_quote": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+      "details": {
+        "kind": "news",
+        "background": "杨有林一审被数罪并罚判处死刑，上诉后，江苏省高级人民法院裁定驳回上诉、维持原判，并报请最高人民法院核准。",
+        "keyFacts": [
+          {
+            "name": "非法收受财物金额",
+            "value": "22.14亿余",
+            "unit": "人民币元",
+            "period": "1993年至2023年",
+            "nature": "confirmed",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-07-06",
+            "precision": "date",
+            "event": "常州市中级人民法院一审决定对杨有林执行死刑，剥夺政治权利终身，并处没收个人全部财产。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "time": "2026-09-24",
+            "precision": "date",
+            "event": "江苏省高级人民法院裁定驳回上诉，维持原判。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "time": "2026-12-09",
+            "precision": "date",
+            "event": "经最高人民法院核准，常州市中级人民法院上午依法执行死刑。",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "最高人民法院",
+            "statement": "杨有林虽有立功表现，但综合其所犯受贿罪的事实、性质、情节和社会危害程度，不足以从轻处罚。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "新华社：南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+            "url": "https://www3.xinhuanet.com/legal/20261209/a5c6fbf754694917b70cf915142c0144/c.html",
+            "supports": "执行死刑日期、审判经过、最高人民法院复核认定及核准理由。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www3.xinhuanet.com",
+        "original_url": "https://www3.xinhuanet.com/legal/20261209/a5c6fbf754694917b70cf915142c0144/c.html",
+        "canonical_url": "https://www3.xinhuanet.com/legal/20261209/a5c6fbf754694917b70cf915142c0144/c.html",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "72527dd31360ea1c1ae23e124e13a1ed3174df26a9d16be30d6c940d5ec8159c",
+      "category": "film_animation",
+      "importance": 3,
+      "fact_summary": "据IT之家12月9日报道，电影《流浪地球3》当天发布首支片段“蚂蚁”，时长约5分55秒，首次披露“感官投影”“丘脑”等设定，并介绍对抗MOSS的“定位器”和“阻断器”。成都发布同日介绍，影片将于2027年大年初一全国上映，由郭帆执导，刘慈欣、王红卫监制。",
+      "analysis": null,
+      "evidence_quote": "国产科幻大片《流浪地球 3》首支片段发布：“感官投影”“丘脑”等设定首曝，大年初一全国上映",
+      "details": {
+        "kind": "news",
+        "background": "新片段的故事设定在2066年，承接《流浪地球2》结尾，时间早于第一部电影的故事。",
+        "keyFacts": [
+          {
+            "name": "首支片段时长",
+            "value": "约5分55秒",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          },
+          {
+            "name": "上映安排",
+            "value": "2027年大年初一全国上映",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "time": "2026-12-09",
+            "precision": "date",
+            "event": "电影发布“蚂蚁”片段及“算法之外”主题海报。",
+            "evidenceRefs": [
+              "e1",
+              "e2"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "IT之家：《流浪地球3》首支片段发布",
+            "url": "https://www.ithome.com/1/039/049.htm",
+            "supports": "片段发布日期、时长、故事时间及新披露设定。"
+          },
+          {
+            "id": "e2",
+            "name": "成都发布：《流浪地球3》官宣定档（凤凰网刊载）",
+            "url": "https://news.ifeng.com/c/8yiqDNFxirq",
+            "supports": "片段及主题海报发布、影片主创和上映安排。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "www.ithome.com",
+        "original_url": "https://www.ithome.com/1/039/049.htm",
+        "canonical_url": "https://www.ithome.com/1/039/049.htm",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "240347700f5364cd650c1f34d965a0bb94b7679ac334200c0984181ea9fa1a76",
+      "category": "finance_consumption",
+      "importance": 2,
+      "fact_summary": "据快科技12月9日报道，字节跳动部分工区将更换下来的Humanscale World旧办公椅以每把110元出售给员工，一个工位限购一把，上海工区很快售罄。报道同时介绍，公司正分批更换国内工区办公椅，新椅为清闲S1，公开售价2549元。",
+      "analysis": null,
+      "evidence_quote": "字节办公椅开放员工回购 同款新椅卖8000元 员工110元一把开抢即空",
+      "details": {
+        "kind": "news",
+        "background": "据报道，字节跳动的国内工区办公椅更换计划从2026年8月持续至2027年第二季度，涉及北京、上海等地工区。",
+        "keyFacts": [
+          {
+            "name": "旧椅员工回购价格",
+            "value": "110",
+            "unit": "元/把",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          },
+          {
+            "name": "回购限制",
+            "value": "一个工位限购一把",
+            "nature": "reported",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "actor": "字节跳动",
+            "statement": "据报道，公司此前表示，更换办公椅主要为保证各工区体验一致，并回应员工关于靠背无法锁住等舒适性问题的反馈。",
+            "form": "paraphrase",
+            "evidenceRefs": [
+              "e1"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "报道未明确本次旧椅回购的统一开始日期及覆盖工区总数。"
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "name": "快科技：字节办公椅开放员工回购（新浪科技刊载）",
+            "url": "https://finance.sina.cn/tech/2026-12-09/detail-inkcpttc6360246.d.html?fromsinago=6QhrV8l7&fromtech=1&vt=4",
+            "supports": "旧椅型号、回购价格、限购安排、上海工区售罄情况及更换计划。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "finance.sina.cn",
+        "original_url": "https://finance.sina.cn/tech/2026-12-09/detail-inkcpttc6360246.d.html?fromsinago=6QhrV8l7&fromtech=1&vt=4",
+        "canonical_url": "https://finance.sina.cn/tech/2026-12-09/detail-inkcpttc6360246.d.html?fromsinago=6QhrV8l7&fromtech=1&vt=4",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
