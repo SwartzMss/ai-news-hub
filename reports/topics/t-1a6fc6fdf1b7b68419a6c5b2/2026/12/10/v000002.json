@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "topic": {
+    "id": "t-1a6fc6fdf1b7b68419a6c5b2",
+    "name": "每日开源项目"
+  },
+  "report_id": "8afb8faf-3f67-4001-8918-6e5d650181f2",
+  "report_date": "2026-12-10",
+  "channel": "opensource",
+  "version": 2,
+  "title": "每日开源项目｜2026-12-10｜统计：2026-12-09 08:07—12-10 08:07（北京时间）；更新回溯至12-07 08:07，另含项目发现",
+  "collected_at": "2026-12-10T00:18:04.831Z",
+  "review_status": "approved",
+  "approved_at": "2026-12-10T00:18:04.845Z",
+  "reviewed_content_sha256": "88be875e7a1bfcbbcdfe1ddb0f69fa90c2c6f530f4c480c61f22759da47643c6",
+  "items": [
+    {
+      "id": "7873e7949cbd3c0073806f987709cb997be95e8f9beea304bd14f12a6736c82c",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "LangGraph 官方宣布，1.3.0优化消息与子图流式输出，只扫描新增输入消息，并修复取消消息传递及同步等待器占用并发worker的问题。12月8日发布，属于72小时回溯；这个有状态Agent编排库同时停止支持Python 3.10。[项目仓库](https://github.com/langchain-ai/langgraph)",
+      "analysis": "这些改动适合消息历史较长、嵌套子图较多或需要及时取消任务的应用评估。收益取决于具体执行路径，不能由发行说明推导出统一加速幅度；升级还需检查Python环境。",
+      "evidence_quote": "langgraph==1.3.0",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "为有状态Agent应用提供图执行和流式消息编排。",
+        "change": {
+          "summary": "update：正式发布1.3.0，调整流式输出、取消传递和并发等待行为。",
+          "version": "1.3.0",
+          "type": "release",
+          "publishedAt": "2026-12-08",
+          "evidenceRefs": [
+            "g1",
+            "g3"
+          ]
+        },
+        "technical": [
+          {
+            "description": "消息流模式仅扫描新增输入；优化子图输出路径，并转发v3运行流的取消消息。",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "维护含长消息历史和嵌套子图的Agent流式交互。",
+            "evidenceRefs": [
+              "g1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库LICENSE覆盖的代码。",
+          "evidenceRefs": [
+            "g2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "1.3.0移除Python 3.10支持，包元数据要求Python 3.11及以上。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "g1",
+              "g3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "g1",
+            "name": "1.3.0发行说明",
+            "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+            "supports": "版本变化与Python支持调整。"
+          },
+          {
+            "id": "g2",
+            "name": "MIT授权文件",
+            "url": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE",
+            "supports": "代码授权。"
+          },
+          {
+            "id": "g3",
+            "name": "PyPI版本记录",
+            "url": "https://pypi.org/project/langgraph/1.3.0/",
+            "supports": "发布日期和Python版本要求。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+        "canonical_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "df18ea759701e770a5bb27aab1538123fb3fe5fe9e8a2e2dba52312645c9809b",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "Microsoft Agent Framework 官方宣布，Python 1.27.0让MCP信息流标签在工具结果、重试和持久化重放中保留，并收紧检查点路径与命令执行配置。12月8日发布，属于72小时回溯；升级需要处理接口及旧工作流检查点的不兼容。[项目仓库](https://github.com/microsoft/agent-framework)",
+      "analysis": "值得关注的是工具限制能否随长任务状态持续传递，适合带MCP工具和恢复执行的应用评估。此次包含多项破坏性变化，应先检查已有检查点与执行路径配置。",
+      "evidence_quote": "Preserve MCP server information-flow labels on generated tool results and retain restrictions across retries, persistence, and replay",
+      "research_area": "agent",
+      "details": {
+        "kind": "project",
+        "overview": "提供Agent工具调用、状态持久化与工作流编排组件。",
+        "change": {
+          "summary": "update：正式发布Python 1.27.0，保留MCP信息流限制并收紧执行边界。",
+          "version": "python-1.27.0",
+          "type": "release",
+          "publishedAt": "2026-12-08",
+          "evidenceRefs": [
+            "a1",
+            "a3"
+          ]
+        },
+        "technical": [
+          {
+            "description": "MCP标签和限制跨重试、持久化及重放保留；检查点ID拒绝绝对路径。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为需要持久化与恢复执行的MCP工作流选择运行框架。",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码及相关文档。",
+          "evidenceRefs": [
+            "a2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "旧版在等待外部输入时保存的声明式工作流检查点不能恢复，需要重启对应运行。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "a1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "a1",
+            "name": "Python 1.27.0发行说明",
+            "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+            "supports": "正式版本、MCP限制保留、执行边界和迁移要求。"
+          },
+          {
+            "id": "a2",
+            "name": "MIT授权文件",
+            "url": "https://github.com/microsoft/agent-framework/blob/main/LICENSE",
+            "supports": "代码授权。"
+          },
+          {
+            "id": "a3",
+            "name": "PyPI版本记录",
+            "url": "https://pypi.org/project/agent-framework/1.27.0/",
+            "supports": "2026年12月8日发布。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+        "canonical_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "6a3e85906f82404897bf0ed7c04d6b1719e61cae5f212c6cb9a1800985da21d4",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "redb 官方仓库称，它以纯Rust提供嵌入式键值存储，通过写时复制B+树支持ACID事务、MVCC、保存点和回滚。本次作为成熟项目discovery收录；12月2日的5.0.1提供近期维护证据，可用于本地索引与应用状态持久化。[项目仓库](https://github.com/cberner/redb)",
+      "analysis": "适合希望将事务存储直接嵌入Rust应用、减少独立数据库服务运维的场景。已有部署评估5.x时需要关注类型编码变化，尤其是自定义Value中嵌套Option类型的数据迁移。",
+      "evidence_quote": "A simple, portable, high-performance, ACID, embedded key-value store.",
+      "research_area": "rust",
+      "details": {
+        "kind": "project",
+        "overview": "为应用提供进程内嵌入式事务键值存储。",
+        "technical": [
+          {
+            "description": "纯Rust实现，使用写时复制B+树，提供ACID、MVCC及保存点。",
+            "evidenceRefs": [
+              "r1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "保存CLI或本地应用的索引、键值状态与可回滚数据。",
+            "evidenceRefs": [
+              "r1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库提供的MIT授权选项。",
+          "evidenceRefs": [
+            "r2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "discovery：官方标注稳定且维护中；Changelog记录5.0.1于2026年12月2日发布。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "r1",
+              "r3"
+            ]
+          },
+          {
+            "description": "5.0改变部分Option类型编码，旧表及自定义Value需要按迁移说明处理。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "r3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "r1",
+            "name": "项目README",
+            "url": "https://github.com/cberner/redb",
+            "supports": "核心能力、存储机制及维护状态。"
+          },
+          {
+            "id": "r2",
+            "name": "MIT授权文件",
+            "url": "https://github.com/cberner/redb/blob/master/LICENSE-MIT",
+            "supports": "MIT授权选项。"
+          },
+          {
+            "id": "r3",
+            "name": "官方Changelog",
+            "url": "https://github.com/cberner/redb/blob/master/CHANGELOG.md",
+            "supports": "维护日期及5.0编码迁移限制。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/cberner/redb",
+        "canonical_url": "https://github.com/cberner/redb",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "163bbe9c5b5716f1e262b17e708bb3de237271c0c4a98f4920b0d27d008058d9",
+      "category": "ai",
+      "importance": 4,
+      "fact_summary": "Auto-Editor 官方宣布，31.12.0加入独立的首尾保留时长选项，修复转写重复、字幕分段和特殊文件名处理，并复用部分效果滤镜图。发布页标注12月7日，属于72小时回溯；这个自动音视频剪辑CLI可用于长素材初剪与字幕整理。[项目仓库](https://github.com/WyattBlue/auto-editor)",
+      "analysis": "首尾保留量与字幕修复直接影响自动初剪的可用性，适合批量处理讲话视频。滤镜图复用可能减少效果处理开销，但维护者给出的加速倍数不能视为独立测试结论。",
+      "evidence_quote": "Loudness normalization copies its output less.",
+      "research_area": "multimedia",
+      "details": {
+        "kind": "project",
+        "overview": "依据音量等信号自动剪辑音视频，减少长素材初剪工作。",
+        "change": {
+          "summary": "update：正式发布31.12.0，增加首尾余量控制并修复转写和文件名处理。",
+          "version": "31.12.0",
+          "type": "release",
+          "evidenceRefs": [
+            "m1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "以intro-margin和outro-margin分别控制首个响亮片段之前与末个片段之后的保留量。",
+            "evidenceRefs": [
+              "m1"
+            ]
+          },
+          {
+            "description": "部分动画效果和叠加处理在帧间复用滤镜图。",
+            "evidenceRefs": [
+              "m1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "自动完成讲话视频初剪，再导出到剪辑软件继续编辑。",
+            "evidenceRefs": [
+              "m3"
+            ]
+          }
+        ],
+        "license": {
+          "code": "Unlicense",
+          "scope": "仓库源码；在线和桌面应用的专有素材另行授权。",
+          "evidenceRefs": [
+            "m2",
+            "m3"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "性能倍数来自维护者发行说明，本轮未进行独立测试。",
+            "nature": "analysis",
+            "evidenceRefs": [
+              "m1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "m1",
+            "name": "31.12.0发行说明",
+            "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
+            "supports": "版本、页面所示12月7日及功能修复。"
+          },
+          {
+            "id": "m2",
+            "name": "Unlicense授权文件",
+            "url": "https://github.com/WyattBlue/auto-editor/blob/master/LICENSE",
+            "supports": "公开源码授权。"
+          },
+          {
+            "id": "m3",
+            "name": "项目README",
+            "url": "https://github.com/WyattBlue/auto-editor",
+            "supports": "自动剪辑、编辑器导出及应用素材授权边界。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
+        "canonical_url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "6672ceb2f2fda2f15c5b1d68b973a58e556c0fd111776e908b48225a4b58048f",
+      "category": "security",
+      "importance": 4,
+      "fact_summary": "Laravel 官方安全公告称，部分查询辅助方法的两参数形式可能把用户输入当作操作符，导致查询条件扩大匹配范围。12月9日公告标为中危，影响低于13.46.0的版本，13.46.0及以上已修复；相关应用可检查外部参数进入查询的位置。[项目仓库](https://github.com/laravel/framework)",
+      "analysis": "这类问题容易被普通where方法的既有使用经验掩盖，适合在升级之外检索受影响辅助方法。风险取决于是否直接传入用户输入，不能泛化为所有Laravel查询均可被利用。",
+      "evidence_quote": "Operator injection in the two-argument form of whereRelation(), wherePivot() and whereNot()",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "Laravel是PHP应用框架，本次关注其查询构造接口的安全修复。",
+        "change": {
+          "summary": "update：发布操作符注入公告，修复版本为13.46.0及以上。",
+          "version": "13.46.0",
+          "type": "technical",
+          "publishedAt": "2026-12-09",
+          "evidenceRefs": [
+            "s1"
+          ]
+        },
+        "technical": [
+          {
+            "description": "whereRelation、wherePivot和whereNot的两参数形式可能将输入放入操作符位置；特定输入使条件变为IS NOT NULL。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "排查将外部输入传入上述查询辅助方法的业务代码，并评估升级。",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "Laravel Framework代码。",
+          "evidenceRefs": [
+            "s2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "公告为Moderate，普通where方法的两参数形式不受此问题影响；公告未提供完整发布时间。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "s1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "s1",
+            "name": "官方安全公告",
+            "url": "https://github.com/laravel/framework/security/advisories/GHSA-4829-mfp9-g3rr",
+            "supports": "公告日期、触发条件、严重程度及影响和修复版本。"
+          },
+          {
+            "id": "s2",
+            "name": "MIT授权文件",
+            "url": "https://github.com/laravel/framework/blob/13.x/LICENSE.md",
+            "supports": "框架代码授权。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/laravel/framework/security/advisories/GHSA-4829-mfp9-g3rr",
+        "canonical_url": "https://github.com/laravel/framework/security/advisories/GHSA-4829-mfp9-g3rr",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "b5b77f7079f8b0ffd64a3a21ad99f75da2ae88283bf5b2499e0fb50ec992eb7e",
+      "category": "opensource",
+      "importance": 4,
+      "fact_summary": "Tokio Console 官方仓库称，它采集异步Rust程序的任务诊断信息，通过gRPC传输并在终端交互查看。本次作为成熟性能工具discovery收录；0.1.14发行页提供维护线索，包含WatchState与vsock连接支持，可用于分析异步任务行为。[项目仓库](https://github.com/tokio-rs/console)",
+      "analysis": "适合需要观察Tokio任务状态和资源行为的服务开发者。接入需要应用插桩及特定编译、日志配置，应先在开发或诊断环境评估采集开销，不能直接当作零侵入分析器。",
+      "evidence_quote": "a debugger for async rust!",
+      "research_area": "performance_security",
+      "details": {
+        "kind": "project",
+        "overview": "为异步Rust程序提供任务诊断数据采集和交互式查看工具。",
+        "technical": [
+          {
+            "description": "console-subscriber作为tracing-subscriber Layer采集数据，客户端通过gRPC协议读取。",
+            "evidenceRefs": [
+              "t1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "查看Tokio服务中的任务详情，辅助分析任务等待及资源行为。",
+            "evidenceRefs": [
+              "t1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "MIT",
+          "scope": "仓库代码。",
+          "evidenceRefs": [
+            "t2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "采集Tokio任务数据需启用tokio_unstable，并为相关tracing目标启用TRACE级别。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "t1"
+            ]
+          },
+          {
+            "description": "discovery维护线索：0.1.14发行页标注10月30日，完整年份和时区未在页面正文呈现。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "t3"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "t1",
+            "name": "项目README",
+            "url": "https://github.com/tokio-rs/console",
+            "supports": "能力、数据采集架构与接入要求。"
+          },
+          {
+            "id": "t2",
+            "name": "MIT授权文件",
+            "url": "https://github.com/tokio-rs/console/blob/main/LICENSE",
+            "supports": "代码授权条款。"
+          },
+          {
+            "id": "t3",
+            "name": "0.1.14发行说明",
+            "url": "https://github.com/tokio-rs/console/releases/tag/tokio-console-v0.1.14",
+            "supports": "维护线索、WatchState和vsock支持。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/tokio-rs/console",
+        "canonical_url": "https://github.com/tokio-rs/console",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "95e8b1268fe6e496d7598b4cfe295744ac5187307b5542095e67374c069af744",
+      "category": "opensource",
+      "importance": 3,
+      "fact_summary": "Bee 官方仓库称，它是Go实现的Swarm客户端，为去中心化网络提供应用数据发布与访问节点。本次作为成熟存储基础设施discovery收录；v2.8.4-rc2提供维护线索，其中按epoch切换合约版本的能力仍属于预发布，不作为今日稳定版更新。[项目仓库](https://github.com/ethersphere/bee)",
+      "analysis": "适合研究Swarm数据网络或开发节点集成的团队。实际部署需要理解网络运行机制；Bee主版本号不严格遵循语义化版本，升级兼容性应同时检查协议和API说明。",
+      "evidence_quote": "Bee is a Swarm client implemented in Go.",
+      "research_area": "decentralized",
+      "details": {
+        "kind": "project",
+        "overview": "提供Swarm网络客户端，支持去中心化应用数据发布与访问。",
+        "technical": [
+          {
+            "description": "Go实现的网络节点；Bee主版本与API采用不同版本规则，API遵循语义化版本。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "useCases": [
+          {
+            "description": "为使用Swarm数据网络的应用研究节点部署和API集成。",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "license": {
+          "code": "BSD-3-Clause",
+          "scope": "Bee仓库代码。",
+          "evidenceRefs": [
+            "d2"
+          ]
+        },
+        "evaluation": [
+          {
+            "description": "discovery维护线索：v2.8.4-rc2页面标注12月2日，属于Pre-release；未补写页面缺失的完整日期。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "d3"
+            ]
+          },
+          {
+            "description": "Bee次版本可能包含破坏性变化，不能仅按常规语义化版本推断升级兼容性。",
+            "nature": "fact",
+            "evidenceRefs": [
+              "d1"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "d1",
+            "name": "项目README",
+            "url": "https://github.com/ethersphere/bee",
+            "supports": "项目能力、实现语言和版本规则。"
+          },
+          {
+            "id": "d2",
+            "name": "BSD三条款授权文件",
+            "url": "https://github.com/ethersphere/bee/blob/master/LICENSE",
+            "supports": "代码授权。"
+          },
+          {
+            "id": "d3",
+            "name": "v2.8.4-rc2发行说明",
+            "url": "https://github.com/ethersphere/bee/releases/tag/v2.8.4-rc2",
+            "supports": "维护线索、预发布属性及epoch切换机制。"
+          }
+        ]
+      },
+      "verification": "codex_reported",
+      "source": {
+        "name": "github.com",
+        "original_url": "https://github.com/ethersphere/bee",
+        "canonical_url": "https://github.com/ethersphere/bee",
+        "published_at": null,
+        "event_at": null,
+        "fetched_at": null
+      }
+    }
+  ]
+}
